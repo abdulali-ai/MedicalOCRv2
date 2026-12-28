@@ -1,0 +1,3412 @@
+{
+  "task_id": "59bf8ac4-664f-482c-bbc0-752bffc4a152",
+  "filename": "Claim 3.pdf",
+  "batch_id": null,
+  "template": "janzour",
+  "pipeline": "ocr",
+  "status": "completed",
+  "page_count": 12,
+  "completed_pages": 12,
+  "pending_pages": 0,
+  "created_at": 1796810372.291788,
+  "error": null,
+  "result": {
+    "task_id": "59bf8ac4-664f-482c-bbc0-752bffc4a152",
+    "filename": "Claim 3.pdf",
+    "batch_id": null,
+    "template": "janzour",
+    "processed_at": 1796810433.4615822,
+    "raw_pages_path": "/data/results/59bf8ac4-664f-482c-bbc0-752bffc4a152.pages.json",
+    "invoices": [
+      {
+        "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+        "document_title": "كشف تفاصيل الخدمات",
+        "print_date": "4/26/25 12:02PM",
+        "patient": {
+          "name": "اسماء احمد راشد راشد",
+          "admission_no": "EP250014858",
+          "medical_no": "U2500010577",
+          "status": "حالة مستشفى"
+        },
+        "payer": "شركة ميثاق للتأمين",
+        "agreement": "هيئة الرقابة الإدارية",
+        "doctor": "Abdulghani Alfitori / عبدالغني الفيتوري",
+        "specialty": "نساء وتوليد",
+        "room": {
+          "number": "105-1",
+          "type": "غرفة زوجية"
+        },
+        "stay": {
+          "from_date": "24/04/2025",
+          "from_time": "09:08",
+          "to_date": "26/04/2025",
+          "to_time": "12:02"
+        },
+        "run_date": null,
+        "user": null,
+        "pages": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "sections": [
+          {
+            "section_name": "كشف",
+            "items": [
+              {
+                "code": "SPE0000004",
+                "description": "كشف نساء من جهاز الموجات فوق الصوتية",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:44",
+                "net_price": 70.0,
+                "patient_share": 0.0,
+                "payer_share": 70.0
+              }
+            ],
+            "section_total": {
+              "net_price": 70.0,
+              "patient_share": 0.0,
+              "payer_share": 70.0
+            }
+          },
+          {
+            "section_name": "اقامة مريض",
+            "items": [
+              {
+                "code": "ACC0000062",
+                "description": "غرفة زوجية",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:15",
+                "net_price": 385.0,
+                "patient_share": 0.0,
+                "payer_share": 385.0
+              },
+              {
+                "code": "ACC0000062",
+                "description": "غرفة زوجية",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "0:30",
+                "net_price": 385.0,
+                "patient_share": 0.0,
+                "payer_share": 385.0
+              }
+            ],
+            "section_total": {
+              "net_price": 770.0,
+              "patient_share": 0.0,
+              "payer_share": 770.0
+            }
+          },
+          {
+            "section_name": "الاشراف الطبي",
+            "items": [
+              {
+                "code": "MCA0000060",
+                "description": "خدمات تمريض",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:15",
+                "net_price": 45.0,
+                "patient_share": 0.0,
+                "payer_share": 45.0
+              },
+              {
+                "code": "MCA0000060",
+                "description": "خدمات تمريض",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "0:30",
+                "net_price": 45.0,
+                "patient_share": 0.0,
+                "payer_share": 45.0
+              }
+            ],
+            "section_total": {
+              "net_price": 90.0,
+              "patient_share": 0.0,
+              "payer_share": 90.0
+            }
+          },
+          {
+            "section_name": "تحاليل طبية",
+            "items": [
+              {
+                "code": "BLB0000024",
+                "description": "كيس تبرع بالدم",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:38",
+                "net_price": 25.0,
+                "patient_share": 0.0,
+                "payer_share": 25.0
+              },
+              {
+                "code": "BIO0000001",
+                "description": "CBC Complete Blood Count",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:38",
+                "net_price": 20.0,
+                "patient_share": 0.0,
+                "payer_share": 20.0
+              },
+              {
+                "code": "BIO0000021",
+                "description": "Blood Group",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:38",
+                "net_price": 15.0,
+                "patient_share": 0.0,
+                "payer_share": 15.0
+              },
+              {
+                "code": "BIO0000122",
+                "description": "VDRL",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:38",
+                "net_price": 35.0,
+                "patient_share": 0.0,
+                "payer_share": 35.0
+              },
+              {
+                "code": "BIO0000703",
+                "description": "HBs Ag.by Elisa test",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:38",
+                "net_price": 25.0,
+                "patient_share": 0.0,
+                "payer_share": 25.0
+              },
+              {
+                "code": "BIO0000704",
+                "description": "HIV Ag-Ab by Elisa test",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:38",
+                "net_price": 25.0,
+                "patient_share": 0.0,
+                "payer_share": 25.0
+              },
+              {
+                "code": "BIO0000705",
+                "description": "HCV Ab by Elisa test",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:38",
+                "net_price": 30.0,
+                "patient_share": 0.0,
+                "payer_share": 30.0
+              },
+              {
+                "code": "BIO0000598",
+                "description": "Cross Match-Whole Blood",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:38",
+                "net_price": 60.0,
+                "patient_share": 0.0,
+                "payer_share": 60.0
+              },
+              {
+                "code": "BIO0000001",
+                "description": "CBC Complete Blood Count",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "18:54",
+                "net_price": 20.0,
+                "patient_share": 0.0,
+                "payer_share": 20.0
+              }
+            ],
+            "section_total": {
+              "net_price": 255.0,
+              "patient_share": 0.0,
+              "payer_share": 255.0
+            }
+          },
+          {
+            "section_name": "خدمات طبية",
+            "items": [
+              {
+                "code": "MS00000363",
+                "description": "فتح ملف دخول",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:43",
+                "net_price": 30.0,
+                "patient_share": 0.0,
+                "payer_share": 30.0
+              },
+              {
+                "code": "MS00000346",
+                "description": "مرور طبيب نساء/ صيحا",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:45",
+                "net_price": 20.0,
+                "patient_share": 0.0,
+                "payer_share": 20.0
+              },
+              {
+                "code": "MED0000691",
+                "description": "تركيب قسطرة بولية",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "12:53",
+                "net_price": 45.0,
+                "patient_share": 0.0,
+                "payer_share": 45.0
+              },
+              {
+                "code": "MS00000408",
+                "description": "مرور طبيب نساء/ مصاه",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "17:53",
+                "net_price": 20.0,
+                "patient_share": 0.0,
+                "payer_share": 20.0
+              },
+              {
+                "code": "MS00000416",
+                "description": "مرور طبيب نساء/ ليل",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "21:28",
+                "net_price": 35.0,
+                "patient_share": 0.0,
+                "payer_share": 35.0
+              },
+              {
+                "code": "MS00000346",
+                "description": "مرور طبيب نساء/ صيحا",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "9:41",
+                "net_price": 20.0,
+                "patient_share": 0.0,
+                "payer_share": 20.0
+              },
+              {
+                "code": "MS00000408",
+                "description": "مرور طبيب نساء/ مصاه",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "16:17",
+                "net_price": 20.0,
+                "patient_share": 0.0,
+                "payer_share": 20.0
+              },
+              {
+                "code": "MS00000416",
+                "description": "مرور طبيب نساء/ ليل",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "23:34",
+                "net_price": 35.0,
+                "patient_share": 0.0,
+                "payer_share": 35.0
+              },
+              {
+                "code": "MS00000346",
+                "description": "مرور طبيب نساء/ صيحا",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "8:44",
+                "net_price": 20.0,
+                "patient_share": 0.0,
+                "payer_share": 20.0
+              },
+              {
+                "code": "MED0001114",
+                "description": "غيار جرح في عيادة النساء والتوليد",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "9:55",
+                "net_price": 35.0,
+                "patient_share": 0.0,
+                "payer_share": 35.0
+              },
+              {
+                "code": "MS00000332",
+                "description": "ورقة خروج",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "9:56",
+                "net_price": 35.0,
+                "patient_share": 0.0,
+                "payer_share": 35.0
+              }
+            ],
+            "section_total": {
+              "net_price": 315.0,
+              "patient_share": 0.0,
+              "payer_share": 315.0
+            }
+          },
+          {
+            "section_name": "استخدام أجهزة طبية",
+            "items": [
+              {
+                "code": "DEV0000112",
+                "description": "تخطيط قلب الجنين",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "9:44",
+                "net_price": 30.0,
+                "patient_share": 0.0,
+                "payer_share": 30.0
+              }
+            ],
+            "section_total": {
+              "net_price": 30.0,
+              "patient_share": 0.0,
+              "payer_share": 30.0
+            }
+          },
+          {
+            "section_name": "أدوية و مستلزمات طبية",
+            "items": [
+              {
+                "code": "GOW00000040",
+                "description": "patient gown size XXL",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 4.26,
+                "patient_share": 0.0,
+                "payer_share": 4.26
+              },
+              {
+                "code": "FC000000026",
+                "description": "FC balloon sillicon 2way size 16F",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 13.28,
+                "patient_share": 0.0,
+                "payer_share": 13.28
+              },
+              {
+                "code": "GEN00000044",
+                "description": "UNDER BED",
+                "quantity": 4,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 11.91,
+                "patient_share": 0.0,
+                "payer_share": 11.91
+              },
+              {
+                "code": "DIAP0000004",
+                "description": "Diaper adult size XL",
+                "quantity": 3,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 15.53,
+                "patient_share": 0.0,
+                "payer_share": 15.53
+              },
+              {
+                "code": "SYR00000016",
+                "description": "Syringe 20ml",
+                "quantity": 3,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 7.18,
+                "patient_share": 0.0,
+                "payer_share": 7.18
+              },
+              {
+                "code": "SYR00000003",
+                "description": "Syringe 5ml",
+                "quantity": 3,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 2.62,
+                "patient_share": 0.0,
+                "payer_share": 2.62
+              },
+              {
+                "code": "IV000000022",
+                "description": "Disposable Infusion Set (I.V) SET",
+                "quantity": 3,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 10.35,
+                "patient_share": 0.0,
+                "payer_share": 10.35
+              },
+              {
+                "code": "CL016000003",
+                "description": "cytotec 200mg 42tab PFIZER - IN",
+                "quantity": 4,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 23.0,
+                "patient_share": 0.0,
+                "payer_share": 23.0
+              },
+              {
+                "code": "CL005000010",
+                "description": "ROCEPHIN 1G INJ - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 17.25,
+                "patient_share": 0.0,
+                "payer_share": 17.25
+              },
+              {
+                "code": "CL290000007",
+                "description": "METRONIDAZOLE 100ML - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 13.8,
+                "patient_share": 0.0,
+                "payer_share": 13.8
+              },
+              {
+                "code": "CL020000016",
+                "description": "ibuprofen infusion - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 46.0,
+                "patient_share": 0.0,
+                "payer_share": 46.0
+              },
+              {
+                "code": "CL021000002",
+                "description": "ACUPAN 20MG AMP - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 11.5,
+                "patient_share": 0.0,
+                "payer_share": 11.5
+              },
+              {
+                "code": "CL022000002",
+                "description": "N/S 0.9% INFUSION 500ML - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 13.8,
+                "patient_share": 0.0,
+                "payer_share": 13.8
+              },
+              {
+                "code": "CL022000001",
+                "description": "R/L 500 ML - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 17.25,
+                "patient_share": 0.0,
+                "payer_share": 17.25
+              },
+              {
+                "code": "CL022000016",
+                "description": "DEXTROSE 5% 500ML - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 17.25,
+                "patient_share": 0.0,
+                "payer_share": 17.25
+              },
+              {
+                "code": "CL017000003",
+                "description": "FRAXIPARINE 0.3ML 10INJ - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 36.8,
+                "patient_share": 0.0,
+                "payer_share": 36.8
+              },
+              {
+                "code": "CL010000017",
+                "description": "CARBON TABLET - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 11.5,
+                "patient_share": 0.0,
+                "payer_share": 11.5
+              },
+              {
+                "code": "CL010000015",
+                "description": "glycerine adulte suppository - IN old",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:58",
+                "net_price": 11.5,
+                "patient_share": 0.0,
+                "payer_share": 11.5
+              },
+              {
+                "code": "GEN00000069",
+                "description": "Dressing set",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 24.67,
+                "patient_share": 0.0,
+                "payer_share": 24.67
+              },
+              {
+                "code": "NEED0000025",
+                "description": "Spinal needle pencil point size 27GX3 1/2",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 17.08,
+                "patient_share": 0.0,
+                "payer_share": 17.08
+              },
+              {
+                "code": "SYR00000013",
+                "description": "Syringe 3ml",
+                "quantity": 3,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 2.62,
+                "patient_share": 0.0,
+                "payer_share": 2.62
+              },
+              {
+                "code": "SYR00000026",
+                "description": "Syringe 10ml",
+                "quantity": 3,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 4.14,
+                "patient_share": 0.0,
+                "payer_share": 4.14
+              },
+              {
+                "code": "IV000000022",
+                "description": "Disposable Infusion Set (I.V) SET",
+                "quantity": 2,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 6.9,
+                "patient_share": 0.0,
+                "payer_share": 6.9
+              },
+              {
+                "code": "ECG00000001",
+                "description": "ECG pressure electrodes adult",
+                "quantity": 4,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 9.2,
+                "patient_share": 0.0,
+                "payer_share": 9.2
+              },
+              {
+                "code": "DRAP0000030",
+                "description": "Laparotomy drape",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 78.76,
+                "patient_share": 0.0,
+                "payer_share": 78.76
+              },
+              {
+                "code": "GOW00000003",
+                "description": "Standard surgical gown size L",
+                "quantity": 3,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 54.54,
+                "patient_share": 0.0,
+                "payer_share": 54.54
+              },
+              {
+                "code": "SCA00000029",
+                "description": "Carbon steel blade size 23",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 1.2,
+                "patient_share": 0.0,
+                "payer_share": 1.2
+              },
+              {
+                "code": "SUC00000067",
+                "description": "Yanker suction",
+                "quantity": 2,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 22.77,
+                "patient_share": 0.0,
+                "payer_share": 22.77
+              },
+              {
+                "code": "GA000000038",
+                "description": "Lap sponge (abdominal gauze) x-ray blue 45x45",
+                "quantity": 5,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 29.27,
+                "patient_share": 0.0,
+                "payer_share": 29.27
+              },
+              {
+                "code": "GA000000003",
+                "description": "Woven gauze non sterile size WITHOUT X-RAY 10x10",
+                "quantity": 100,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 69.0,
+                "patient_share": 0.0,
+                "payer_share": 69.0
+              },
+              {
+                "code": "SUT00000166",
+                "description": "Vicryle-C 2-0-60MM (STRAIGHT NEEDLE) UNDYED",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 39.96,
+                "patient_share": 0.0,
+                "payer_share": 39.96
+              },
+              {
+                "code": "SUT00000244",
+                "description": "vicryl ROUND 2",
+                "quantity": 3,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 91.08,
+                "patient_share": 0.0,
+                "payer_share": 91.08
+              },
+              {
+                "code": "SUT00000245",
+                "description": "VICYRYL 1 REVERSE CUTTING NEEDLE",
+                "quantity": 3,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 96.77,
+                "patient_share": 0.0,
+                "payer_share": 96.77
+              },
+              {
+                "code": "SUT00000201",
+                "description": "VICRYLE-R 0",
+                "quantity": 3,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 40.3,
+                "patient_share": 0.0,
+                "payer_share": 40.3
+              },
+              {
+                "code": "STRIP000008",
+                "description": "Air strip 10x30",
+                "quantity": 2,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 7.02,
+                "patient_share": 0.0,
+                "payer_share": 7.02
+              },
+              {
+                "code": "CL017000015",
+                "description": "EFEDRINE ampoule - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 17.25,
+                "patient_share": 0.0,
+                "payer_share": 17.25
+              },
+              {
+                "code": "CL022000001",
+                "description": "R/L 500 ML - IN",
+                "quantity": 2,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 34.5,
+                "patient_share": 0.0,
+                "payer_share": 34.5
+              },
+              {
+                "code": "CL002000001",
+                "description": "HEAVY MARCAIN - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 23.0,
+                "patient_share": 0.0,
+                "payer_share": 23.0
+              },
+              {
+                "code": "CL016000001",
+                "description": "Oxytocin 10 IU - IN",
+                "quantity": 2,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 23.0,
+                "patient_share": 0.0,
+                "payer_share": 23.0
+              },
+              {
+                "code": "CL010000005",
+                "description": "Zofran 8mg - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "13:17",
+                "net_price": 11.5,
+                "patient_share": 0.0,
+                "payer_share": 11.5
+              },
+              {
+                "code": "IV000000022",
+                "description": "Disposable Infusion Set (I.V) SET",
+                "quantity": 4,
+                "date": "25/04/2025",
+                "time": "0:08",
+                "net_price": 13.8,
+                "patient_share": 0.0,
+                "payer_share": 13.8
+              },
+              {
+                "code": "SYR00000003",
+                "description": "Syringe 5ml",
+                "quantity": 2,
+                "date": "25/04/2025",
+                "time": "0:08",
+                "net_price": 1.75,
+                "patient_share": 0.0,
+                "payer_share": 1.75
+              },
+              {
+                "code": "SYR00000016",
+                "description": "Syringe 20ml",
+                "quantity": 2,
+                "date": "25/04/2025",
+                "time": "0:08",
+                "net_price": 4.78,
+                "patient_share": 0.0,
+                "payer_share": 4.78
+              },
+              {
+                "code": "SYR00000013",
+                "description": "Syringe 3ml",
+                "quantity": 2,
+                "date": "25/04/2025",
+                "time": "0:08",
+                "net_price": 1.75,
+                "patient_share": 0.0,
+                "payer_share": 1.75
+              },
+              {
+                "code": "CL005000010",
+                "description": "ROCEPHIN 1G INJ - IN",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "0:08",
+                "net_price": 17.25,
+                "patient_share": 0.0,
+                "payer_share": 17.25
+              },
+              {
+                "code": "CL290000004",
+                "description": "PARACETAMOL 1g/100ml - IN",
+                "quantity": 2,
+                "date": "25/04/2025",
+                "time": "0:08",
+                "net_price": 34.5,
+                "patient_share": 0.0,
+                "payer_share": 34.5
+              },
+              {
+                "code": "CL290000007",
+                "description": "METRONIDAZOLE 100ML - IN",
+                "quantity": 2,
+                "date": "25/04/2025",
+                "time": "0:08",
+                "net_price": 27.6,
+                "patient_share": 0.0,
+                "payer_share": 27.6
+              },
+              {
+                "code": "CL021000002",
+                "description": "ACUPAN 20MG AMP - IN",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "0:08",
+                "net_price": 11.5,
+                "patient_share": 0.0,
+                "payer_share": 11.5
+              },
+              {
+                "code": "CL020000004",
+                "description": "VOLTAREN 75mg - IN",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "0:08",
+                "net_price": 6.9,
+                "patient_share": 0.0,
+                "payer_share": 6.9
+              },
+              {
+                "code": "SYR00000016",
+                "description": "Syringe 20ml",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "11:03",
+                "net_price": 2.39,
+                "patient_share": 0.0,
+                "payer_share": 2.39
+              },
+              {
+                "code": "SYR00000003",
+                "description": "Syringe 5ml",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "11:03",
+                "net_price": 0.87,
+                "patient_share": 0.0,
+                "payer_share": 0.87
+              },
+              {
+                "code": "IV000000022",
+                "description": "Disposable Infusion Set (I.V) SET",
+                "quantity": 2,
+                "date": "25/04/2025",
+                "time": "11:03",
+                "net_price": 6.9,
+                "patient_share": 0.0,
+                "payer_share": 6.9
+              },
+              {
+                "code": "CL290000007",
+                "description": "METRONIDAZOLE 100ML - IN",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "11:03",
+                "net_price": 13.8,
+                "patient_share": 0.0,
+                "payer_share": 13.8
+              },
+              {
+                "code": "CL017000003",
+                "description": "FRAXIPARINE 0.3ML 10INJ - IN",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "11:03",
+                "net_price": 36.8,
+                "patient_share": 0.0,
+                "payer_share": 36.8
+              },
+              {
+                "code": "CL005000010",
+                "description": "ROCEPHIN 1G INJ - IN",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "11:03",
+                "net_price": 17.25,
+                "patient_share": 0.0,
+                "payer_share": 17.25
+              },
+              {
+                "code": "CL290000004",
+                "description": "PARACETAMOL 1g/100ml - IN",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "11:03",
+                "net_price": 17.25,
+                "patient_share": 0.0,
+                "payer_share": 17.25
+              },
+              {
+                "code": "CL010000017",
+                "description": "CARBON TABLET - IN",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "11:03",
+                "net_price": 11.5,
+                "patient_share": 0.0,
+                "payer_share": 11.5
+              },
+              {
+                "code": "IV000000022",
+                "description": "Disposable Infusion Set (I.V) SET",
+                "quantity": 2,
+                "date": "25/04/2025",
+                "time": "22:40",
+                "net_price": 6.9,
+                "patient_share": 0.0,
+                "payer_share": 6.9
+              },
+              {
+                "code": "SYR00000003",
+                "description": "Syringe 5ml",
+                "quantity": 2,
+                "date": "25/04/2025",
+                "time": "22:40",
+                "net_price": 1.75,
+                "patient_share": 0.0,
+                "payer_share": 1.75
+              },
+              {
+                "code": "CL005000010",
+                "description": "ROCEPHIN 1G INJ - IN",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "22:40",
+                "net_price": 17.25,
+                "patient_share": 0.0,
+                "payer_share": 17.25
+              },
+              {
+                "code": "CL290000007",
+                "description": "METRONIDAZOLE 100ML - IN",
+                "quantity": 2,
+                "date": "25/04/2025",
+                "time": "22:40",
+                "net_price": 27.6,
+                "patient_share": 0.0,
+                "payer_share": 27.6
+              },
+              {
+                "code": "CL290000004",
+                "description": "PARACETAMOL 1g/100ml - IN",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "22:40",
+                "net_price": 34.5,
+                "patient_share": 0.0,
+                "payer_share": 34.5
+              },
+              {
+                "code": "CL021000011",
+                "description": "LASIX 20MG/2ML - IN",
+                "quantity": 2,
+                "date": "25/04/2025",
+                "time": "22:40",
+                "net_price": 11.5,
+                "patient_share": 0.0,
+                "payer_share": 11.5
+              },
+              {
+                "code": "STRIP000008",
+                "description": "Air strip 10x30",
+                "quantity": 3,
+                "date": "26/04/2025",
+                "time": "8:58",
+                "net_price": 10.52,
+                "patient_share": 0.0,
+                "payer_share": 10.52
+              },
+              {
+                "code": "GLO00000019",
+                "description": "Surgical gloves latex pre-powdered sterile size 7.5",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "8:58",
+                "net_price": 3.91,
+                "patient_share": 0.0,
+                "payer_share": 3.91
+              },
+              {
+                "code": "SYR00000016",
+                "description": "Syringe 20ml",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "8:58",
+                "net_price": 2.39,
+                "patient_share": 0.0,
+                "payer_share": 2.39
+              },
+              {
+                "code": "CL017000003",
+                "description": "FRAXIPARINE 0.3ML 10INJ - IN",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "8:58",
+                "net_price": 36.8,
+                "patient_share": 0.0,
+                "payer_share": 36.8
+              },
+              {
+                "code": "CL005000010",
+                "description": "ROCEPHIN 1G INJ - IN",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "8:58",
+                "net_price": 17.25,
+                "patient_share": 0.0,
+                "payer_share": 17.25
+              }
+            ],
+            "section_total": {
+              "net_price": 1386.27,
+              "patient_share": 0.0,
+              "payer_share": 1386.27
+            }
+          },
+          {
+            "section_name": "اجراءات طبية (عمليات جراحية)",
+            "items": [
+              {
+                "code": "SUR-O01505",
+                "description": "فتح غرفة العمليات : ولادة قصرية",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:45",
+                "net_price": 1035.0,
+                "patient_share": 0.0,
+                "payer_share": 1035.0
+              },
+              {
+                "code": "SUR-O00169",
+                "description": "اتعاب طبيب أطفال : ولادة قصرية : ايدز",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:45",
+                "net_price": 100.0,
+                "patient_share": 0.0,
+                "payer_share": 100.0
+              },
+              {
+                "code": "SUR-O00595",
+                "description": "اتعاب أطباء مساعدين 2 : ولادة قصرية : Abdulghani Alfitori / عبدالغني الفيتوري",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:45",
+                "net_price": 100.0,
+                "patient_share": 0.0,
+                "payer_share": 100.0
+              },
+              {
+                "code": "SUR-O01501",
+                "description": "اتعاب مستشارين و جراحين : ولادة قصرية : Abdulghani Alfitori / عبدالغني الفيتوري",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:45",
+                "net_price": 1000.0,
+                "patient_share": 0.0,
+                "payer_share": 1000.0
+              },
+              {
+                "code": "SUR-O00918",
+                "description": "معرص العمليات : ولادة قصرية",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:45",
+                "net_price": 30.0,
+                "patient_share": 0.0,
+                "payer_share": 30.0
+              },
+              {
+                "code": "SUR-O00921",
+                "description": "ولادة قصرية : Circulating Nurse",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:45",
+                "net_price": 30.0,
+                "patient_share": 0.0,
+                "payer_share": 30.0
+              },
+              {
+                "code": "SUR-O00917",
+                "description": "اتعاب في تخدير : ولادة قصرية",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:45",
+                "net_price": 30.0,
+                "patient_share": 0.0,
+                "payer_share": 30.0
+              },
+              {
+                "code": "SUR-O01502",
+                "description": "اتعاب أطباء مساعدين : ولادة قصرية : الخامسة",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:45",
+                "net_price": 100.0,
+                "patient_share": 0.0,
+                "payer_share": 100.0
+              },
+              {
+                "code": "SUR-O01503",
+                "description": "اتعاب أطباء تخدير : ولادة قصرية : حسام الشويبي / Hosam Shwhidi",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "11:45",
+                "net_price": 170.0,
+                "patient_share": 0.0,
+                "payer_share": 170.0
+              }
+            ],
+            "section_total": {
+              "net_price": 2595.0,
+              "patient_share": 0.0,
+              "payer_share": 2595.0
+            }
+          }
+        ],
+        "summary": {
+          "total": {
+            "value": 5541.27,
+            "payer_share": 5541.27,
+            "patient_share": 0.0
+          },
+          "medical_service": {
+            "value": 0.0,
+            "payer_share": 0.0,
+            "patient_share": 0.0
+          },
+          "discount": {
+            "value": 30.0,
+            "payer_share": 30.0,
+            "patient_share": 0.0
+          },
+          "vat": {
+            "value": 0.0,
+            "payer_share": 0.0,
+            "patient_share": 0.0
+          },
+          "stamp_duty": {
+            "value": 0.0,
+            "payer_share": 0.0,
+            "patient_share": 0.0
+          },
+          "net": {
+            "value": 5511.27,
+            "payer_share": 5511.27,
+            "patient_share": 0.0
+          }
+        }
+      },
+      {
+        "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+        "document_title": "كشف تفاصيل الخدمات",
+        "print_date": "4/26/25 12:02PM",
+        "patient": {
+          "name": "ابن اسماء احمد راشد راشد",
+          "admission_no": "IP250000218",
+          "medical_no": "U2500015884",
+          "status": "حالة مستشفى"
+        },
+        "payer": "شركة ميثاق للتأمين",
+        "agreement": "هيئة الرقابة الإدارية",
+        "doctor": "Seham Derwish / سهام درويش",
+        "specialty": "عناية حديثي الولادة",
+        "room": {
+          "number": "Baby Cot-10",
+          "type": "Baby Cot"
+        },
+        "stay": {
+          "from_date": "24/04/2025",
+          "from_time": "12:18",
+          "to_date": "26/04/2025",
+          "to_time": "12:02"
+        },
+        "run_date": null,
+        "user": null,
+        "pages": [
+          9,
+          10
+        ],
+        "sections": [
+          {
+            "section_name": "اقامة مريض",
+            "items": [
+              {
+                "code": "ACC0000073",
+                "description": "Baby Cot",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "12:18",
+                "net_price": 30.0,
+                "patient_share": 0.0,
+                "payer_share": 30.0
+              },
+              {
+                "code": "ACC0000073",
+                "description": "Baby Cot",
+                "quantity": 1,
+                "date": "25/04/2025",
+                "time": "0:30",
+                "net_price": 30.0,
+                "patient_share": 0.0,
+                "payer_share": 30.0
+              }
+            ],
+            "section_total": {
+              "net_price": 60.0,
+              "patient_share": 0.0,
+              "payer_share": 60.0
+            }
+          },
+          {
+            "section_name": "تحاليل طبية",
+            "items": [
+              {
+                "code": "BIO0000001",
+                "description": "CBC Complete Blood Count",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "1:38",
+                "net_price": 20.0,
+                "patient_share": 0.0,
+                "payer_share": 20.0
+              },
+              {
+                "code": "BIO00000011",
+                "description": "Coombs Test Direct",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "1:38",
+                "net_price": 20.0,
+                "patient_share": 0.0,
+                "payer_share": 20.0
+              },
+              {
+                "code": "BIO00000021",
+                "description": "Blood Group",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "1:38",
+                "net_price": 15.0,
+                "patient_share": 0.0,
+                "payer_share": 15.0
+              },
+              {
+                "code": "BIO00000036",
+                "description": "Bilirubin Total",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "1:38",
+                "net_price": 15.0,
+                "patient_share": 0.0,
+                "payer_share": 15.0
+              },
+              {
+                "code": "BIO0000293",
+                "description": "Bilirubin Direct",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "1:38",
+                "net_price": 15.0,
+                "patient_share": 0.0,
+                "payer_share": 15.0
+              },
+              {
+                "code": "BIO0000403",
+                "description": "CRP C-Reactive Protein",
+                "quantity": 1,
+                "date": "26/04/2025",
+                "time": "1:38",
+                "net_price": 20.0,
+                "patient_share": 0.0,
+                "payer_share": 20.0
+              }
+            ],
+            "section_total": {
+              "net_price": 105.0,
+              "patient_share": 0.0,
+              "payer_share": 105.0
+            }
+          },
+          {
+            "section_name": "خدمات طبية",
+            "items": [
+              {
+                "code": "MS00000444",
+                "description": "نكج حديثي الولادة",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "19:28",
+                "net_price": 5.0,
+                "patient_share": 0.0,
+                "payer_share": 5.0
+              }
+            ],
+            "section_total": {
+              "net_price": 5.0,
+              "patient_share": 0.0,
+              "payer_share": 5.0
+            }
+          },
+          {
+            "section_name": "أدوية و مستلزمات طبية",
+            "items": [
+              {
+                "code": "GA000000038",
+                "description": "Lap sponge abdominal gauze) x-ray blue 45x45",
+                "quantity": 2,
+                "date": "24/04/2025",
+                "time": "19:28",
+                "net_price": 11.71,
+                "patient_share": 0.0,
+                "payer_share": 11.71
+              },
+              {
+                "code": "MASK0000001",
+                "description": "O2 mask size S",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "19:28",
+                "net_price": 3.01,
+                "patient_share": 0.0,
+                "payer_share": 3.01
+              },
+              {
+                "code": "SCA00000031",
+                "description": "Carbon steel blade size 25",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "19:28",
+                "net_price": 1.2,
+                "patient_share": 0.0,
+                "payer_share": 1.2
+              },
+              {
+                "code": "SUC00000025",
+                "description": "Cap-cone type suction catheter size 6F",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "19:28",
+                "net_price": 1.51,
+                "patient_share": 0.0,
+                "payer_share": 1.51
+              },
+              {
+                "code": "SUC00000026",
+                "description": "Cap-cone type suction catheter size 8F",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "19:28",
+                "net_price": 1.51,
+                "patient_share": 0.0,
+                "payer_share": 1.51
+              },
+              {
+                "code": "SYR00000029",
+                "description": "Insulin syringe size 1.0cc/ml 27G,28G",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "19:28",
+                "net_price": 1.29,
+                "patient_share": 0.0,
+                "payer_share": 1.29
+              },
+              {
+                "code": "MASK0000073",
+                "description": "NASAL CANNULA NEONATE",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "19:28",
+                "net_price": 3.06,
+                "patient_share": 0.0,
+                "payer_share": 3.06
+              },
+              {
+                "code": "GEN00000044",
+                "description": "UNDER BED",
+                "quantity": 2,
+                "date": "24/04/2025",
+                "time": "19:28",
+                "net_price": 5.96,
+                "patient_share": 0.0,
+                "payer_share": 5.96
+              },
+              {
+                "code": "SUC00000067",
+                "description": "Yanker suction",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "19:28",
+                "net_price": 11.39,
+                "patient_share": 0.0,
+                "payer_share": 11.39
+              },
+              {
+                "code": "GEN00000059",
+                "description": "CORD CLAMP",
+                "quantity": 2,
+                "date": "24/04/2025",
+                "time": "19:28",
+                "net_price": 9.2,
+                "patient_share": 0.0,
+                "payer_share": 9.2
+              },
+              {
+                "code": "CL019000003",
+                "description": "VITAMIN K1 10mg/ml - IN",
+                "quantity": 1,
+                "date": "24/04/2025",
+                "time": "19:28",
+                "net_price": 17.25,
+                "patient_share": 0.0,
+                "payer_share": 17.25
+              }
+            ],
+            "section_total": {
+              "net_price": 67.09,
+              "patient_share": 0.0,
+              "payer_share": 67.09
+            }
+          }
+        ],
+        "summary": {
+          "total": {
+            "value": 237.09,
+            "payer_share": 237.09,
+            "patient_share": 0.0
+          },
+          "medical_service": {
+            "value": 0.0,
+            "payer_share": 0.0,
+            "patient_share": 0.0
+          },
+          "discount": {
+            "value": 0.0,
+            "payer_share": 0.0,
+            "patient_share": 0.0
+          },
+          "vat": {
+            "value": 0.0,
+            "payer_share": 0.0,
+            "patient_share": 0.0
+          },
+          "stamp_duty": {
+            "value": 0.0,
+            "payer_share": 0.0,
+            "patient_share": 0.0
+          },
+          "net": {
+            "value": 237.09,
+            "payer_share": 237.09,
+            "patient_share": 0.0
+          }
+        }
+      }
+    ],
+    "id_cards": [
+      {
+        "page": 12,
+        "source": "detector",
+        "data": {
+          "card_number": "ACA-2501-00863-S02",
+          "employee_name": "ضو امدلل عبدالله محمد",
+          "beneficiary_name": "اسماء احمد راشد راشد",
+          "date_of_birth": "1987-11-25",
+          "validity_period": {
+            "start_date": "2025-02-17",
+            "end_date": "2026-02-16"
+          }
+        }
+      }
+    ],
+    "other_pages": [
+      {
+        "page": 1,
+        "document_type": "discharge_sheet"
+      },
+      {
+        "page": 2,
+        "document_type": "discharge_sheet"
+      },
+      {
+        "page": 8,
+        "document_type": "discharge_sheet"
+      }
+    ],
+    "errors": [],
+    "raw_pages": [
+      {
+        "kind": "other",
+        "page": 1,
+        "document_type": "discharge_sheet"
+      },
+      {
+        "kind": "other",
+        "page": 2,
+        "document_type": "discharge_sheet"
+      },
+      {
+        "kind": "invoice",
+        "page": 3,
+        "data": {
+          "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+          "document_title": "كشف تفاصيل الخدمات",
+          "print_date": "4/26/25 12:02PM",
+          "patient": {
+            "name": "اسماء احمد راشد راشد",
+            "admission_no": "EP250014858",
+            "medical_no": "U2500010577",
+            "status": "حالة مستشفى"
+          },
+          "payer": "شركة ميثاق للتأمين",
+          "agreement": "هيئة الرقابة الإدارية",
+          "doctor": "Abdulghani Alfitori / عبدالغني الفيتوري",
+          "specialty": "نساء وتوليد",
+          "room": {
+            "number": "105-1",
+            "type": "غرفة زوجية"
+          },
+          "stay": {
+            "from_date": "24/04/2025",
+            "from_time": "09:08",
+            "to_date": "26/04/2025",
+            "to_time": "12:02"
+          },
+          "sections": [
+            {
+              "section_name": "كشف",
+              "items": [
+                {
+                  "code": "SPE0000004",
+                  "description": "كشف نساء من جهاز الموجات فوق الصوتية",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:44",
+                  "net_price": 70.0,
+                  "patient_share": 0.0,
+                  "payer_share": 70.0
+                }
+              ],
+              "section_total": {
+                "net_price": 70.0,
+                "patient_share": 0.0,
+                "payer_share": 70.0
+              }
+            },
+            {
+              "section_name": "اقامة مريض",
+              "items": [
+                {
+                  "code": "ACC0000062",
+                  "description": "غرفة زوجية",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:15",
+                  "net_price": 385.0,
+                  "patient_share": 0.0,
+                  "payer_share": 385.0
+                },
+                {
+                  "code": "ACC0000062",
+                  "description": "غرفة زوجية",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "0:30",
+                  "net_price": 385.0,
+                  "patient_share": 0.0,
+                  "payer_share": 385.0
+                }
+              ],
+              "section_total": {
+                "net_price": 770.0,
+                "patient_share": 0.0,
+                "payer_share": 770.0
+              }
+            },
+            {
+              "section_name": "الاشراف الطبي",
+              "items": [
+                {
+                  "code": "MCA0000060",
+                  "description": "خدمات تمريض",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:15",
+                  "net_price": 45.0,
+                  "patient_share": 0.0,
+                  "payer_share": 45.0
+                },
+                {
+                  "code": "MCA0000060",
+                  "description": "خدمات تمريض",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "0:30",
+                  "net_price": 45.0,
+                  "patient_share": 0.0,
+                  "payer_share": 45.0
+                }
+              ],
+              "section_total": {
+                "net_price": 90.0,
+                "patient_share": 0.0,
+                "payer_share": 90.0
+              }
+            },
+            {
+              "section_name": "تحاليل طبية",
+              "items": [
+                {
+                  "code": "BLB0000024",
+                  "description": "كيس تبرع بالدم",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:38",
+                  "net_price": 25.0,
+                  "patient_share": 0.0,
+                  "payer_share": 25.0
+                },
+                {
+                  "code": "BIO0000001",
+                  "description": "CBC Complete Blood Count",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:38",
+                  "net_price": 20.0,
+                  "patient_share": 0.0,
+                  "payer_share": 20.0
+                },
+                {
+                  "code": "BIO0000021",
+                  "description": "Blood Group",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:38",
+                  "net_price": 15.0,
+                  "patient_share": 0.0,
+                  "payer_share": 15.0
+                },
+                {
+                  "code": "BIO0000122",
+                  "description": "VDRL",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:38",
+                  "net_price": 35.0,
+                  "patient_share": 0.0,
+                  "payer_share": 35.0
+                },
+                {
+                  "code": "BIO0000703",
+                  "description": "HBs Ag.by Elisa test",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:38",
+                  "net_price": 25.0,
+                  "patient_share": 0.0,
+                  "payer_share": 25.0
+                },
+                {
+                  "code": "BIO0000704",
+                  "description": "HIV Ag-Ab by Elisa test",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:38",
+                  "net_price": 25.0,
+                  "patient_share": 0.0,
+                  "payer_share": 25.0
+                },
+                {
+                  "code": "BIO0000705",
+                  "description": "HCV Ab by Elisa test",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:38",
+                  "net_price": 30.0,
+                  "patient_share": 0.0,
+                  "payer_share": 30.0
+                },
+                {
+                  "code": "BIO0000598",
+                  "description": "Cross Match-Whole Blood",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:38",
+                  "net_price": 60.0,
+                  "patient_share": 0.0,
+                  "payer_share": 60.0
+                },
+                {
+                  "code": "BIO0000001",
+                  "description": "CBC Complete Blood Count",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "18:54",
+                  "net_price": 20.0,
+                  "patient_share": 0.0,
+                  "payer_share": 20.0
+                }
+              ],
+              "section_total": {
+                "net_price": 255.0,
+                "patient_share": 0.0,
+                "payer_share": 255.0
+              }
+            }
+          ],
+          "summary": {
+            "total": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "medical_service": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "discount": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "vat": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "stamp_duty": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "net": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            }
+          },
+          "run_date": null,
+          "user": null
+        },
+        "document_type": "invoice"
+      },
+      {
+        "kind": "invoice",
+        "page": 4,
+        "data": {
+          "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+          "document_title": "كشف تفاصيل الخدمات",
+          "print_date": "4/26/25 12:02PM",
+          "patient": {
+            "name": "اسماء احمد راشد راشد",
+            "admission_no": "EP250014858",
+            "medical_no": "U2500010577",
+            "status": "حالة مستشفى"
+          },
+          "payer": "شركة ميثاق للتأمين",
+          "agreement": "هيئة الرقابة الإدارية",
+          "doctor": "Abdulghani Alfitori / عبدالغني الفيتوري",
+          "specialty": "نساء وتوليد",
+          "room": {
+            "number": "105-1",
+            "type": "غرفة زوجية"
+          },
+          "stay": {
+            "from_date": "24/04/2025",
+            "from_time": "09:08",
+            "to_date": "26/04/2025",
+            "to_time": "12:02"
+          },
+          "sections": [
+            {
+              "section_name": "خدمات طبية",
+              "items": [
+                {
+                  "code": "MS00000363",
+                  "description": "فتح ملف دخول",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:43",
+                  "net_price": 30.0,
+                  "patient_share": 0.0,
+                  "payer_share": 30.0
+                },
+                {
+                  "code": "MS00000346",
+                  "description": "مرور طبيب نساء/ صيحا",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:45",
+                  "net_price": 20.0,
+                  "patient_share": 0.0,
+                  "payer_share": 20.0
+                },
+                {
+                  "code": "MED0000691",
+                  "description": "تركيب قسطرة بولية",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "12:53",
+                  "net_price": 45.0,
+                  "patient_share": 0.0,
+                  "payer_share": 45.0
+                },
+                {
+                  "code": "MS00000408",
+                  "description": "مرور طبيب نساء/ مصاه",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "17:53",
+                  "net_price": 20.0,
+                  "patient_share": 0.0,
+                  "payer_share": 20.0
+                },
+                {
+                  "code": "MS00000416",
+                  "description": "مرور طبيب نساء/ ليل",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "21:28",
+                  "net_price": 35.0,
+                  "patient_share": 0.0,
+                  "payer_share": 35.0
+                },
+                {
+                  "code": "MS00000346",
+                  "description": "مرور طبيب نساء/ صيحا",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "9:41",
+                  "net_price": 20.0,
+                  "patient_share": 0.0,
+                  "payer_share": 20.0
+                },
+                {
+                  "code": "MS00000408",
+                  "description": "مرور طبيب نساء/ مصاه",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "16:17",
+                  "net_price": 20.0,
+                  "patient_share": 0.0,
+                  "payer_share": 20.0
+                },
+                {
+                  "code": "MS00000416",
+                  "description": "مرور طبيب نساء/ ليل",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "23:34",
+                  "net_price": 35.0,
+                  "patient_share": 0.0,
+                  "payer_share": 35.0
+                },
+                {
+                  "code": "MS00000346",
+                  "description": "مرور طبيب نساء/ صيحا",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "8:44",
+                  "net_price": 20.0,
+                  "patient_share": 0.0,
+                  "payer_share": 20.0
+                },
+                {
+                  "code": "MED0001114",
+                  "description": "غيار جرح في عيادة النساء والتوليد",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "9:55",
+                  "net_price": 35.0,
+                  "patient_share": 0.0,
+                  "payer_share": 35.0
+                },
+                {
+                  "code": "MS00000332",
+                  "description": "ورقة خروج",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "9:56",
+                  "net_price": 35.0,
+                  "patient_share": 0.0,
+                  "payer_share": 35.0
+                }
+              ],
+              "section_total": {
+                "net_price": 315.0,
+                "patient_share": 0.0,
+                "payer_share": 315.0
+              }
+            },
+            {
+              "section_name": "استخدام أجهزة طبية",
+              "items": [
+                {
+                  "code": "DEV0000112",
+                  "description": "تخطيط قلب الجنين",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "9:44",
+                  "net_price": 30.0,
+                  "patient_share": 0.0,
+                  "payer_share": 30.0
+                }
+              ],
+              "section_total": {
+                "net_price": 30.0,
+                "patient_share": 0.0,
+                "payer_share": 30.0
+              }
+            }
+          ],
+          "summary": {
+            "total": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "medical_service": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "discount": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "vat": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "stamp_duty": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "net": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            }
+          },
+          "run_date": null,
+          "user": null
+        },
+        "document_type": "invoice"
+      },
+      {
+        "kind": "invoice",
+        "page": 5,
+        "data": {
+          "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+          "document_title": "كشف تفاصيل الخدمات",
+          "print_date": "4/26/25 12:02PM",
+          "patient": {
+            "name": "اسماء احمد راشد راشد",
+            "admission_no": "EP250014858",
+            "medical_no": "U2500010577",
+            "status": "حالة مستشفى"
+          },
+          "payer": "شركة ميثاق للتأمين",
+          "agreement": "هيئة الرقابة الإدارية",
+          "doctor": "Abdulghani Alfitori / عبدالغني الفيتوري",
+          "specialty": "نساء وتوليد",
+          "room": {
+            "number": "105-1",
+            "type": "غرفة زوجية"
+          },
+          "stay": {
+            "from_date": "24/04/2025",
+            "from_time": "09:08",
+            "to_date": "26/04/2025",
+            "to_time": "12:02"
+          },
+          "sections": [
+            {
+              "section_name": "أدوية و مستلزمات طبية",
+              "items": [
+                {
+                  "code": "GOW00000040",
+                  "description": "patient gown size XXL",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 4.26,
+                  "patient_share": 0.0,
+                  "payer_share": 4.26
+                },
+                {
+                  "code": "FC000000026",
+                  "description": "FC balloon sillicon 2way size 16F",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 13.28,
+                  "patient_share": 0.0,
+                  "payer_share": 13.28
+                },
+                {
+                  "code": "GEN00000044",
+                  "description": "UNDER BED",
+                  "quantity": 4,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 2.98,
+                  "patient_share": 0.0,
+                  "payer_share": 11.91
+                },
+                {
+                  "code": "DIAP0000004",
+                  "description": "Diaper adult size XL",
+                  "quantity": 3,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 5.18,
+                  "patient_share": 0.0,
+                  "payer_share": 15.53
+                },
+                {
+                  "code": "SYR00000016",
+                  "description": "Syringe 20ml",
+                  "quantity": 3,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 2.39,
+                  "patient_share": 0.0,
+                  "payer_share": 7.18
+                },
+                {
+                  "code": "SYR00000003",
+                  "description": "Syringe 5ml",
+                  "quantity": 3,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 0.87,
+                  "patient_share": 0.0,
+                  "payer_share": 2.62
+                },
+                {
+                  "code": "IV000000022",
+                  "description": "Disposable Infusion Set (I.V) SET",
+                  "quantity": 3,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 3.45,
+                  "patient_share": 0.0,
+                  "payer_share": 10.35
+                },
+                {
+                  "code": "CL016000003",
+                  "description": "cytotec 200mg 42tab PFIZER - IN",
+                  "quantity": 4,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 5.75,
+                  "patient_share": 0.0,
+                  "payer_share": 23.0
+                },
+                {
+                  "code": "CL005000010",
+                  "description": "ROCEPHIN 1G INJ - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 17.25,
+                  "patient_share": 0.0,
+                  "payer_share": 17.25
+                },
+                {
+                  "code": "CL290000007",
+                  "description": "METRONIDAZOLE 100ML - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 13.8,
+                  "patient_share": 0.0,
+                  "payer_share": 13.8
+                },
+                {
+                  "code": "CL020000016",
+                  "description": "ibuprofen infusion - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 46.0,
+                  "patient_share": 0.0,
+                  "payer_share": 46.0
+                },
+                {
+                  "code": "CL021000002",
+                  "description": "ACUPAN 20MG AMP - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 11.5,
+                  "patient_share": 0.0,
+                  "payer_share": 11.5
+                },
+                {
+                  "code": "CL022000002",
+                  "description": "N/S 0.9% INFUSION 500ML - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 13.8,
+                  "patient_share": 0.0,
+                  "payer_share": 13.8
+                },
+                {
+                  "code": "CL022000001",
+                  "description": "R/L 500 ML - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 17.25,
+                  "patient_share": 0.0,
+                  "payer_share": 17.25
+                },
+                {
+                  "code": "CL022000016",
+                  "description": "DEXTROSE 5% 500ML - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 17.25,
+                  "patient_share": 0.0,
+                  "payer_share": 17.25
+                },
+                {
+                  "code": "CL017000003",
+                  "description": "FRAXIPARINE 0.3ML 10INJ - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 36.8,
+                  "patient_share": 0.0,
+                  "payer_share": 36.8
+                },
+                {
+                  "code": "CL010000017",
+                  "description": "CARBON TABLET - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 11.5,
+                  "patient_share": 0.0,
+                  "payer_share": 11.5
+                },
+                {
+                  "code": "CL010000015",
+                  "description": "glycerine adulte suppository - IN old",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:58",
+                  "net_price": 11.5,
+                  "patient_share": 0.0,
+                  "payer_share": 11.5
+                },
+                {
+                  "code": "GEN00000069",
+                  "description": "Dressing set",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 24.67,
+                  "patient_share": 0.0,
+                  "payer_share": 24.67
+                },
+                {
+                  "code": "NEED0000025",
+                  "description": "Spinal needle pencil point size 27GX3 1/2",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 17.08,
+                  "patient_share": 0.0,
+                  "payer_share": 17.08
+                },
+                {
+                  "code": "SYR00000013",
+                  "description": "Syringe 3ml",
+                  "quantity": 3,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 0.87,
+                  "patient_share": 0.0,
+                  "payer_share": 2.62
+                },
+                {
+                  "code": "SYR00000026",
+                  "description": "Syringe 10ml",
+                  "quantity": 3,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 1.38,
+                  "patient_share": 0.0,
+                  "payer_share": 4.14
+                },
+                {
+                  "code": "IV000000022",
+                  "description": "Disposable Infusion Set (I.V) SET",
+                  "quantity": 2,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 3.45,
+                  "patient_share": 0.0,
+                  "payer_share": 6.9
+                },
+                {
+                  "code": "ECG00000001",
+                  "description": "ECG pressure electrodes adult",
+                  "quantity": 4,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 2.3,
+                  "patient_share": 0.0,
+                  "payer_share": 9.2
+                },
+                {
+                  "code": "DRAP0000030",
+                  "description": "Laparotomy drape",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 78.76,
+                  "patient_share": 0.0,
+                  "payer_share": 78.76
+                },
+                {
+                  "code": "GOW00000003",
+                  "description": "Standard surgical gown size L",
+                  "quantity": 3,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 18.18,
+                  "patient_share": 0.0,
+                  "payer_share": 54.54
+                },
+                {
+                  "code": "SCA00000029",
+                  "description": "Carbon steel blade size 23",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 1.2,
+                  "patient_share": 0.0,
+                  "payer_share": 1.2
+                },
+                {
+                  "code": "SUC00000067",
+                  "description": "Yanker suction",
+                  "quantity": 2,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 11.39,
+                  "patient_share": 0.0,
+                  "payer_share": 22.77
+                },
+                {
+                  "code": "GA000000038",
+                  "description": "Lap sponge (abdominal gauze) x-ray blue 45x45",
+                  "quantity": 5,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 5.85,
+                  "patient_share": 0.0,
+                  "payer_share": 29.27
+                },
+                {
+                  "code": "GA000000003",
+                  "description": "Woven gauze non sterile size WITHOUT X-RAY 10x10",
+                  "quantity": 100,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 0.69,
+                  "patient_share": 0.0,
+                  "payer_share": 69.0
+                },
+                {
+                  "code": "SUT00000166",
+                  "description": "Vicryle-C 2-0-60MM (STRAIGHT NEEDLE) UNDYED",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 39.96,
+                  "patient_share": 0.0,
+                  "payer_share": 39.96
+                }
+              ],
+              "section_total": {
+                "net_price": null,
+                "patient_share": null,
+                "payer_share": null
+              }
+            }
+          ],
+          "summary": {
+            "total": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "medical_service": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "discount": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "vat": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "stamp_duty": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "net": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            }
+          },
+          "run_date": null,
+          "user": null
+        },
+        "document_type": "invoice"
+      },
+      {
+        "kind": "invoice",
+        "page": 6,
+        "data": {
+          "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+          "document_title": "كشف تفاصيل الخدمات",
+          "print_date": "4/26/25 12:02PM",
+          "patient": {
+            "name": "اسماء احمد راشد راشد",
+            "admission_no": "EP250014858",
+            "medical_no": "U2500010577",
+            "status": "حالة مستشفى"
+          },
+          "payer": "شركة ميثاق للتأمين",
+          "agreement": "هيئة الرقابة الإدارية",
+          "doctor": "Abdulghani Alfitori / عبدالغني الفيتوري",
+          "specialty": "نساء وتوليد",
+          "room": {
+            "number": "105-1",
+            "type": "غرفة زوجية"
+          },
+          "stay": {
+            "from_date": "24/04/2025",
+            "from_time": "09:08",
+            "to_date": "26/04/2025",
+            "to_time": "12:02"
+          },
+          "sections": [
+            {
+              "section_name": "أدوية و مستلزمات طبية",
+              "items": [
+                {
+                  "code": "SUT00000244",
+                  "description": "vicryl ROUND 2",
+                  "quantity": 3,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 91.08,
+                  "patient_share": 0.0,
+                  "payer_share": 91.08
+                },
+                {
+                  "code": "SUT00000245",
+                  "description": "VICYRYL 1 REVERSE CUTTING NEEDLE",
+                  "quantity": 3,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 96.77,
+                  "patient_share": 0.0,
+                  "payer_share": 96.77
+                },
+                {
+                  "code": "SUT00000201",
+                  "description": "VICRYLE-R 0",
+                  "quantity": 3,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 40.3,
+                  "patient_share": 0.0,
+                  "payer_share": 40.3
+                },
+                {
+                  "code": "STRIP000008",
+                  "description": "Air strip 10x30",
+                  "quantity": 2,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 7.02,
+                  "patient_share": 0.0,
+                  "payer_share": 7.02
+                },
+                {
+                  "code": "CL017000015",
+                  "description": "EFEDRINE ampoule - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 17.25,
+                  "patient_share": 0.0,
+                  "payer_share": 17.25
+                },
+                {
+                  "code": "CL022000001",
+                  "description": "R/L 500 ML - IN",
+                  "quantity": 2,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 34.5,
+                  "patient_share": 0.0,
+                  "payer_share": 34.5
+                },
+                {
+                  "code": "CL002000001",
+                  "description": "HEAVY MARCAIN - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 23.0,
+                  "patient_share": 0.0,
+                  "payer_share": 23.0
+                },
+                {
+                  "code": "CL016000001",
+                  "description": "Oxytocin 10 IU - IN",
+                  "quantity": 2,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 23.0,
+                  "patient_share": 0.0,
+                  "payer_share": 23.0
+                },
+                {
+                  "code": "CL010000005",
+                  "description": "Zofran 8mg - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "13:17",
+                  "net_price": 11.5,
+                  "patient_share": 0.0,
+                  "payer_share": 11.5
+                },
+                {
+                  "code": "IV000000022",
+                  "description": "Disposable Infusion Set (I.V) SET",
+                  "quantity": 4,
+                  "date": "25/04/2025",
+                  "time": "0:08",
+                  "net_price": 13.8,
+                  "patient_share": 0.0,
+                  "payer_share": 13.8
+                },
+                {
+                  "code": "SYR00000003",
+                  "description": "Syringe 5ml",
+                  "quantity": 2,
+                  "date": "25/04/2025",
+                  "time": "0:08",
+                  "net_price": 1.75,
+                  "patient_share": 0.0,
+                  "payer_share": 1.75
+                },
+                {
+                  "code": "SYR00000016",
+                  "description": "Syringe 20ml",
+                  "quantity": 2,
+                  "date": "25/04/2025",
+                  "time": "0:08",
+                  "net_price": 4.78,
+                  "patient_share": 0.0,
+                  "payer_share": 4.78
+                },
+                {
+                  "code": "SYR00000013",
+                  "description": "Syringe 3ml",
+                  "quantity": 2,
+                  "date": "25/04/2025",
+                  "time": "0:08",
+                  "net_price": 1.75,
+                  "patient_share": 0.0,
+                  "payer_share": 1.75
+                },
+                {
+                  "code": "CL005000010",
+                  "description": "ROCEPHIN 1G INJ - IN",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "0:08",
+                  "net_price": 17.25,
+                  "patient_share": 0.0,
+                  "payer_share": 17.25
+                },
+                {
+                  "code": "CL290000004",
+                  "description": "PARACETAMOL 1g/100ml - IN",
+                  "quantity": 2,
+                  "date": "25/04/2025",
+                  "time": "0:08",
+                  "net_price": 34.5,
+                  "patient_share": 0.0,
+                  "payer_share": 34.5
+                },
+                {
+                  "code": "CL290000007",
+                  "description": "METRONIDAZOLE 100ML - IN",
+                  "quantity": 2,
+                  "date": "25/04/2025",
+                  "time": "0:08",
+                  "net_price": 27.6,
+                  "patient_share": 0.0,
+                  "payer_share": 27.6
+                },
+                {
+                  "code": "CL021000002",
+                  "description": "ACUPAN 20MG AMP - IN",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "0:08",
+                  "net_price": 11.5,
+                  "patient_share": 0.0,
+                  "payer_share": 11.5
+                },
+                {
+                  "code": "CL020000004",
+                  "description": "VOLTAREN 75mg - IN",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "0:08",
+                  "net_price": 6.9,
+                  "patient_share": 0.0,
+                  "payer_share": 6.9
+                },
+                {
+                  "code": "SYR00000016",
+                  "description": "Syringe 20ml",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "11:03",
+                  "net_price": 2.39,
+                  "patient_share": 0.0,
+                  "payer_share": 2.39
+                },
+                {
+                  "code": "SYR00000003",
+                  "description": "Syringe 5ml",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "11:03",
+                  "net_price": 0.87,
+                  "patient_share": 0.0,
+                  "payer_share": 0.87
+                },
+                {
+                  "code": "IV000000022",
+                  "description": "Disposable Infusion Set (I.V) SET",
+                  "quantity": 2,
+                  "date": "25/04/2025",
+                  "time": "11:03",
+                  "net_price": 6.9,
+                  "patient_share": 0.0,
+                  "payer_share": 6.9
+                },
+                {
+                  "code": "CL290000007",
+                  "description": "METRONIDAZOLE 100ML - IN",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "11:03",
+                  "net_price": 13.8,
+                  "patient_share": 0.0,
+                  "payer_share": 13.8
+                },
+                {
+                  "code": "CL017000003",
+                  "description": "FRAXIPARINE 0.3ML 10INJ - IN",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "11:03",
+                  "net_price": 36.8,
+                  "patient_share": 0.0,
+                  "payer_share": 36.8
+                },
+                {
+                  "code": "CL005000010",
+                  "description": "ROCEPHIN 1G INJ - IN",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "11:03",
+                  "net_price": 17.25,
+                  "patient_share": 0.0,
+                  "payer_share": 17.25
+                },
+                {
+                  "code": "CL290000004",
+                  "description": "PARACETAMOL 1g/100ml - IN",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "11:03",
+                  "net_price": 17.25,
+                  "patient_share": 0.0,
+                  "payer_share": 17.25
+                },
+                {
+                  "code": "CL010000017",
+                  "description": "CARBON TABLET - IN",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "11:03",
+                  "net_price": 11.5,
+                  "patient_share": 0.0,
+                  "payer_share": 11.5
+                },
+                {
+                  "code": "IV000000022",
+                  "description": "Disposable Infusion Set (I.V) SET",
+                  "quantity": 2,
+                  "date": "25/04/2025",
+                  "time": "22:40",
+                  "net_price": 6.9,
+                  "patient_share": 0.0,
+                  "payer_share": 6.9
+                },
+                {
+                  "code": "SYR00000003",
+                  "description": "Syringe 5ml",
+                  "quantity": 2,
+                  "date": "25/04/2025",
+                  "time": "22:40",
+                  "net_price": 1.75,
+                  "patient_share": 0.0,
+                  "payer_share": 1.75
+                },
+                {
+                  "code": "CL005000010",
+                  "description": "ROCEPHIN 1G INJ - IN",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "22:40",
+                  "net_price": 17.25,
+                  "patient_share": 0.0,
+                  "payer_share": 17.25
+                },
+                {
+                  "code": "CL290000007",
+                  "description": "METRONIDAZOLE 100ML - IN",
+                  "quantity": 2,
+                  "date": "25/04/2025",
+                  "time": "22:40",
+                  "net_price": 27.6,
+                  "patient_share": 0.0,
+                  "payer_share": 27.6
+                },
+                {
+                  "code": "CL290000004",
+                  "description": "PARACETAMOL 1g/100ml - IN",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "22:40",
+                  "net_price": 34.5,
+                  "patient_share": 0.0,
+                  "payer_share": 34.5
+                },
+                {
+                  "code": "CL021000011",
+                  "description": "LASIX 20MG/2ML - IN",
+                  "quantity": 2,
+                  "date": "25/04/2025",
+                  "time": "22:40",
+                  "net_price": 11.5,
+                  "patient_share": 0.0,
+                  "payer_share": 11.5
+                },
+                {
+                  "code": "STRIP000008",
+                  "description": "Air strip 10x30",
+                  "quantity": 3,
+                  "date": "26/04/2025",
+                  "time": "8:58",
+                  "net_price": 10.52,
+                  "patient_share": 0.0,
+                  "payer_share": 10.52
+                }
+              ],
+              "section_total": {
+                "net_price": null,
+                "patient_share": null,
+                "payer_share": null
+              }
+            }
+          ],
+          "summary": {
+            "total": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "medical_service": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "discount": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "vat": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "stamp_duty": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "net": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            }
+          },
+          "run_date": null,
+          "user": null
+        },
+        "document_type": "invoice"
+      },
+      {
+        "kind": "invoice",
+        "page": 7,
+        "data": {
+          "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+          "document_title": "كشف تفاصيل الخدمات",
+          "print_date": "4/26/25 12:02PM",
+          "patient": {
+            "name": "اسماء احمد راشد راشد",
+            "admission_no": "EP250014858",
+            "medical_no": "U2500010577",
+            "status": "حالة مستشفى"
+          },
+          "payer": "شركة ميثاق للتأمين",
+          "agreement": "هيئة الرقابة الإدارية",
+          "doctor": "Abdulghani Alfitori / عبدالغني الفيتوري",
+          "specialty": "نساء وتوليد",
+          "room": {
+            "number": "105-1",
+            "type": "غرفة زوجية"
+          },
+          "stay": {
+            "from_date": "24/04/2025",
+            "from_time": "09:08",
+            "to_date": "26/04/2025",
+            "to_time": "12:02"
+          },
+          "sections": [
+            {
+              "section_name": "أدوية و مستلزمات طبية",
+              "items": [
+                {
+                  "code": "GLO00000019",
+                  "description": "Surgical gloves latex pre-powdered sterile size 7.5",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "8:58",
+                  "net_price": 3.91,
+                  "patient_share": 0.0,
+                  "payer_share": 3.91
+                },
+                {
+                  "code": "SYR00000016",
+                  "description": "Syringe 20ml",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "8:58",
+                  "net_price": 2.39,
+                  "patient_share": 0.0,
+                  "payer_share": 2.39
+                },
+                {
+                  "code": "CL017000003",
+                  "description": "FRAXIPARINE 0.3ML 10INJ - IN",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "8:58",
+                  "net_price": 36.8,
+                  "patient_share": 0.0,
+                  "payer_share": 36.8
+                },
+                {
+                  "code": "CL005000010",
+                  "description": "ROCEPHIN 1G INJ - IN",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "8:58",
+                  "net_price": 17.25,
+                  "patient_share": 0.0,
+                  "payer_share": 17.25
+                }
+              ],
+              "section_total": {
+                "net_price": 1386.27,
+                "patient_share": 0.0,
+                "payer_share": 1386.27
+              }
+            },
+            {
+              "section_name": "اجراءات طبية (عمليات جراحية)",
+              "items": [
+                {
+                  "code": "SUR-O01505",
+                  "description": "فتح غرفة العمليات : ولادة قصرية",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:45",
+                  "net_price": 1035.0,
+                  "patient_share": 0.0,
+                  "payer_share": 1035.0
+                },
+                {
+                  "code": "SUR-O00169",
+                  "description": "اتعاب طبيب أطفال : ولادة قصرية : ايدز",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:45",
+                  "net_price": 100.0,
+                  "patient_share": 0.0,
+                  "payer_share": 100.0
+                },
+                {
+                  "code": "SUR-O00595",
+                  "description": "اتعاب أطباء مساعدين 2 : ولادة قصرية : Abdulghani Alfitori / عبدالغني الفيتوري",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:45",
+                  "net_price": 100.0,
+                  "patient_share": 0.0,
+                  "payer_share": 100.0
+                },
+                {
+                  "code": "SUR-O01501",
+                  "description": "اتعاب مستشارين و جراحين : ولادة قصرية : Abdulghani Alfitori / عبدالغني الفيتوري",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:45",
+                  "net_price": 1000.0,
+                  "patient_share": 0.0,
+                  "payer_share": 1000.0
+                },
+                {
+                  "code": "SUR-O00918",
+                  "description": "معرص العمليات : ولادة قصرية",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:45",
+                  "net_price": 30.0,
+                  "patient_share": 0.0,
+                  "payer_share": 30.0
+                },
+                {
+                  "code": "SUR-O00921",
+                  "description": "ولادة قصرية : Circulating Nurse",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:45",
+                  "net_price": 30.0,
+                  "patient_share": 0.0,
+                  "payer_share": 30.0
+                },
+                {
+                  "code": "SUR-O00917",
+                  "description": "اتعاب في تخدير : ولادة قصرية",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:45",
+                  "net_price": 30.0,
+                  "patient_share": 0.0,
+                  "payer_share": 30.0
+                },
+                {
+                  "code": "SUR-O01502",
+                  "description": "اتعاب أطباء مساعدين : ولادة قصرية : الخامسة",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:45",
+                  "net_price": 100.0,
+                  "patient_share": 0.0,
+                  "payer_share": 100.0
+                },
+                {
+                  "code": "SUR-O01503",
+                  "description": "اتعاب أطباء تخدير : ولادة قصرية : حسام الشويبي / Hosam Shwhidi",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "11:45",
+                  "net_price": 170.0,
+                  "patient_share": 0.0,
+                  "payer_share": 170.0
+                }
+              ],
+              "section_total": {
+                "net_price": 2595.0,
+                "patient_share": 0.0,
+                "payer_share": 2595.0
+              }
+            }
+          ],
+          "summary": {
+            "total": {
+              "value": 5541.27,
+              "payer_share": 5541.27,
+              "patient_share": 0.0
+            },
+            "medical_service": {
+              "value": 0.0,
+              "payer_share": 0.0,
+              "patient_share": 0.0
+            },
+            "discount": {
+              "value": 30.0,
+              "payer_share": 30.0,
+              "patient_share": 0.0
+            },
+            "vat": {
+              "value": 0.0,
+              "payer_share": 0.0,
+              "patient_share": 0.0
+            },
+            "stamp_duty": {
+              "value": 0.0,
+              "payer_share": 0.0,
+              "patient_share": 0.0
+            },
+            "net": {
+              "value": 5511.27,
+              "payer_share": 5511.27,
+              "patient_share": 0.0
+            }
+          },
+          "run_date": null,
+          "user": null
+        },
+        "document_type": "invoice"
+      },
+      {
+        "kind": "other",
+        "page": 8,
+        "document_type": "discharge_sheet"
+      },
+      {
+        "kind": "invoice",
+        "page": 9,
+        "data": {
+          "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+          "document_title": "كشف تفاصيل الخدمات",
+          "print_date": "4/26/25 12:02PM",
+          "patient": {
+            "name": "ابن اسماء احمد راشد راشد",
+            "admission_no": "IP250000218",
+            "medical_no": "U2500015884",
+            "status": "حالة مستشفى"
+          },
+          "payer": "شركة ميثاق للتأمين",
+          "agreement": "هيئة الرقابة الإدارية",
+          "doctor": "Seham Derwish / سهام درويش",
+          "specialty": "عناية حديثي الولادة",
+          "room": {
+            "number": "Baby Cot-10",
+            "type": "Baby Cot"
+          },
+          "stay": {
+            "from_date": "24/04/2025",
+            "from_time": "12:18",
+            "to_date": "26/04/2025",
+            "to_time": "12:02"
+          },
+          "sections": [
+            {
+              "section_name": "اقامة مريض",
+              "items": [
+                {
+                  "code": "ACC0000073",
+                  "description": "Baby Cot",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "12:18",
+                  "net_price": 30.0,
+                  "patient_share": 0.0,
+                  "payer_share": 30.0
+                },
+                {
+                  "code": "ACC0000073",
+                  "description": "Baby Cot",
+                  "quantity": 1,
+                  "date": "25/04/2025",
+                  "time": "0:30",
+                  "net_price": 30.0,
+                  "patient_share": 0.0,
+                  "payer_share": 30.0
+                }
+              ],
+              "section_total": {
+                "net_price": 60.0,
+                "patient_share": 0.0,
+                "payer_share": 60.0
+              }
+            },
+            {
+              "section_name": "تحاليل طبية",
+              "items": [
+                {
+                  "code": "BIO0000001",
+                  "description": "CBC Complete Blood Count",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "1:38",
+                  "net_price": 20.0,
+                  "patient_share": 0.0,
+                  "payer_share": 20.0
+                },
+                {
+                  "code": "BIO00000011",
+                  "description": "Coombs Test Direct",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "1:38",
+                  "net_price": 20.0,
+                  "patient_share": 0.0,
+                  "payer_share": 20.0
+                },
+                {
+                  "code": "BIO00000021",
+                  "description": "Blood Group",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "1:38",
+                  "net_price": 15.0,
+                  "patient_share": 0.0,
+                  "payer_share": 15.0
+                },
+                {
+                  "code": "BIO00000036",
+                  "description": "Bilirubin Total",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "1:38",
+                  "net_price": 15.0,
+                  "patient_share": 0.0,
+                  "payer_share": 15.0
+                },
+                {
+                  "code": "BIO0000293",
+                  "description": "Bilirubin Direct",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "1:38",
+                  "net_price": 15.0,
+                  "patient_share": 0.0,
+                  "payer_share": 15.0
+                },
+                {
+                  "code": "BIO0000403",
+                  "description": "CRP C-Reactive Protein",
+                  "quantity": 1,
+                  "date": "26/04/2025",
+                  "time": "1:38",
+                  "net_price": 20.0,
+                  "patient_share": 0.0,
+                  "payer_share": 20.0
+                }
+              ],
+              "section_total": {
+                "net_price": 105.0,
+                "patient_share": 0.0,
+                "payer_share": 105.0
+              }
+            },
+            {
+              "section_name": "خدمات طبية",
+              "items": [
+                {
+                  "code": "MS00000444",
+                  "description": "نكج حديثي الولادة",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "19:28",
+                  "net_price": 5.0,
+                  "patient_share": 0.0,
+                  "payer_share": 5.0
+                }
+              ],
+              "section_total": {
+                "net_price": 5.0,
+                "patient_share": 0.0,
+                "payer_share": 5.0
+              }
+            }
+          ],
+          "summary": {
+            "total": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "medical_service": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "discount": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "vat": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "stamp_duty": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            },
+            "net": {
+              "value": null,
+              "payer_share": null,
+              "patient_share": null
+            }
+          },
+          "run_date": null,
+          "user": null
+        },
+        "document_type": "invoice"
+      },
+      {
+        "kind": "invoice",
+        "page": 10,
+        "data": {
+          "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+          "document_title": "كشف تفاصيل الخدمات",
+          "print_date": "4/26/25 12:02PM",
+          "patient": {
+            "name": "ابن اسماء احمد راشد راشد",
+            "admission_no": "IP250000218",
+            "medical_no": "U2500015884",
+            "status": "حالة مستشفى"
+          },
+          "payer": "شركة ميثاق للتأمين",
+          "agreement": "هيئة الرقابة الإدارية",
+          "doctor": "Seham Derwish / سهام درويش",
+          "specialty": "عناية حديثي الولادة",
+          "room": {
+            "number": "Baby Cot-10",
+            "type": "Baby Cot"
+          },
+          "stay": {
+            "from_date": "24/04/2025",
+            "from_time": "12:18",
+            "to_date": "26/04/2025",
+            "to_time": "12:02"
+          },
+          "sections": [
+            {
+              "section_name": "أدوية و مستلزمات طبية",
+              "items": [
+                {
+                  "code": "GA000000038",
+                  "description": "Lap sponge abdominal gauze) x-ray blue 45x45",
+                  "quantity": 2,
+                  "date": "24/04/2025",
+                  "time": "19:28",
+                  "net_price": 11.71,
+                  "patient_share": 0.0,
+                  "payer_share": 11.71
+                },
+                {
+                  "code": "MASK0000001",
+                  "description": "O2 mask size S",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "19:28",
+                  "net_price": 3.01,
+                  "patient_share": 0.0,
+                  "payer_share": 3.01
+                },
+                {
+                  "code": "SCA00000031",
+                  "description": "Carbon steel blade size 25",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "19:28",
+                  "net_price": 1.2,
+                  "patient_share": 0.0,
+                  "payer_share": 1.2
+                },
+                {
+                  "code": "SUC00000025",
+                  "description": "Cap-cone type suction catheter size 6F",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "19:28",
+                  "net_price": 1.51,
+                  "patient_share": 0.0,
+                  "payer_share": 1.51
+                },
+                {
+                  "code": "SUC00000026",
+                  "description": "Cap-cone type suction catheter size 8F",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "19:28",
+                  "net_price": 1.51,
+                  "patient_share": 0.0,
+                  "payer_share": 1.51
+                },
+                {
+                  "code": "SYR00000029",
+                  "description": "Insulin syringe size 1.0cc/ml 27G,28G",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "19:28",
+                  "net_price": 1.29,
+                  "patient_share": 0.0,
+                  "payer_share": 1.29
+                },
+                {
+                  "code": "MASK0000073",
+                  "description": "NASAL CANNULA NEONATE",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "19:28",
+                  "net_price": 3.06,
+                  "patient_share": 0.0,
+                  "payer_share": 3.06
+                },
+                {
+                  "code": "GEN00000044",
+                  "description": "UNDER BED",
+                  "quantity": 2,
+                  "date": "24/04/2025",
+                  "time": "19:28",
+                  "net_price": 5.96,
+                  "patient_share": 0.0,
+                  "payer_share": 5.96
+                },
+                {
+                  "code": "SUC00000067",
+                  "description": "Yanker suction",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "19:28",
+                  "net_price": 11.39,
+                  "patient_share": 0.0,
+                  "payer_share": 11.39
+                },
+                {
+                  "code": "GEN00000059",
+                  "description": "CORD CLAMP",
+                  "quantity": 2,
+                  "date": "24/04/2025",
+                  "time": "19:28",
+                  "net_price": 9.2,
+                  "patient_share": 0.0,
+                  "payer_share": 9.2
+                },
+                {
+                  "code": "CL019000003",
+                  "description": "VITAMIN K1 10mg/ml - IN",
+                  "quantity": 1,
+                  "date": "24/04/2025",
+                  "time": "19:28",
+                  "net_price": 17.25,
+                  "patient_share": 0.0,
+                  "payer_share": 17.25
+                }
+              ],
+              "section_total": {
+                "net_price": 67.09,
+                "patient_share": 0.0,
+                "payer_share": 67.09
+              }
+            }
+          ],
+          "summary": {
+            "total": {
+              "value": 237.09,
+              "payer_share": 237.09,
+              "patient_share": 0.0
+            },
+            "medical_service": {
+              "value": 0.0,
+              "payer_share": 0.0,
+              "patient_share": 0.0
+            },
+            "discount": {
+              "value": 0.0,
+              "payer_share": 0.0,
+              "patient_share": 0.0
+            },
+            "vat": {
+              "value": 0.0,
+              "payer_share": 0.0,
+              "patient_share": 0.0
+            },
+            "stamp_duty": {
+              "value": 0.0,
+              "payer_share": 0.0,
+              "patient_share": 0.0
+            },
+            "net": {
+              "value": 237.09,
+              "payer_share": 237.09,
+              "patient_share": 0.0
+            }
+          },
+          "run_date": null,
+          "user": null
+        },
+        "document_type": "invoice"
+      },
+      {
+        "kind": "skipped",
+        "page": 11,
+        "reason": "passport_only"
+      },
+      {
+        "kind": "id_cards",
+        "page": 12,
+        "cards": [
+          {
+            "page": 12,
+            "source": "detector",
+            "data": {
+              "card_number": "ACA-2501-00863-S02",
+              "employee_name": "ضو امدلل عبدالله محمد",
+              "beneficiary_name": "اسماء احمد راشد راشد",
+              "date_of_birth": "1987-11-25",
+              "validity_period": {
+                "start_date": "2025-02-17",
+                "end_date": "2026-02-16"
+              }
+            }
+          }
+        ],
+        "errors": []
+      }
+    ]
+  }
+}

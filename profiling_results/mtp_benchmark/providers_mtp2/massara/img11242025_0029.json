@@ -1,0 +1,119 @@
+{
+  "task_id": "f64f52b0-145d-41ca-8fc3-6ad122d1d178",
+  "filename": "img11242025_0029.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901803.0570676,
+  "raw_pages_path": "/data/results/f64f52b0-145d-41ca-8fc3-6ad122d1d178.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "كشوفات",
+      "patient": {
+        "file_number": "1106177",
+        "name": "دانه سالم الطيب",
+        "company": "شركة ميثاق للتأمين",
+        "organization": "هيئة الرقابة الادراية",
+        "employee_number": "ACA-2501-06997-C06",
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "10.04.2025",
+        "invoice_number": null
+      },
+      "pages": [
+        1
+      ],
+      "sections": [
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": null,
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "10/04/2025",
+              "time": "7:17 pm",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": null,
+              "description": "تحليل الحديد في الدم",
+              "english_description": "Ferritin",
+              "date": "10/04/2025",
+              "time": "7:24 pm",
+              "quantity": 1,
+              "unit_price": 54.0,
+              "net_price": 54.0
+            },
+            {
+              "code": null,
+              "description": "تحليل هرمون الغدة الدرقية",
+              "english_description": "TSH",
+              "date": "10/04/2025",
+              "time": "7:24 pm",
+              "quantity": 1,
+              "unit_price": 40.0,
+              "net_price": 40.0
+            }
+          ],
+          "section_total": {
+            "net_price": 109.0
+          }
+        },
+        {
+          "section_name": "كشوفات",
+          "items": [
+            {
+              "code": null,
+              "description": "+++كشف طبيب",
+              "english_description": null,
+              "date": "10/04/2025",
+              "time": "5:25 pm",
+              "quantity": 1,
+              "unit_price": 38.0,
+              "net_price": 38.0
+            }
+          ],
+          "section_total": {
+            "net_price": 38.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 147.0,
+        "paid": null,
+        "remaining": null
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 3,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-06997-C06",
+        "employee_name": "هند البدرى محمد الميلادي",
+        "beneficiary_name": "دانه سالم مصباح الطيب",
+        "date_of_birth": "2015-03-03",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 2,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

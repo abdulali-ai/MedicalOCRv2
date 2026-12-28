@@ -1,0 +1,83 @@
+[
+  {
+    "suite": "single_scanned_claim2",
+    "pipeline": "scanned",
+    "concurrent": false,
+    "wall_s": 18.541,
+    "total_pdfs": 1,
+    "total_pages": 3,
+    "pages_per_sec": 0.162,
+    "sec_per_page": 6.18,
+    "vllm_requests": 5,
+    "prompt_tokens": 31198,
+    "generation_tokens": 2145,
+    "prompt_tok_per_s": 1682.6,
+    "gen_tok_per_s": 115.7,
+    "prefix_cache_hit_pct": 0.0,
+    "mean_e2e_req_s": 5.918,
+    "mean_ttft_s": 1.511,
+    "mean_prefill_s": 0.838,
+    "mean_decode_s": 4.407,
+    "mean_queue_s": 0.447,
+    "mean_itl_ms": 10.3,
+    "vllm_metrics_diff": {
+      "prefix_cache_queries_total": 31198.0,
+      "prefix_cache_hits_total": 0.0,
+      "mm_cache_queries_total": 20.0,
+      "mm_cache_hits_total": 7.0,
+      "prompt_tokens_total": 31198.0,
+      "generation_tokens_total": 2145.0,
+      "request_success_total[stop]": 5.0,
+      "request_success_total[length]": 0.0,
+      "request_success_total[abort]": 0.0,
+      "request_success_total[error]": 0.0,
+      "request_success_total[repetition]": 0.0,
+      "time_to_first_token_seconds_count": 5.0,
+      "time_to_first_token_seconds_sum": 7.556849002838135,
+      "inter_token_latency_seconds_count": 2140.0,
+      "inter_token_latency_seconds_sum": 22.0358034549281,
+      "e2e_request_latency_seconds_count": 5.0,
+      "e2e_request_latency_seconds_sum": 29.58825135231018,
+      "request_queue_time_seconds_count": 5.0,
+      "request_queue_time_seconds_sum": 2.2367076850496233,
+      "request_inference_time_seconds_count": 5.0,
+      "request_inference_time_seconds_sum": 26.225056890863925,
+      "request_prefill_time_seconds_count": 5.0,
+      "request_prefill_time_seconds_sum": 4.189253435935825,
+      "request_decode_time_seconds_count": 5.0,
+      "request_decode_time_seconds_sum": 22.0358034549281
+    },
+    "gpu_telemetry": {
+      "n_samples": 142,
+      "gpu_util_mean_pct": 90.85,
+      "gpu_util_max_pct": 100.0,
+      "gpu_util_p50_pct": 100.0,
+      "gpu_idle_le5_pct": 9.15,
+      "gpu_low_lt30_pct": 9.15,
+      "gpu_high_ge80_pct": 90.85,
+      "power_mean_w": 187.2,
+      "power_max_w": 250.2,
+      "sm_clock_mean_mhz": 2769.0,
+      "mem_used_max_mib": 13660.0
+    },
+    "jobs": [
+      {
+        "task_id": "79b720b9-b516-446d-b6ff-4d05210d0300",
+        "template": "janzour",
+        "file": "Claim 2.pdf",
+        "pipeline": "scanned",
+        "status": "completed",
+        "pages": 3,
+        "page_kinds": {
+          "invoice": 2,
+          "id_cards": 1
+        },
+        "invoices_count": 1,
+        "id_cards_count": 1,
+        "errors_count": 0,
+        "elapsed_s": 18.541,
+        "upload_s": 0.013
+      }
+    ]
+  }
+]

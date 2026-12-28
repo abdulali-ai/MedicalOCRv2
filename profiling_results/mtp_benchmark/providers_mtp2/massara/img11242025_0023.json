@@ -1,0 +1,99 @@
+{
+  "task_id": "30f4ea78-e3f7-4569-b6ae-3397cee9296c",
+  "filename": "img11242025_0023.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901783.4281185,
+  "raw_pages_path": "/data/results/30f4ea78-e3f7-4569-b6ae-3397cee9296c.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "خدمات أخرى",
+      "patient": {
+        "file_number": "1107444",
+        "name": "لجين شرف الدين المطردي",
+        "company": "شركة ميثاق للتأمين",
+        "organization": "هيئة الرقابة الادراية",
+        "employee_number": "ACA-2501-00404-C06",
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "17.04.2025",
+        "invoice_number": null
+      },
+      "pages": [
+        1
+      ],
+      "sections": [
+        {
+          "section_name": "خدمات أخرى",
+          "items": [
+            {
+              "code": null,
+              "description": "Cryotherapy 5",
+              "english_description": "Cryotherapy 5",
+              "date": "17/04/2025",
+              "time": "4:57 pm",
+              "quantity": 1,
+              "unit_price": 94.0,
+              "net_price": 94.0
+            }
+          ],
+          "section_total": {
+            "net_price": 94.0
+          }
+        },
+        {
+          "section_name": "كشوفات",
+          "items": [
+            {
+              "code": null,
+              "description": "+++كشف طبيب",
+              "english_description": null,
+              "date": "17/04/2025",
+              "time": "4:46 pm",
+              "quantity": 1,
+              "unit_price": 38.0,
+              "net_price": 38.0
+            }
+          ],
+          "section_total": {
+            "net_price": 38.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 132.0,
+        "paid": null,
+        "remaining": null
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 2,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-00404-C06",
+        "employee_name": "شرف الدين حسن احمد المطردي",
+        "beneficiary_name": "لجين شرف الدين حسن المطردي",
+        "date_of_birth": "2004-05-29",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 3,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

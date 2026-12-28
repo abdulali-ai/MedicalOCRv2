@@ -1,0 +1,307 @@
+{
+  "task_id": "2e87c34d-31c7-4c5e-98b4-730a5eb775d7",
+  "filename": "10.pdf",
+  "batch_id": null,
+  "template": "musafat",
+  "processed_at": 1796901848.7380178,
+  "raw_pages_path": "/data/results/2e87c34d-31c7-4c5e-98b4-730a5eb775d7.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "AL MUASAFAT CLINIC",
+      "document_title": "فاتورة إيواء",
+      "patient": {
+        "file_number": "454993",
+        "name": "جمال علي محمد قشوط",
+        "company": "شركة ميثاق التأمين",
+        "organization": "الرقابة الإدارية",
+        "employee_number": "ca-2501-02601-e01",
+        "relationship": "نفسه"
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "31.07.2025",
+        "invoice_number": "26307"
+      },
+      "pages": [
+        3
+      ],
+      "sections": [
+        {
+          "section_name": "كشوفات",
+          "items": [
+            {
+              "code": "222301",
+              "description": "كشف طبيب",
+              "english_description": "Examination",
+              "date": "31.07.2025",
+              "time": "16:51",
+              "quantity": 1,
+              "unit_price": 30.0,
+              "net_price": 30.0
+            }
+          ],
+          "section_total": {
+            "net_price": 30.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 30.0,
+        "paid": 0.0,
+        "remaining": 30.0
+      }
+    },
+    {
+      "hospital_name": "AL MUASAFAT CLINIC",
+      "document_title": "فاتورة إيواء",
+      "patient": {
+        "file_number": "454993",
+        "name": "جمال علي محمد قشوط",
+        "company": "شركة ميثاق التأمين",
+        "organization": "الرقابة الإدارية",
+        "employee_number": "ca-2501-02601-e01",
+        "relationship": "نفسه"
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "31.07.2025",
+        "invoice_number": "26309"
+      },
+      "pages": [
+        6
+      ],
+      "sections": [
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": "211159",
+              "description": "انزيم الكبد",
+              "english_description": "Alk. Phosphatase",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "211152",
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "31.07.2025",
+              "time": "15:12",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "211118",
+              "description": "تحليل الكولور",
+              "english_description": "CL-",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": "211042",
+              "description": "تحليل البروتين النشط",
+              "english_description": "CRP",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 35.0,
+              "net_price": 35.0
+            },
+            {
+              "code": "211032",
+              "description": "تحليل الصفير المباشر",
+              "english_description": "D. Bilirubin",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "211014",
+              "description": "تحليل انزيم الكبد",
+              "english_description": "Gamma GT",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "211043",
+              "description": "تحليل انزيم الكبد",
+              "english_description": "GOT",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "211009",
+              "description": "تحليل انزيم الكبد",
+              "english_description": "GPT",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "211007",
+              "description": "تحليل كولسترول العالي",
+              "english_description": "HDL-Cholesterol",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 30.0,
+              "net_price": 30.0
+            },
+            {
+              "code": "211117",
+              "description": "تحليل املاح الدم",
+              "english_description": "K+",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "211006",
+              "description": "تحليل الكولسترول المنخفض",
+              "english_description": "LDL-Cholesterol",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 30.0,
+              "net_price": 30.0
+            },
+            {
+              "code": "211116",
+              "description": "تحليل املاح الدم",
+              "english_description": "Na+",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "211004",
+              "description": "تحليل الدهون",
+              "english_description": "S. Cholesterol",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "211002",
+              "description": "تحليل وظائف الكلية",
+              "english_description": "S. Creatinine",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "211005",
+              "description": "تحليل الدهون الثلاثية",
+              "english_description": "S. Triglycerides",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "211001",
+              "description": "تحليل يوريا",
+              "english_description": "S. Urea",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": "211008",
+              "description": "تحليل الصفير في الدم",
+              "english_description": "T.Bilirubin",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "211056",
+              "description": "تحليل هرمون الغدة الدرقية",
+              "english_description": "TSH",
+              "date": "31.07.2025",
+              "time": "15:11",
+              "quantity": 1,
+              "unit_price": 45.0,
+              "net_price": 45.0
+            }
+          ],
+          "section_total": {
+            "net_price": 340.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 340.0,
+        "paid": 0.0,
+        "remaining": 340.0
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 2,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-02601-E01",
+        "employee_name": "جمال علي محمد قشوط",
+        "beneficiary_name": null,
+        "date_of_birth": "1984-10-19",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 1,
+      "document_type": "other_document"
+    },
+    {
+      "page": 4,
+      "document_type": "other_document"
+    },
+    {
+      "page": 5,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

@@ -152,9 +152,9 @@ def _image_part(encoded: str) -> dict:
     }
 
 
-def _jpeg_base64(image: Image.Image) -> str:
+def _jpeg_base64(image: Image.Image, quality: int = 90) -> str:
     buffer = BytesIO()
-    image.save(buffer, format="JPEG", quality=90)
+    image.save(buffer, format="JPEG", quality=quality)
     return base64.b64encode(buffer.getvalue()).decode("ascii")
 
 
@@ -212,7 +212,7 @@ def _prepare_encoded_query(
             return _jpeg_base64(query)
         if examples and isinstance(examples[0], IdCardExample):
             query = _fit_query_with_examples(image, template, max_tokens, examples, "ID-card")
-            return _jpeg_base64(query)
+            return _jpeg_base64(query, quality=95)
         if examples:
             query = _fit_query_with_examples(image, template, max_tokens, examples, "Classifier")
             return _jpeg_base64(query)

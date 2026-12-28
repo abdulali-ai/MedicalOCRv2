@@ -1,0 +1,783 @@
+[
+  {
+    "provider": "massara",
+    "total_pdfs": 18,
+    "total_pages": 87,
+    "wall_s": 101.23,
+    "pages_per_sec": 0.859,
+    "gen_tok_per_s": 290.9,
+    "spec_acc_pct": 98.35,
+    "spec_mean_len": 2.963,
+    "field_match_pct": 99.04,
+    "field_exact": "2775/2802",
+    "numeric_match_pct": 100.0,
+    "numeric_exact": "956/956",
+    "id_card_match_pct": 92.36,
+    "id_card_exact": "133/144",
+    "items_ref_vs_got": "257 -> 257",
+    "totals_exact_pdfs": "18/18",
+    "total_errors": 1,
+    "per_pdf": [
+      {
+        "file": "img11242025_0014 (1).pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 23,
+        "elapsed_s": 61.54,
+        "field_match_pct": 99.68,
+        "num_match_pct": 100.0,
+        "num_exact": "448/448",
+        "ref_items": 127,
+        "got_items": 127,
+        "ref_totals": [
+          10566.0,
+          179.8,
+          9.3,
+          43.4,
+          55.8,
+          18.6,
+          114.7,
+          99.2,
+          74.4,
+          220.1
+        ],
+        "got_totals": [
+          10566.0,
+          179.8,
+          9.3,
+          43.4,
+          55.8,
+          18.6,
+          114.7,
+          99.2,
+          74.4,
+          220.1
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0015.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 3,
+        "elapsed_s": 59.73,
+        "field_match_pct": 97.22,
+        "num_match_pct": 100.0,
+        "num_exact": "62/62",
+        "ref_items": 19,
+        "got_items": 19,
+        "ref_totals": [
+          611.0
+        ],
+        "got_totals": [
+          611.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0016.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 3,
+        "elapsed_s": 56.1,
+        "field_match_pct": 99.19,
+        "num_match_pct": 100.0,
+        "num_exact": "41/41",
+        "ref_items": 12,
+        "got_items": 12,
+        "ref_totals": [
+          455.0
+        ],
+        "got_totals": [
+          455.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0017.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 3,
+        "elapsed_s": 52.5,
+        "field_match_pct": 97.62,
+        "num_match_pct": 100.0,
+        "num_exact": "26/26",
+        "ref_items": 7,
+        "got_items": 7,
+        "ref_totals": [
+          328.0
+        ],
+        "got_totals": [
+          328.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0018.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 3,
+        "elapsed_s": 58.99,
+        "field_match_pct": 100.0,
+        "num_match_pct": 100.0,
+        "num_exact": "50/50",
+        "ref_items": 15,
+        "got_items": 15,
+        "ref_totals": [
+          401.0
+        ],
+        "got_totals": [
+          401.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0019.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 8,
+        "elapsed_s": 60.78,
+        "field_match_pct": 99.58,
+        "num_match_pct": 100.0,
+        "num_exact": "86/86",
+        "ref_items": 22,
+        "got_items": 22,
+        "ref_totals": [
+          25985.0,
+          421.73
+        ],
+        "got_totals": [
+          25985.0,
+          421.73
+        ],
+        "total_exact": true,
+        "errors": 1,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0020.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 5,
+        "elapsed_s": 3.7,
+        "field_match_pct": 100.0,
+        "num_match_pct": 100.0,
+        "num_exact": "5/5",
+        "ref_items": 0,
+        "got_items": 0,
+        "ref_totals": [],
+        "got_totals": [],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0021.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 5,
+        "elapsed_s": 16.76,
+        "field_match_pct": 100.0,
+        "num_match_pct": 100.0,
+        "num_exact": "27/27",
+        "ref_items": 5,
+        "got_items": 5,
+        "ref_totals": [
+          10762.5
+        ],
+        "got_totals": [
+          10762.5
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0022.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 3,
+        "elapsed_s": 15.67,
+        "field_match_pct": 95.45,
+        "num_match_pct": 100.0,
+        "num_exact": "11/11",
+        "ref_items": 2,
+        "got_items": 2,
+        "ref_totals": [
+          250.0
+        ],
+        "got_totals": [
+          250.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0023.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 3,
+        "elapsed_s": 16.03,
+        "field_match_pct": 100.0,
+        "num_match_pct": 100.0,
+        "num_exact": "12/12",
+        "ref_items": 2,
+        "got_items": 2,
+        "ref_totals": [
+          132.0
+        ],
+        "got_totals": [
+          132.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0024.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 4,
+        "elapsed_s": 18.15,
+        "field_match_pct": 100.0,
+        "num_match_pct": 100.0,
+        "num_exact": "32/32",
+        "ref_items": 8,
+        "got_items": 8,
+        "ref_totals": [
+          394.0
+        ],
+        "got_totals": [
+          394.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0025.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 3,
+        "elapsed_s": 17.08,
+        "field_match_pct": 100.0,
+        "num_match_pct": 100.0,
+        "num_exact": "18/18",
+        "ref_items": 4,
+        "got_items": 4,
+        "ref_totals": [
+          167.0
+        ],
+        "got_totals": [
+          167.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0026.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 3,
+        "elapsed_s": 15.73,
+        "field_match_pct": 94.44,
+        "num_match_pct": 100.0,
+        "num_exact": "8/8",
+        "ref_items": 1,
+        "got_items": 1,
+        "ref_totals": [
+          38.0
+        ],
+        "got_totals": [
+          38.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0027.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 3,
+        "elapsed_s": 17.91,
+        "field_match_pct": 98.72,
+        "num_match_pct": 100.0,
+        "num_exact": "24/24",
+        "ref_items": 6,
+        "got_items": 6,
+        "ref_totals": [
+          198.0
+        ],
+        "got_totals": [
+          198.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0028.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 5,
+        "elapsed_s": 17.9,
+        "field_match_pct": 100.0,
+        "num_match_pct": 100.0,
+        "num_exact": "26/26",
+        "ref_items": 6,
+        "got_items": 6,
+        "ref_totals": [
+          840.0
+        ],
+        "got_totals": [
+          840.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0029.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 3,
+        "elapsed_s": 17.53,
+        "field_match_pct": 98.39,
+        "num_match_pct": 100.0,
+        "num_exact": "18/18",
+        "ref_items": 4,
+        "got_items": 4,
+        "ref_totals": [
+          147.0
+        ],
+        "got_totals": [
+          147.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img11242025_0030.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 3,
+        "elapsed_s": 21.42,
+        "field_match_pct": 98.08,
+        "num_match_pct": 100.0,
+        "num_exact": "53/53",
+        "ref_items": 16,
+        "got_items": 16,
+        "ref_totals": [
+          531.0
+        ],
+        "got_totals": [
+          531.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "img12112025_0012.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 4,
+        "elapsed_s": 16.43,
+        "field_match_pct": 88.64,
+        "num_match_pct": 100.0,
+        "num_exact": "9/9",
+        "ref_items": 1,
+        "got_items": 1,
+        "ref_totals": [
+          30.0
+        ],
+        "got_totals": [
+          30.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      }
+    ]
+  },
+  {
+    "provider": "musafat",
+    "total_pdfs": 5,
+    "total_pages": 42,
+    "wall_s": 44.15,
+    "pages_per_sec": 0.951,
+    "gen_tok_per_s": 236.2,
+    "spec_acc_pct": 98.83,
+    "spec_mean_len": 2.971,
+    "field_match_pct": 94.07,
+    "field_exact": "984/1046",
+    "numeric_match_pct": 94.79,
+    "numeric_exact": "346/365",
+    "id_card_match_pct": 90.62,
+    "id_card_exact": "29/32",
+    "items_ref_vs_got": "83 -> 79",
+    "totals_exact_pdfs": "5/5",
+    "total_errors": 0,
+    "per_pdf": [
+      {
+        "file": "10.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 6,
+        "elapsed_s": 41.65,
+        "field_match_pct": 98.51,
+        "num_match_pct": 100.0,
+        "num_exact": "71/71",
+        "ref_items": 19,
+        "got_items": 19,
+        "ref_totals": [
+          30.0,
+          340.0
+        ],
+        "got_totals": [
+          30.0,
+          340.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "6.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 3,
+        "elapsed_s": 27.22,
+        "field_match_pct": 91.67,
+        "num_match_pct": 100.0,
+        "num_exact": "10/10",
+        "ref_items": 1,
+        "got_items": 1,
+        "ref_totals": [
+          40.0
+        ],
+        "got_totals": [
+          40.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "7.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 11,
+        "elapsed_s": 36.62,
+        "field_match_pct": 98.94,
+        "num_match_pct": 100.0,
+        "num_exact": "61/61",
+        "ref_items": 10,
+        "got_items": 10,
+        "ref_totals": [
+          30.0,
+          13.0,
+          15.0,
+          50.0,
+          45.0
+        ],
+        "got_totals": [
+          30.0,
+          13.0,
+          15.0,
+          50.0,
+          45.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "8.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 6,
+        "elapsed_s": 39.49,
+        "field_match_pct": 95.68,
+        "num_match_pct": 100.0,
+        "num_exact": "59/59",
+        "ref_items": 14,
+        "got_items": 14,
+        "ref_totals": [
+          6373.0,
+          22.0
+        ],
+        "got_totals": [
+          6373.0,
+          22.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "9.pdf",
+        "ref_dir": "2026-11-27",
+        "pages": 16,
+        "elapsed_s": 44.11,
+        "field_match_pct": 89.74,
+        "num_match_pct": 88.41,
+        "num_exact": "145/164",
+        "ref_items": 39,
+        "got_items": 35,
+        "ref_totals": [
+          21180.0,
+          39.0,
+          43.0,
+          15.0,
+          15.0,
+          172.0
+        ],
+        "got_totals": [
+          21180.0,
+          39.0,
+          43.0,
+          15.0,
+          15.0,
+          172.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": [
+          [
+            "invoices[0].pages[2]",
+            14,
+            null
+          ],
+          [
+            "invoices[0].sections[4].items[1].net_price",
+            295.0,
+            null
+          ],
+          [
+            "invoices[0].sections[4].items[1].quantity",
+            1,
+            null
+          ],
+          [
+            "invoices[0].sections[4].items[1].unit_price",
+            295.0,
+            null
+          ],
+          [
+            "invoices[0].sections[4].section_total.net_price",
+            10695.0,
+            10400.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "safwa",
+    "total_pdfs": 5,
+    "total_pages": 30,
+    "wall_s": 38.96,
+    "pages_per_sec": 0.77,
+    "gen_tok_per_s": 368.8,
+    "spec_acc_pct": 97.84,
+    "spec_mean_len": 2.952,
+    "field_match_pct": 78.77,
+    "field_exact": "1050/1333",
+    "numeric_match_pct": 89.6,
+    "numeric_exact": "534/596",
+    "id_card_match_pct": 62.5,
+    "id_card_exact": "15/24",
+    "items_ref_vs_got": "123 -> 118",
+    "totals_exact_pdfs": "3/5",
+    "total_errors": 0,
+    "per_pdf": [
+      {
+        "file": "1.pdf",
+        "ref_dir": "2026-11-17",
+        "pages": 7,
+        "elapsed_s": 38.94,
+        "field_match_pct": 89.89,
+        "num_match_pct": 98.33,
+        "num_exact": "413/420",
+        "ref_items": 95,
+        "got_items": 94,
+        "ref_totals": [
+          5080.1,
+          5080.1
+        ],
+        "got_totals": [
+          5080.1,
+          5080.1
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": [
+          [
+            "invoices[1].sections[4].items[13].net_price",
+            42.0,
+            null
+          ],
+          [
+            "invoices[1].sections[4].items[13].patient_share",
+            0.0,
+            null
+          ],
+          [
+            "invoices[1].sections[4].items[13].payer_share",
+            42.0,
+            null
+          ],
+          [
+            "invoices[1].sections[4].items[13].quantity",
+            1,
+            null
+          ],
+          [
+            "invoices[1].sections[5].items[10].quantity",
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "file": "2.pdf",
+        "ref_dir": "2026-11-17",
+        "pages": 9,
+        "elapsed_s": 30.79,
+        "field_match_pct": 88.37,
+        "num_match_pct": 97.75,
+        "num_exact": "87/89",
+        "ref_items": 11,
+        "got_items": 11,
+        "ref_totals": [
+          5709.04
+        ],
+        "got_totals": [
+          5709.04
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": [
+          [
+            "invoices[0].sections[3].items[0].quantity",
+            1,
+            2
+          ],
+          [
+            "invoices[0].sections[3].section_total.patient_share",
+            0.0,
+            null
+          ]
+        ]
+      },
+      {
+        "file": "3.pdf",
+        "ref_dir": "2026-11-17",
+        "pages": 3,
+        "elapsed_s": 25.76,
+        "field_match_pct": 70.73,
+        "num_match_pct": 100.0,
+        "num_exact": "7/7",
+        "ref_items": 1,
+        "got_items": 1,
+        "ref_totals": [
+          25.0
+        ],
+        "got_totals": [
+          25.0
+        ],
+        "total_exact": true,
+        "errors": 0,
+        "sample_num_diffs": []
+      },
+      {
+        "file": "4.pdf",
+        "ref_dir": "2026-11-17",
+        "pages": 5,
+        "elapsed_s": 27.93,
+        "field_match_pct": 44.05,
+        "num_match_pct": 44.44,
+        "num_exact": "8/18",
+        "ref_items": 2,
+        "got_items": 2,
+        "ref_totals": [
+          1.85
+        ],
+        "got_totals": [
+          0.6,
+          1.25
+        ],
+        "total_exact": false,
+        "errors": 0,
+        "sample_num_diffs": [
+          [
+            "invoices[0].pages[1]",
+            2,
+            null
+          ],
+          [
+            "invoices[0].sections[1].items[0].net_price",
+            1.25,
+            null
+          ],
+          [
+            "invoices[0].sections[1].items[0].quantity",
+            1,
+            null
+          ],
+          [
+            "invoices[0].sections[1].items[0].unit_price",
+            1.25,
+            null
+          ],
+          [
+            "invoices[0].sections[1].section_total.net_price",
+            1.25,
+            null
+          ]
+        ]
+      },
+      {
+        "file": "8(1).pdf",
+        "ref_dir": "2026-11-15",
+        "pages": 6,
+        "elapsed_s": 29.71,
+        "field_match_pct": 36.22,
+        "num_match_pct": 30.65,
+        "num_exact": "19/62",
+        "ref_items": 14,
+        "got_items": 10,
+        "ref_totals": [
+          6373.0,
+          22.0
+        ],
+        "got_totals": [
+          5080.1,
+          22.0
+        ],
+        "total_exact": false,
+        "errors": 0,
+        "sample_num_diffs": [
+          [
+            "invoices[0].sections[0].items[0].net_price",
+            35.0,
+            1367.8
+          ],
+          [
+            "invoices[0].sections[0].items[0].unit_price",
+            35.0,
+            1367.8
+          ],
+          [
+            "invoices[0].sections[0].items[1].net_price",
+            40.0,
+            1089.0
+          ],
+          [
+            "invoices[0].sections[0].items[1].unit_price",
+            40.0,
+            1089.0
+          ],
+          [
+            "invoices[0].sections[0].items[2].net_price",
+            50.0,
+            274.4
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,169 @@
+{
+  "provider": "musafat",
+  "total_pdfs": 5,
+  "total_pages": 42,
+  "wall_s": 44.15,
+  "pages_per_sec": 0.951,
+  "gen_tok_per_s": 236.2,
+  "spec_acc_pct": 98.83,
+  "spec_mean_len": 2.971,
+  "field_match_pct": 94.07,
+  "field_exact": "984/1046",
+  "numeric_match_pct": 94.79,
+  "numeric_exact": "346/365",
+  "id_card_match_pct": 90.62,
+  "id_card_exact": "29/32",
+  "items_ref_vs_got": "83 -> 79",
+  "totals_exact_pdfs": "5/5",
+  "total_errors": 0,
+  "per_pdf": [
+    {
+      "file": "10.pdf",
+      "ref_dir": "2026-11-27",
+      "pages": 6,
+      "elapsed_s": 41.65,
+      "field_match_pct": 98.51,
+      "num_match_pct": 100.0,
+      "num_exact": "71/71",
+      "ref_items": 19,
+      "got_items": 19,
+      "ref_totals": [
+        30.0,
+        340.0
+      ],
+      "got_totals": [
+        30.0,
+        340.0
+      ],
+      "total_exact": true,
+      "errors": 0,
+      "sample_num_diffs": []
+    },
+    {
+      "file": "6.pdf",
+      "ref_dir": "2026-11-27",
+      "pages": 3,
+      "elapsed_s": 27.22,
+      "field_match_pct": 91.67,
+      "num_match_pct": 100.0,
+      "num_exact": "10/10",
+      "ref_items": 1,
+      "got_items": 1,
+      "ref_totals": [
+        40.0
+      ],
+      "got_totals": [
+        40.0
+      ],
+      "total_exact": true,
+      "errors": 0,
+      "sample_num_diffs": []
+    },
+    {
+      "file": "7.pdf",
+      "ref_dir": "2026-11-27",
+      "pages": 11,
+      "elapsed_s": 36.62,
+      "field_match_pct": 98.94,
+      "num_match_pct": 100.0,
+      "num_exact": "61/61",
+      "ref_items": 10,
+      "got_items": 10,
+      "ref_totals": [
+        30.0,
+        13.0,
+        15.0,
+        50.0,
+        45.0
+      ],
+      "got_totals": [
+        30.0,
+        13.0,
+        15.0,
+        50.0,
+        45.0
+      ],
+      "total_exact": true,
+      "errors": 0,
+      "sample_num_diffs": []
+    },
+    {
+      "file": "8.pdf",
+      "ref_dir": "2026-11-27",
+      "pages": 6,
+      "elapsed_s": 39.49,
+      "field_match_pct": 95.68,
+      "num_match_pct": 100.0,
+      "num_exact": "59/59",
+      "ref_items": 14,
+      "got_items": 14,
+      "ref_totals": [
+        6373.0,
+        22.0
+      ],
+      "got_totals": [
+        6373.0,
+        22.0
+      ],
+      "total_exact": true,
+      "errors": 0,
+      "sample_num_diffs": []
+    },
+    {
+      "file": "9.pdf",
+      "ref_dir": "2026-11-27",
+      "pages": 16,
+      "elapsed_s": 44.11,
+      "field_match_pct": 89.74,
+      "num_match_pct": 88.41,
+      "num_exact": "145/164",
+      "ref_items": 39,
+      "got_items": 35,
+      "ref_totals": [
+        21180.0,
+        39.0,
+        43.0,
+        15.0,
+        15.0,
+        172.0
+      ],
+      "got_totals": [
+        21180.0,
+        39.0,
+        43.0,
+        15.0,
+        15.0,
+        172.0
+      ],
+      "total_exact": true,
+      "errors": 0,
+      "sample_num_diffs": [
+        [
+          "invoices[0].pages[2]",
+          14,
+          null
+        ],
+        [
+          "invoices[0].sections[4].items[1].net_price",
+          295.0,
+          null
+        ],
+        [
+          "invoices[0].sections[4].items[1].quantity",
+          1,
+          null
+        ],
+        [
+          "invoices[0].sections[4].items[1].unit_price",
+          295.0,
+          null
+        ],
+        [
+          "invoices[0].sections[4].section_total.net_price",
+          10695.0,
+          10400.0
+        ]
+      ]
+    }
+  ]
+}

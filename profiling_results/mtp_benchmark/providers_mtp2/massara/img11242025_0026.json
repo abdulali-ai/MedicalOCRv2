@@ -1,0 +1,81 @@
+{
+  "task_id": "88251123-5a01-496a-9002-4f5c31a61e9a",
+  "filename": "img11242025_0026.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901801.2843583,
+  "raw_pages_path": "/data/results/88251123-5a01-496a-9002-4f5c31a61e9a.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "كشوفات",
+      "patient": {
+        "file_number": "1107512",
+        "name": "وتين محمد علي البالي",
+        "company": "شركة ميثاق للتأمين",
+        "organization": "هيئة الرقابة الادراية",
+        "employee_number": "ACA-2501-07202-C05",
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "17.04.2025",
+        "invoice_number": null
+      },
+      "pages": [
+        1
+      ],
+      "sections": [
+        {
+          "section_name": "كشوفات",
+          "items": [
+            {
+              "code": null,
+              "description": "+++كشف طبيب",
+              "english_description": null,
+              "date": "17/04/2025",
+              "time": "9:40 pm",
+              "quantity": 1,
+              "unit_price": 38.0,
+              "net_price": 38.0
+            }
+          ],
+          "section_total": {
+            "net_price": 38.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 38.0,
+        "paid": null,
+        "remaining": null
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 3,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-07202-C05",
+        "employee_name": "اسماء عز الدين محمد المختار",
+        "beneficiary_name": "وتين محمد علي البالي",
+        "date_of_birth": "2021-10-27",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 2,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

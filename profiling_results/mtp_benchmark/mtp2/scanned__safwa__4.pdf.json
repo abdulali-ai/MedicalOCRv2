@@ -1,0 +1,276 @@
+{
+  "task_id": "7a86eb03-9ccc-44c2-bc6c-1d71cc56db04",
+  "filename": "4.pdf",
+  "batch_id": null,
+  "template": "safwa",
+  "processed_at": 1796899754.6204073,
+  "raw_pages_path": "/data/results/7a86eb03-9ccc-44c2-bc6c-1d71cc56db04.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "مستشفى الصفوة الدولي",
+      "document_title": "إيصال رقم: RG2500172187",
+      "print_date": null,
+      "invoice_number": "RG2500172187",
+      "patient": {
+        "name": "ملاك ابوبكر الصديق الزواوي",
+        "admission_no": "OP2500090509",
+        "medical_no": "U2111007156",
+        "status": null
+      },
+      "payer": "شركة ميثاق للتأمين (ACA)",
+      "agreement": "هيئة الرقابة الإدارية",
+      "doctor": "طبيب طوارئ",
+      "specialty": "عيادة الحقن والملاحظة",
+      "room": {
+        "number": null,
+        "type": null
+      },
+      "stay": {
+        "from_date": null,
+        "from_time": null,
+        "to_date": null,
+        "to_time": null
+      },
+      "run_date": "18/07/2025 18:15",
+      "user": "بشري.محمد",
+      "pages": [
+        1
+      ],
+      "sections": [
+        {
+          "section_name": "خدمات طبية",
+          "items": [
+            {
+              "code": "ER00000009",
+              "description": "حقنة بالعصل بدون دواء (عدد 1) بالمستلزمات",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "18:15",
+              "unit_price": 0.6,
+              "net_price": 0.6
+            }
+          ],
+          "section_total": {
+            "net_price": 0.6
+          }
+        }
+      ],
+      "document_type": "outpatient_invoice"
+    },
+    {
+      "hospital_name": "مستشفى الصفوة الدولي",
+      "document_title": "إيصال تفصيلي رقم RG2500172186",
+      "print_date": null,
+      "invoice_number": "RG2500172186",
+      "patient": {
+        "name": "ملاك ابوبكر الصديق الزواوي",
+        "admission_no": "OP2500090509",
+        "medical_no": "U2111007156",
+        "status": null
+      },
+      "payer": "شركة ميثاق للتأمين (ACA)",
+      "agreement": "هيئة الرقابة الإدارية",
+      "doctor": "طبيب طوارئ",
+      "specialty": "عيادة الحقن والملاحظة",
+      "room": {
+        "number": null,
+        "type": null
+      },
+      "stay": {
+        "from_date": null,
+        "from_time": null,
+        "to_date": null,
+        "to_time": null
+      },
+      "run_date": "18/07/2025 18:15",
+      "user": "امين الخزينة/مح.يرشب",
+      "pages": [
+        2
+      ],
+      "sections": [
+        {
+          "section_name": "أدوية و مستلزمات طبية",
+          "items": [
+            {
+              "code": "DIS00000006",
+              "description": "SYRING 5ML",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "18:15",
+              "unit_price": 1.25,
+              "net_price": 1.25
+            }
+          ],
+          "section_total": {
+            "net_price": 1.25
+          }
+        }
+      ],
+      "document_type": "outpatient_invoice"
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 5,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-03370-S02",
+        "employee_name": "امحمد محمد احمد رجب",
+        "beneficiary_name": "ملك ابوبكر الصني روادى",
+        "date_of_birth": "1996-04-20",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 3,
+      "document_type": "other_document"
+    },
+    {
+      "page": 4,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": [],
+  "raw_pages": [
+    {
+      "kind": "invoice",
+      "page": 1,
+      "data": {
+        "hospital_name": "مستشفى الصفوة الدولي",
+        "document_title": "إيصال رقم: RG2500172187",
+        "print_date": null,
+        "invoice_number": "RG2500172187",
+        "patient": {
+          "name": "ملاك ابوبكر الصديق الزواوي",
+          "admission_no": "OP2500090509",
+          "medical_no": "U2111007156",
+          "status": null
+        },
+        "payer": "شركة ميثاق للتأمين (ACA)",
+        "agreement": "هيئة الرقابة الإدارية",
+        "doctor": "طبيب طوارئ",
+        "specialty": "عيادة الحقن والملاحظة",
+        "room": {
+          "number": null,
+          "type": null
+        },
+        "stay": {
+          "from_date": null,
+          "from_time": null,
+          "to_date": null,
+          "to_time": null
+        },
+        "sections": [
+          {
+            "section_name": "خدمات طبية",
+            "items": [
+              {
+                "code": "ER00000009",
+                "description": "حقنة بالعصل بدون دواء (عدد 1) بالمستلزمات",
+                "quantity": 1,
+                "date": "18/07/2025",
+                "time": "18:15",
+                "unit_price": 0.6,
+                "net_price": 0.6
+              }
+            ],
+            "section_total": {
+              "net_price": 0.6
+            }
+          }
+        ],
+        "run_date": "18/07/2025 18:15",
+        "user": "بشري.محمد"
+      },
+      "document_type": "outpatient_invoice"
+    },
+    {
+      "kind": "invoice",
+      "page": 2,
+      "data": {
+        "hospital_name": "مستشفى الصفوة الدولي",
+        "document_title": "إيصال تفصيلي رقم RG2500172186",
+        "print_date": null,
+        "invoice_number": "RG2500172186",
+        "patient": {
+          "name": "ملاك ابوبكر الصديق الزواوي",
+          "admission_no": "OP2500090509",
+          "medical_no": "U2111007156",
+          "status": null
+        },
+        "payer": "شركة ميثاق للتأمين (ACA)",
+        "agreement": "هيئة الرقابة الإدارية",
+        "doctor": "طبيب طوارئ",
+        "specialty": "عيادة الحقن والملاحظة",
+        "room": {
+          "number": null,
+          "type": null
+        },
+        "stay": {
+          "from_date": null,
+          "from_time": null,
+          "to_date": null,
+          "to_time": null
+        },
+        "sections": [
+          {
+            "section_name": "أدوية و مستلزمات طبية",
+            "items": [
+              {
+                "code": "DIS00000006",
+                "description": "SYRING 5ML",
+                "quantity": 1,
+                "date": "18/07/2025",
+                "time": "18:15",
+                "unit_price": 1.25,
+                "net_price": 1.25
+              }
+            ],
+            "section_total": {
+              "net_price": 1.25
+            }
+          }
+        ],
+        "run_date": "18/07/2025 18:15",
+        "user": "امين الخزينة/مح.يرشب"
+      },
+      "document_type": "outpatient_invoice"
+    },
+    {
+      "kind": "other",
+      "page": 3,
+      "document_type": "other_document"
+    },
+    {
+      "kind": "other",
+      "page": 4,
+      "document_type": "other_document"
+    },
+    {
+      "kind": "id_cards",
+      "page": 5,
+      "cards": [
+        {
+          "page": 5,
+          "source": "detector",
+          "data": {
+            "card_number": "ACA-2501-03370-S02",
+            "employee_name": "امحمد محمد احمد رجب",
+            "beneficiary_name": "ملك ابوبكر الصني روادى",
+            "date_of_birth": "1996-04-20",
+            "validity_period": {
+              "start_date": "2025-02-17",
+              "end_date": "2026-02-16"
+            }
+          }
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

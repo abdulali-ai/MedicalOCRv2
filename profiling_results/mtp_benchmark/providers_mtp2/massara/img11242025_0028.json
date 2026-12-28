@@ -1,0 +1,147 @@
+{
+  "task_id": "105d31d9-f86f-4155-9172-81bf2de929e7",
+  "filename": "img11242025_0028.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901803.7193048,
+  "raw_pages_path": "/data/results/105d31d9-f86f-4155-9172-81bf2de929e7.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "كشوفات",
+      "patient": {
+        "file_number": "904034",
+        "name": "هديل فرج ابوشكيوه",
+        "company": "شركة ميثاق للتأمين",
+        "organization": "هيئة الرقابة الادراية",
+        "employee_number": "ACA-2501-07590-E01",
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "12.04.2025",
+        "invoice_number": null
+      },
+      "pages": [
+        1
+      ],
+      "sections": [
+        {
+          "section_name": "أشعة",
+          "items": [
+            {
+              "code": null,
+              "description": "L/S MRI",
+              "english_description": "L/S MRI",
+              "date": "12/04/2025",
+              "time": "11:04 pm",
+              "quantity": 1,
+              "unit_price": 313.0,
+              "net_price": 313.0
+            },
+            {
+              "code": null,
+              "description": "HIP MRI LT",
+              "english_description": "HIP MRI LT",
+              "date": "12/04/2025",
+              "time": "11:04 pm",
+              "quantity": 1,
+              "unit_price": 275.0,
+              "net_price": 275.0
+            },
+            {
+              "code": null,
+              "description": "M.R.I REPORT",
+              "english_description": "M.R.I REPORT",
+              "date": "13/04/2025",
+              "time": "7:31 pm",
+              "quantity": 1,
+              "unit_price": 63.0,
+              "net_price": 63.0
+            },
+            {
+              "code": null,
+              "description": "M.R.I REPORT",
+              "english_description": "M.R.I REPORT",
+              "date": "13/04/2025",
+              "time": "7:34 pm",
+              "quantity": 1,
+              "unit_price": 63.0,
+              "net_price": 63.0
+            }
+          ],
+          "section_total": {
+            "net_price": 714.0
+          }
+        },
+        {
+          "section_name": "كشوفات",
+          "items": [
+            {
+              "code": null,
+              "description": "Consultant Exam++++++",
+              "english_description": "Consultant Exam++++++",
+              "date": "12/04/2025",
+              "time": "12:47 pm",
+              "quantity": 1,
+              "unit_price": 63.0,
+              "net_price": 63.0
+            },
+            {
+              "code": null,
+              "description": "Consultant Exam++++++",
+              "english_description": "Consultant Exam++++++",
+              "date": "12/04/2025",
+              "time": "5:40 pm",
+              "quantity": 1,
+              "unit_price": 63.0,
+              "net_price": 63.0
+            }
+          ],
+          "section_total": {
+            "net_price": 126.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 840.0,
+        "paid": null,
+        "remaining": null
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 5,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-07590 - E01",
+        "employee_name": "هديل فرج ابراهيم ابوشكيوه",
+        "beneficiary_name": null,
+        "date_of_birth": "2000-08-03",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 2,
+      "document_type": "other_document"
+    },
+    {
+      "page": 3,
+      "document_type": "other_document"
+    },
+    {
+      "page": 4,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

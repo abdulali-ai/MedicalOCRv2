@@ -1,0 +1,204 @@
+{
+  "task_id": "859ac4e1-4569-4cee-a6a3-116953048dea",
+  "filename": "8(1).pdf",
+  "batch_id": null,
+  "template": "safwa",
+  "processed_at": 1796901881.1663504,
+  "raw_pages_path": "/data/results/859ac4e1-4569-4cee-a6a3-116953048dea.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "مستشفى المواسفات AL MUASAFAT CLINIC",
+      "document_title": "فاتورة إيواء",
+      "print_date": null,
+      "invoice_number": "24438",
+      "patient": {
+        "name": "سميه نصر علي بلحوق",
+        "admission_no": "449705",
+        "medical_no": "24438",
+        "status": null
+      },
+      "payer": "شركة ميثاق للتأمين",
+      "agreement": "هيئة الرقابة الإدارية",
+      "doctor": "د.سالم كشبة / dr.salem keshba",
+      "specialty": "باطنة أطفال",
+      "room": {
+        "number": "VIRT-4",
+        "type": "VIP Room- جناح فاخر"
+      },
+      "stay": {
+        "from_date": "17/07/2025",
+        "from_time": "19:12",
+        "to_date": "21/07/2025",
+        "to_time": "3:05"
+      },
+      "run_date": "23/07/2025",
+      "user": null,
+      "pages": [
+        2
+      ],
+      "sections": [
+        {
+          "section_name": "حالة مستشفى",
+          "items": [
+            {
+              "code": null,
+              "description": "خدمات الإقامة والاعاشة",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 1367.8,
+              "net_price": 1367.8
+            },
+            {
+              "code": null,
+              "description": "أجور أطباء",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 1089.0,
+              "net_price": 1089.0
+            },
+            {
+              "code": null,
+              "description": "المختبر",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 274.4,
+              "net_price": 274.4
+            },
+            {
+              "code": null,
+              "description": "الاشعة",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 112.0,
+              "net_price": 112.0
+            },
+            {
+              "code": null,
+              "description": "خدمات طبية و اجهزة طبية",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 1848.0,
+              "net_price": 1848.0
+            },
+            {
+              "code": null,
+              "description": "المستلزمات الطبية",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 187.9,
+              "net_price": 187.9
+            },
+            {
+              "code": null,
+              "description": "الصيدلية الخارجية",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 201.0,
+              "net_price": 201.0
+            }
+          ],
+          "section_total": {
+            "net_price": 5080.1
+          }
+        }
+      ],
+      "document_type": "outpatient_invoice"
+    },
+    {
+      "hospital_name": "مستشفى المواصفات AL MUASAFAT CLINIC",
+      "document_title": "فاتورة نهائية",
+      "print_date": "17/07/2025 17:14",
+      "invoice_number": "274992",
+      "patient": {
+        "name": "سميه نصر على بلحوق",
+        "admission_no": "449705",
+        "medical_no": "449705",
+        "status": null
+      },
+      "payer": "الرقابة الإدارية",
+      "agreement": "الرقابة الإدارية",
+      "doctor": "أثنان وعشرون دينار",
+      "specialty": "أثنان وعشرون دينار",
+      "room": {
+        "number": null,
+        "type": null
+      },
+      "stay": {
+        "from_date": null,
+        "from_time": null,
+        "to_date": null,
+        "to_time": null
+      },
+      "run_date": null,
+      "user": "ابتنسام يوسف ابوزوده",
+      "pages": [
+        5
+      ],
+      "sections": [
+        {
+          "section_name": "الببيان",
+          "items": [
+            {
+              "code": "121159",
+              "description": "Stopalgic 500mg Tab",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 1.0,
+              "net_price": 1.0
+            },
+            {
+              "code": "11010038",
+              "description": "Keflex cap 500mg F4",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 16.0,
+              "net_price": 16.0
+            },
+            {
+              "code": "11012989",
+              "description": "شريط PROFEN 400",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 5.0,
+              "net_price": 5.0
+            }
+          ],
+          "section_total": {
+            "net_price": 22.0
+          }
+        }
+      ],
+      "document_type": "outpatient_invoice"
+    }
+  ],
+  "id_cards": [],
+  "other_pages": [
+    {
+      "page": 1,
+      "document_type": "other_document"
+    },
+    {
+      "page": 3,
+      "document_type": "other_document"
+    },
+    {
+      "page": 4,
+      "document_type": "other_document"
+    },
+    {
+      "page": 6,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

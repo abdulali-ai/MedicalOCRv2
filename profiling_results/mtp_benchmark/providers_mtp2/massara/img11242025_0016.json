@@ -1,0 +1,191 @@
+{
+  "task_id": "140d2cb3-1c24-4c45-9843-2e9925972d5a",
+  "filename": "img11242025_0016.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901762.0345342,
+  "raw_pages_path": "/data/results/140d2cb3-1c24-4c45-9843-2e9925972d5a.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "تحاليل طبية",
+      "patient": {
+        "file_number": "856378",
+        "name": "ماجة مفتاح علي نوير",
+        "company": "شركة ميثاق للتأمين",
+        "organization": "هيئة الرقابة الادراية",
+        "employee_number": "ACA-2501-07482-P03",
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "10.04.2025",
+        "invoice_number": null
+      },
+      "pages": [
+        1
+      ],
+      "sections": [
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": null,
+              "description": "تحليل بول",
+              "english_description": "Urine R/E",
+              "date": "10/04/2025",
+              "time": "12:03 pm",
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": null,
+              "description": "نسبة السكر التراكمي",
+              "english_description": "HbA1C",
+              "date": "10/04/2025",
+              "time": "12:08 pm",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": null,
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "10/04/2025",
+              "time": "12:25 pm",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": null,
+              "description": "تحليل سكر الدم",
+              "english_description": "FastIng Blood Sugar",
+              "date": "10/04/2025",
+              "time": "12:32 pm",
+              "quantity": 1,
+              "unit_price": 12.0,
+              "net_price": 12.0
+            },
+            {
+              "code": null,
+              "description": "تحليل وظائف الكلى",
+              "english_description": "S. Creatinine",
+              "date": "10/04/2025",
+              "time": "12:32 pm",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "تحليل",
+              "english_description": "S. Urea",
+              "date": "10/04/2025",
+              "time": "12:32 pm",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "تحليل حمض اليوريك",
+              "english_description": "Uric Acid.",
+              "date": "10/04/2025",
+              "time": "12:32 pm",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "تحليل مادة الزنك",
+              "english_description": "Zinc",
+              "date": "10/04/2025",
+              "time": "1:03 pm",
+              "quantity": 1,
+              "unit_price": 108.0,
+              "net_price": 108.0
+            },
+            {
+              "code": null,
+              "description": "تحليل الحديد في الدم",
+              "english_description": "Ferritin",
+              "date": "10/04/2025",
+              "time": "1:17 pm",
+              "quantity": 1,
+              "unit_price": 54.0,
+              "net_price": 54.0
+            },
+            {
+              "code": null,
+              "description": "تحليل هرمون الغدة الدرقية",
+              "english_description": "TSH",
+              "date": "10/04/2025",
+              "time": "1:17 pm",
+              "quantity": 1,
+              "unit_price": 40.0,
+              "net_price": 40.0
+            },
+            {
+              "code": null,
+              "description": "تحليل فيتامين د الكلي",
+              "english_description": "Vit D total (25-HYDROXYVITAMINE)",
+              "date": "10/04/2025",
+              "time": "1:17 pm",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": null,
+              "description": "تحليل حمض الفوليك",
+              "english_description": "Folic Acid (B9)",
+              "date": "10/04/2025",
+              "time": "1:17 pm",
+              "quantity": 1,
+              "unit_price": 36.0,
+              "net_price": 36.0
+            }
+          ],
+          "section_total": {
+            "net_price": 455.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 455.0,
+        "paid": null,
+        "remaining": null
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 3,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-07482-P03",
+        "employee_name": "بشري أبو عجيلة مسعود السكلاني",
+        "beneficiary_name": "ماجدة مفتاح علي نوير",
+        "date_of_birth": "1977-02-12",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 2,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

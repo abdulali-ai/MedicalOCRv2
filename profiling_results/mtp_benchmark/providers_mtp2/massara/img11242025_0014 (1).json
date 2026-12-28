@@ -1,0 +1,1747 @@
+{
+  "task_id": "3a50c8a0-b42f-4a1f-8dc9-94feea676657",
+  "filename": "img11242025_0014 (1).pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901767.2833128,
+  "raw_pages_path": "/data/results/3a50c8a0-b42f-4a1f-8dc9-94feea676657.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "فاتورة إيواء",
+      "patient": {
+        "file_number": "1105839",
+        "name": "البشير محمد عبدالغفار",
+        "company": "شركة ميثاق للتأمين",
+        "organization": "هيئة الرقابة الإدارية",
+        "employee_number": "ACA-2501-03661-P02",
+        "relationship": "نفسه"
+      },
+      "stay": {
+        "admission_date": "19.04.2025",
+        "discharge_date": "25.04.2025"
+      },
+      "receipt": {
+        "receipt_date": "25.04.2025",
+        "invoice_number": "754425"
+      },
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sections": [
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": "3131537",
+              "description": "تحليل غازات الدم /قسم الاسعاف و الاسعاف و الاقسام الطبية",
+              "english_description": "ABG (Cagwllty- الاقسام)",
+              "date": "19.04.2025",
+              "time": "17:46",
+              "quantity": 1,
+              "unit_price": 156.0,
+              "net_price": 156.0
+            },
+            {
+              "code": "3131297",
+              "description": "وحدة العناية الفائقة",
+              "english_description": "ABG(M- ICU)",
+              "date": "19.04.2025",
+              "time": "23:37",
+              "quantity": 1,
+              "unit_price": 108.0,
+              "net_price": 108.0
+            },
+            {
+              "code": "3131184",
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "19.04.2025",
+              "time": "17:43",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "3131184",
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "22.04.2025",
+              "time": "06:36",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "3131184",
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "22.04.2025",
+              "time": "09:47",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "3131184",
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "23.04.2025",
+              "time": "07:25",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "3131184",
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "24.04.2025",
+              "time": "06:47",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "3131184",
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "25.04.2025",
+              "time": "07:36",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "3131020",
+              "description": "النزيم عضلة القلب",
+              "english_description": "CK MB",
+              "date": "19.04.2025",
+              "time": "18:15",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": "3131019",
+              "description": "النزيم القلب",
+              "english_description": "CPK",
+              "date": "19.04.2025",
+              "time": "18:15",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131046",
+              "description": "تحليل البروتين النشط",
+              "english_description": "CRP",
+              "date": "19.04.2025",
+              "time": "18:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131046",
+              "description": "تحليل البروتين النشط",
+              "english_description": "CRP",
+              "date": "21.04.2025",
+              "time": "07:05",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131046",
+              "description": "تحليل البروتين النشط",
+              "english_description": "CRP",
+              "date": "22.04.2025",
+              "time": "06:36",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131046",
+              "description": "تحليل البروتين النشط",
+              "english_description": "CRP",
+              "date": "24.04.2025",
+              "time": "07:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131046",
+              "description": "تحليل البروتين النشط",
+              "english_description": "CRP",
+              "date": "25.04.2025",
+              "time": "08:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131064",
+              "description": "تحليل البورستاتة",
+              "english_description": "FPSA",
+              "date": "20.04.2025",
+              "time": "16:40",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "3131059",
+              "description": "هرمون",
+              "english_description": "FT3",
+              "date": "19.04.2025",
+              "time": "19:11",
+              "quantity": 1,
+              "unit_price": 40.0,
+              "net_price": 40.0
+            },
+            {
+              "code": "3131061",
+              "description": "هرمون",
+              "english_description": "FT4",
+              "date": "19.04.2025",
+              "time": "19:11",
+              "quantity": 1,
+              "unit_price": 40.0,
+              "net_price": 40.0
+            },
+            {
+              "code": "3131047",
+              "description": "تحليل انزيم الكبد",
+              "english_description": "GOT",
+              "date": "19.04.2025",
+              "time": "18:15",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131151",
+              "description": "نسبة السكر التراكمي",
+              "english_description": "HbA1C",
+              "date": "19.04.2025",
+              "time": "18:02",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": "3131055",
+              "description": "تحليل التهاب الكبد",
+              "english_description": "HBs Ag by (ECLIA) Roche",
+              "date": "19.04.2025",
+              "time": "18:26",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": "3131185",
+              "description": "تحليل التهاب الكبد",
+              "english_description": "HCV Ab. by (ECLIA) Roche",
+              "date": "19.04.2025",
+              "time": "18:25",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": "3131056",
+              "description": "تحليل فيروس",
+              "english_description": "HIV by (ECLIA) Roche",
+              "date": "19.04.2025",
+              "time": "18:25",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": "3131131",
+              "description": "تحليل املاح الدم",
+              "english_description": "K+",
+              "date": "19.04.2025",
+              "time": "18:16",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131131",
+              "description": "تحليل املاح الدم",
+              "english_description": "K+",
+              "date": "20.04.2025",
+              "time": "06:43",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131131",
+              "description": "تحليل املاح الدم",
+              "english_description": "K+",
+              "date": "21.04.2025",
+              "time": "07:05",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131131",
+              "description": "تحليل املاح الدم",
+              "english_description": "K+",
+              "date": "22.04.2025",
+              "time": "06:11",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131131",
+              "description": "تحليل املاح الدم",
+              "english_description": "K+",
+              "date": "23.04.2025",
+              "time": "06:48",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131131",
+              "description": "تحليل املاح الدم",
+              "english_description": "K+",
+              "date": "24.04.2025",
+              "time": "07:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131131",
+              "description": "تحليل املاح الدم",
+              "english_description": "K+",
+              "date": "25.04.2025",
+              "time": "08:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131021",
+              "description": "تحليل انزيم القلب",
+              "english_description": "LDH",
+              "date": "19.04.2025",
+              "time": "18:15",
+              "quantity": 1,
+              "unit_price": 36.0,
+              "net_price": 36.0
+            },
+            {
+              "code": "3131130",
+              "description": "تحليل املاح الدم",
+              "english_description": "Na+",
+              "date": "19.04.2025",
+              "time": "18:16",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131130",
+              "description": "تحليل املاح الدم",
+              "english_description": "Na+",
+              "date": "20.04.2025",
+              "time": "06:43",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131130",
+              "description": "تحليل املاح الدم",
+              "english_description": "Na+",
+              "date": "21.04.2025",
+              "time": "07:05",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131130",
+              "description": "تحليل املاح الدم",
+              "english_description": "Na+",
+              "date": "22.04.2025",
+              "time": "06:11",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131130",
+              "description": "تحليل املاح الدم",
+              "english_description": "Na+",
+              "date": "23.04.2025",
+              "time": "06:48",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131130",
+              "description": "تحليل املاح الدم",
+              "english_description": "Na+",
+              "date": "24.04.2025",
+              "time": "07:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131130",
+              "description": "تحليل املاح الدم",
+              "english_description": "Na+",
+              "date": "25.04.2025",
+              "time": "08:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131086",
+              "description": "هرمون الجار كظرية",
+              "english_description": "parathyroid hormone PTH",
+              "date": "21.04.2025",
+              "time": "07:42",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": "3131119",
+              "description": "PRO B.N.P",
+              "english_description": "PRO B.N.P",
+              "date": "19.04.2025",
+              "time": "18:59",
+              "quantity": 1,
+              "unit_price": 216.0,
+              "net_price": 216.0
+            },
+            {
+              "code": "3131010",
+              "description": "تحليل املاح الدم",
+              "english_description": "S. Calcium",
+              "date": "21.04.2025",
+              "time": "07:05",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131002",
+              "description": "تحليل وظائف الكلى",
+              "english_description": "S. Creatinine",
+              "date": "19.04.2025",
+              "time": "18:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131002",
+              "description": "تحليل وظائف الكلى",
+              "english_description": "S. Creatinine",
+              "date": "20.04.2025",
+              "time": "07:29",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131002",
+              "description": "تحليل وظائف الكلى",
+              "english_description": "S. Creatinine",
+              "date": "21.04.2025",
+              "time": "07:05",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131002",
+              "description": "تحليل وظائف الكلى",
+              "english_description": "S. Creatinine",
+              "date": "22.04.2025",
+              "time": "06:36",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131002",
+              "description": "تحليل وظائف الكلى",
+              "english_description": "S. Creatinine",
+              "date": "23.04.2025",
+              "time": "07:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131002",
+              "description": "تحليل وظائف الكلى",
+              "english_description": "S. Creatinine",
+              "date": "24.04.2025",
+              "time": "07:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131002",
+              "description": "تحليل وظائف الكلى",
+              "english_description": "S. Creatinine",
+              "date": "25.04.2025",
+              "time": "08:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131012",
+              "description": "تحليل املاح الدم",
+              "english_description": "S. Magnesium",
+              "date": "19.04.2025",
+              "time": "18:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131011",
+              "description": "تحليل املاح الدم",
+              "english_description": "S. Phosphorus",
+              "date": "21.04.2025",
+              "time": "07:05",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131001",
+              "description": "تحليل Urea",
+              "english_description": "S. Urea",
+              "date": "19.04.2025",
+              "time": "18:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131001",
+              "description": "تحليل Urea",
+              "english_description": "S. Urea",
+              "date": "20.04.2025",
+              "time": "07:29",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131001",
+              "description": "تحليل Urea",
+              "english_description": "S. Urea",
+              "date": "21.04.2025",
+              "time": "07:05",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131001",
+              "description": "تحليل Urea",
+              "english_description": "S. Urea",
+              "date": "22.04.2025",
+              "time": "06:36",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131001",
+              "description": "تحليل Urea",
+              "english_description": "S. Urea",
+              "date": "23.04.2025",
+              "time": "07:26",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131001",
+              "description": "تحليل Urea",
+              "english_description": "S. Urea",
+              "date": "24.04.2025",
+              "time": "07:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131001",
+              "description": "تحليل Urea",
+              "english_description": "S. Urea",
+              "date": "25.04.2025",
+              "time": "08:01",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": "3131058",
+              "description": "تحليل هرمون الغدة الدرقية",
+              "english_description": "T3",
+              "date": "19.04.2025",
+              "time": "19:11",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": "3131060",
+              "description": "تحليل هرمون الغدة الدرقية",
+              "english_description": "T4",
+              "date": "19.04.2025",
+              "time": "19:11",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": "3131063",
+              "description": "تحليل البروستاتا",
+              "english_description": "TPSA",
+              "date": "20.04.2025",
+              "time": "16:40",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "3131267",
+              "description": "تحليل",
+              "english_description": "Troponin",
+              "date": "19.04.2025",
+              "time": "18:25",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "3131267",
+              "description": "تحليل",
+              "english_description": "Troponin",
+              "date": "20.04.2025",
+              "time": "02:04",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "3131062",
+              "description": "تحليل هرمون الغدة الدرقية",
+              "english_description": "TSH",
+              "date": "19.04.2025",
+              "time": "19:11",
+              "quantity": 1,
+              "unit_price": 40.0,
+              "net_price": 40.0
+            },
+            {
+              "code": "3131041",
+              "description": "تحليل بول",
+              "english_description": "Urine R/E",
+              "date": "19.04.2025",
+              "time": "18:54",
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": "3131265",
+              "description": "تحليل فيتامين",
+              "english_description": "B12",
+              "date": "19.04.2025",
+              "time": "18:25",
+              "quantity": 1,
+              "unit_price": 36.0,
+              "net_price": 36.0
+            }
+          ],
+          "section_total": {
+            "net_price": 2308.0
+          }
+        },
+        {
+          "section_name": "أشعة",
+          "items": [
+            {
+              "code": "3132004004",
+              "description": "BRAIN MRI",
+              "english_description": "BRAIN MRI",
+              "date": "19.04.2025",
+              "time": "18:37",
+              "quantity": 1,
+              "unit_price": 376.0,
+              "net_price": 376.0
+            },
+            {
+              "code": "3132001149",
+              "description": "صورة علي الصدر",
+              "english_description": "Chest PA",
+              "date": "19.04.2025",
+              "time": "21:53",
+              "quantity": 1,
+              "unit_price": 50.0,
+              "net_price": 50.0
+            },
+            {
+              "code": "3132003019",
+              "description": "PELVIC CT SCAN",
+              "english_description": "PELVIC CT SCAN",
+              "date": "20.04.2025",
+              "time": "13:12",
+              "quantity": 1,
+              "unit_price": 313.0,
+              "net_price": 313.0
+            },
+            {
+              "code": "3132001194",
+              "description": "Portabal.x.ray",
+              "english_description": "Portabal.x.ray",
+              "date": "20.04.2025",
+              "time": "09:12",
+              "quantity": 1,
+              "unit_price": 75.0,
+              "net_price": 75.0
+            },
+            {
+              "code": "3132003018",
+              "description": "UPPER ABDOMEN CT",
+              "english_description": "ABDOMEN CT SCAN (UPPER)",
+              "date": "20.04.2025",
+              "time": "13:12",
+              "quantity": 1,
+              "unit_price": 313.0,
+              "net_price": 313.0
+            }
+          ],
+          "section_total": {
+            "net_price": 1127.0
+          }
+        },
+        {
+          "section_name": "خدمات أخرى",
+          "items": [
+            {
+              "code": "3141807",
+              "description": "Duplex Peripheral For Vessel Arterial",
+              "english_description": "Duplex Peripheral For Vessel Arterial",
+              "date": "20.04.2025",
+              "time": "16:07",
+              "quantity": 1,
+              "unit_price": 150.0,
+              "net_price": 150.0
+            },
+            {
+              "code": "3142601",
+              "description": "ECG",
+              "english_description": "ECG",
+              "date": "19.04.2025",
+              "time": "19:47",
+              "quantity": 1,
+              "unit_price": 40.0,
+              "net_price": 40.0
+            },
+            {
+              "code": "3140708",
+              "description": "ECHO",
+              "english_description": "ECHO",
+              "date": "19.04.2025",
+              "time": "19:47",
+              "quantity": 1,
+              "unit_price": 155.0,
+              "net_price": 155.0
+            },
+            {
+              "code": "3140701",
+              "description": "Holter ECG.48h",
+              "english_description": "Holter ECG.48h",
+              "date": "21.04.2025",
+              "time": "19:46",
+              "quantity": 1,
+              "unit_price": 500.0,
+              "net_price": 500.0
+            },
+            {
+              "code": "314002",
+              "description": "Medical Services",
+              "english_description": "Medical Services",
+              "date": "19.04.2025",
+              "time": "21:23",
+              "quantity": 1,
+              "unit_price": 35.0,
+              "net_price": 35.0
+            },
+            {
+              "code": "314003",
+              "description": "Medical Services",
+              "english_description": "Medical Services",
+              "date": "20.04.2025",
+              "time": "04:04",
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": "314002",
+              "description": "Medical Services",
+              "english_description": "Medical Services",
+              "date": "20.04.2025",
+              "time": "13:55",
+              "quantity": 1,
+              "unit_price": 35.0,
+              "net_price": 35.0
+            },
+            {
+              "code": "314003",
+              "description": "Medical Services",
+              "english_description": "Medical Services",
+              "date": "21.04.2025",
+              "time": "02:30",
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": "314002",
+              "description": "Medical Services",
+              "english_description": "Medical Services",
+              "date": "21.04.2025",
+              "time": "10:16",
+              "quantity": 1,
+              "unit_price": 35.0,
+              "net_price": 35.0
+            },
+            {
+              "code": "314003",
+              "description": "Medical Services",
+              "english_description": "Medical Services",
+              "date": "22.04.2025",
+              "time": "04:50",
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": "314003",
+              "description": "Medical Services",
+              "english_description": "Medical Services",
+              "date": "23.04.2025",
+              "time": "00:58",
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": "314002",
+              "description": "Medical Services",
+              "english_description": "Medical Services",
+              "date": "23.04.2025",
+              "time": "10:03",
+              "quantity": 1,
+              "unit_price": 35.0,
+              "net_price": 35.0
+            },
+            {
+              "code": "314003",
+              "description": "Medical Services",
+              "english_description": "Medical Services",
+              "date": "24.04.2025",
+              "time": "03:56",
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": "314002",
+              "description": "Medical Services",
+              "english_description": "Medical Services",
+              "date": "24.04.2025",
+              "time": "12:45",
+              "quantity": 1,
+              "unit_price": 35.0,
+              "net_price": 35.0
+            },
+            {
+              "code": "314003",
+              "description": "Medical Services",
+              "english_description": "Medical Services",
+              "date": "25.04.2025",
+              "time": "06:12",
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": "314002",
+              "description": "Medical Services",
+              "english_description": "Medical Services",
+              "date": "25.04.2025",
+              "time": "15:03",
+              "quantity": 1,
+              "unit_price": 35.0,
+              "net_price": 35.0
+            },
+            {
+              "code": "3141823",
+              "description": "RADIOLOGICAL CONSULTATION",
+              "english_description": "RADIOLOGICAL CONSULTATION",
+              "date": "19.04.2025",
+              "time": "19:14",
+              "quantity": 1,
+              "unit_price": 125.0,
+              "net_price": 125.0
+            },
+            {
+              "code": "3141814",
+              "description": "Ultrasound",
+              "english_description": "Ultrasound",
+              "date": "22.04.2025",
+              "time": "19:03",
+              "quantity": 1,
+              "unit_price": 100.0,
+              "net_price": 100.0
+            }
+          ],
+          "section_total": {
+            "net_price": 1340.0
+          }
+        },
+        {
+          "section_name": "خدمات إيوائية",
+          "items": [
+            {
+              "code": "3161140403",
+              "description": "4th_R404_C",
+              "english_description": "4th_R404_C",
+              "date": "19.04.2025",
+              "time": "16:43",
+              "quantity": 1,
+              "unit_price": 1500.0,
+              "net_price": 1500.0
+            },
+            {
+              "code": "316204",
+              "description": "Consultation",
+              "english_description": "Consultation",
+              "date": "20.04.2025",
+              "time": "12:53",
+              "quantity": 1,
+              "unit_price": 130.0,
+              "net_price": 130.0
+            },
+            {
+              "code": "316204",
+              "description": "Consultation",
+              "english_description": "Consultation",
+              "date": "19.04.2025",
+              "time": "19:37",
+              "quantity": 1,
+              "unit_price": 130.0,
+              "net_price": 130.0
+            },
+            {
+              "code": "316204",
+              "description": "Consultation",
+              "english_description": "Consultation",
+              "date": "20.04.2025",
+              "time": "13:02",
+              "quantity": 1,
+              "unit_price": 130.0,
+              "net_price": 130.0
+            },
+            {
+              "code": "316204",
+              "description": "Consultation",
+              "english_description": "Consultation",
+              "date": "21.04.2025",
+              "time": "11:18",
+              "quantity": 1,
+              "unit_price": 130.0,
+              "net_price": 130.0
+            },
+            {
+              "code": "316204",
+              "description": "Consultation",
+              "english_description": "Consultation",
+              "date": "20.04.2025",
+              "time": "17:05",
+              "quantity": 1,
+              "unit_price": 130.0,
+              "net_price": 130.0
+            },
+            {
+              "code": "316202",
+              "description": "Discharge",
+              "english_description": "Discharge",
+              "date": "25.04.2025",
+              "time": "15:26",
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": "316203",
+              "description": "Doctor Round",
+              "english_description": "Doctor Round",
+              "date": "19.04.2025",
+              "time": "16:56",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316203",
+              "description": "Doctor Round",
+              "english_description": "Doctor Round",
+              "date": "20.04.2025",
+              "time": "14:37",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316203",
+              "description": "Doctor Round",
+              "english_description": "Doctor Round",
+              "date": "21.04.2025",
+              "time": "16:12",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316203",
+              "description": "Doctor Round",
+              "english_description": "Doctor Round",
+              "date": "22.04.2025",
+              "time": "08:33",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316203",
+              "description": "Doctor Round",
+              "english_description": "Doctor Round",
+              "date": "23.04.2025",
+              "time": "09:51",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316203",
+              "description": "Doctor Round",
+              "english_description": "Doctor Round",
+              "date": "24.04.2025",
+              "time": "14:43",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316201",
+              "description": "Exam. Of Admission",
+              "english_description": "Exam. Of Admission",
+              "date": "19.04.2025",
+              "time": "16:33",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "316205",
+              "description": "Medical Followup",
+              "english_description": "Medical Followup",
+              "date": "20.04.2025",
+              "time": "09:42",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316205",
+              "description": "Medical Followup",
+              "english_description": "Medical Followup",
+              "date": "21.04.2025",
+              "time": "12:10",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316205",
+              "description": "Medical Followup",
+              "english_description": "Medical Followup",
+              "date": "21.04.2025",
+              "time": "13:13",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316205",
+              "description": "Medical Followup",
+              "english_description": "Medical Followup",
+              "date": "22.04.2025",
+              "time": "11:13",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316205",
+              "description": "Medical Followup",
+              "english_description": "Medical Followup",
+              "date": "22.04.2025",
+              "time": "17:52",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316205",
+              "description": "Medical Followup",
+              "english_description": "Medical Followup",
+              "date": "23.04.2025",
+              "time": "12:19",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316205",
+              "description": "Medical Followup",
+              "english_description": "Medical Followup",
+              "date": "23.04.2025",
+              "time": "12:59",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316205",
+              "description": "Medical Followup",
+              "english_description": "Medical Followup",
+              "date": "24.04.2025",
+              "time": "10:14",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316205",
+              "description": "Medical Followup",
+              "english_description": "Medical Followup",
+              "date": "24.04.2025",
+              "time": "14:27",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316205",
+              "description": "Medical Followup",
+              "english_description": "Medical Followup",
+              "date": "25.04.2025",
+              "time": "14:44",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": "316206",
+              "description": "Nurse care",
+              "english_description": "Nurse care",
+              "date": "19.04.2025",
+              "time": "16:33",
+              "quantity": 1,
+              "unit_price": 378.0,
+              "net_price": 378.0
+            }
+          ],
+          "section_total": {
+            "net_price": 3513.0
+          }
+        },
+        {
+          "section_name": "أدوية ومستلزمات",
+          "items": [
+            {
+              "code": "321",
+              "description": "InPatient Medicine",
+              "english_description": "InPatient Medicine",
+              "date": "19.04.2025",
+              "time": "18:09",
+              "quantity": 1,
+              "unit_price": 1463.0,
+              "net_price": 1463.0
+            },
+            {
+              "code": "322",
+              "description": "Pharmacy Medicine",
+              "english_description": "Pharmacy Medicine",
+              "date": "19.04.2025",
+              "time": "16:33",
+              "quantity": 1,
+              "unit_price": 815.0,
+              "net_price": 815.0
+            }
+          ],
+          "section_total": {
+            "net_price": 2278.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 10566.0,
+        "paid": 0.0,
+        "remaining": 10566.0
+      }
+    },
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "فاتورة نهائية",
+      "patient": {
+        "file_number": "1105839",
+        "name": "البشير محمد عبدالغفار",
+        "company": null,
+        "organization": "هيئة الرقابة الإدارية",
+        "employee_number": null,
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "19/04/2025",
+        "invoice_number": "1032754"
+      },
+      "pages": [
+        9
+      ],
+      "sections": [
+        {
+          "section_name": "",
+          "items": [
+            {
+              "code": "321010011726",
+              "description": null,
+              "english_description": "NEBILET 5MG 14TAB MENARINI",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 31.0,
+              "net_price": 31.0
+            },
+            {
+              "code": "321010011356",
+              "description": null,
+              "english_description": "PHYSIOTENS 0.2MG 30TAB",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 124.0,
+              "net_price": 124.0
+            },
+            {
+              "code": "321010012137",
+              "description": null,
+              "english_description": "AMLODIPINE 10MG LACHI 28TAB",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 24.8,
+              "net_price": 24.8
+            }
+          ],
+          "section_total": {
+            "net_price": 179.8
+          }
+        }
+      ],
+      "summary": {
+        "total": 179.8,
+        "paid": 0.0,
+        "remaining": 179.8
+      }
+    },
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "فاتورة نهائية",
+      "patient": {
+        "file_number": "1105839",
+        "name": "البشير محمد عبدالغفار",
+        "company": null,
+        "organization": "هيئة الرقابة الإدارية",
+        "employee_number": null,
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "20/04/2025",
+        "invoice_number": "1032808"
+      },
+      "pages": [
+        10
+      ],
+      "sections": [
+        {
+          "section_name": "",
+          "items": [
+            {
+              "code": "321010012824",
+              "description": null,
+              "english_description": "HOVID-FOLIC ACID 5MG 100TAB",
+              "date": null,
+              "time": null,
+              "quantity": 3,
+              "unit_price": 3.1,
+              "net_price": 9.3
+            }
+          ],
+          "section_total": {
+            "net_price": 9.3
+          }
+        }
+      ],
+      "summary": {
+        "total": 9.3,
+        "paid": 0.0,
+        "remaining": 9.3
+      }
+    },
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "فاتورة نهائية",
+      "patient": {
+        "file_number": "1105839",
+        "name": "البشير محمد عبدالغفار",
+        "company": null,
+        "organization": "هيئة الرقابة الإدارية",
+        "employee_number": null,
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "20/04/2025",
+        "invoice_number": "1032844"
+      },
+      "pages": [
+        11
+      ],
+      "sections": [
+        {
+          "section_name": "",
+          "items": [
+            {
+              "code": "321010013201",
+              "description": null,
+              "english_description": "ATORPLUS 20MG 28TAB MEDICAIR",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 43.4,
+              "net_price": 43.4
+            }
+          ],
+          "section_total": {
+            "net_price": 43.4
+          }
+        }
+      ],
+      "summary": {
+        "total": 43.4,
+        "paid": 0.0,
+        "remaining": 43.4
+      }
+    },
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "فاتورة نهائية",
+      "patient": {
+        "file_number": "1105839",
+        "name": "البشير محمد عبدالغفار",
+        "company": null,
+        "organization": "هيئة الرقابة الإدارية",
+        "employee_number": null,
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "21/04/2025",
+        "invoice_number": "1032882"
+      },
+      "pages": [
+        12
+      ],
+      "sections": [
+        {
+          "section_name": "",
+          "items": [
+            {
+              "code": "321010011449",
+              "description": null,
+              "english_description": "ULCAR 1G SUSPENSION BUVABLE FRANCE",
+              "date": null,
+              "time": null,
+              "quantity": 3,
+              "unit_price": 18.6,
+              "net_price": 55.8
+            }
+          ],
+          "section_total": {
+            "net_price": 55.8
+          }
+        }
+      ],
+      "summary": {
+        "total": 55.8,
+        "paid": 0.0,
+        "remaining": 55.8
+      }
+    },
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "فاتورة نهائية",
+      "patient": {
+        "file_number": "1105839",
+        "name": "البشير محمد عبدالغفار",
+        "company": null,
+        "organization": "هيئة الرقابة الإدارية",
+        "employee_number": null,
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "22/04/2025",
+        "invoice_number": "1032995"
+      },
+      "pages": [
+        13
+      ],
+      "sections": [
+        {
+          "section_name": "",
+          "items": [
+            {
+              "code": "32101002677",
+              "description": null,
+              "english_description": "OMISEC 40MH 10VIAL",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 18.6,
+              "net_price": 18.6
+            }
+          ],
+          "section_total": {
+            "net_price": 18.6
+          }
+        }
+      ],
+      "summary": {
+        "total": 18.6,
+        "paid": 0.0,
+        "remaining": 18.6
+      }
+    },
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "فاتورة نهائية",
+      "patient": {
+        "file_number": "1105839",
+        "name": "البشير محمد عبدالغفار",
+        "company": null,
+        "organization": "هيئة الرقابة الإدارية",
+        "employee_number": null,
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "22/04/2025",
+        "invoice_number": "1033048"
+      },
+      "pages": [
+        14
+      ],
+      "sections": [
+        {
+          "section_name": "",
+          "items": [
+            {
+              "code": "321010011904",
+              "description": null,
+              "english_description": "PLAVIX 75MG 28TAB",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 114.7,
+              "net_price": 114.7
+            }
+          ],
+          "section_total": {
+            "net_price": 114.7
+          }
+        }
+      ],
+      "summary": {
+        "total": 114.7,
+        "paid": 0.0,
+        "remaining": 114.7
+      }
+    },
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "فاتورة نهائية",
+      "patient": {
+        "file_number": "1105839",
+        "name": "البشير محمد عبدالغفار",
+        "company": null,
+        "organization": "هيئة الرقابة الإدارية",
+        "employee_number": null,
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "23/04/2025",
+        "invoice_number": "1033086"
+      },
+      "pages": [
+        15
+      ],
+      "sections": [
+        {
+          "section_name": "",
+          "items": [
+            {
+              "code": "32101002408",
+              "description": null,
+              "english_description": "navorapid flexpen 100u/ml -5 ampo",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 99.2,
+              "net_price": 99.2
+            }
+          ],
+          "section_total": {
+            "net_price": 99.2
+          }
+        }
+      ],
+      "summary": {
+        "total": 99.2,
+        "paid": 0.0,
+        "remaining": 99.2
+      }
+    },
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "فاتورة نهائية",
+      "patient": {
+        "file_number": "1105839",
+        "name": "البشير محمد عبدالغفار",
+        "company": null,
+        "organization": "هيئة الرقابة الإدارية",
+        "employee_number": null,
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "23/04/2025",
+        "invoice_number": "1033175"
+      },
+      "pages": [
+        16
+      ],
+      "sections": [
+        {
+          "section_name": "",
+          "items": [
+            {
+              "code": "321010011449",
+              "description": null,
+              "english_description": "ULCAR 1G SUSPENSION BUVABLE FRANCE",
+              "date": null,
+              "time": null,
+              "quantity": 4,
+              "unit_price": 18.6,
+              "net_price": 74.4
+            }
+          ],
+          "section_total": {
+            "net_price": 74.4
+          }
+        }
+      ],
+      "summary": {
+        "total": 74.4,
+        "paid": 0.0,
+        "remaining": 74.4
+      }
+    },
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "فاتورة نهائية",
+      "patient": {
+        "file_number": "1105839",
+        "name": "البشير محمد عبدالغفار",
+        "company": null,
+        "organization": "هيئة الرقابة الإدارية",
+        "employee_number": null,
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "25/04/2025",
+        "invoice_number": "1033324"
+      },
+      "pages": [
+        17
+      ],
+      "sections": [
+        {
+          "section_name": "",
+          "items": [
+            {
+              "code": "321010011449",
+              "description": null,
+              "english_description": "ULCAR 1G SUSPENSION BUVABLE FRANCE",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 18.6,
+              "net_price": 18.6
+            },
+            {
+              "code": "321010012138",
+              "description": null,
+              "english_description": "ATACAND PLUS 16/12.5MG 28TAB الأصلي",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 201.5,
+              "net_price": 201.5
+            }
+          ],
+          "section_total": {
+            "net_price": 220.1
+          }
+        }
+      ],
+      "summary": {
+        "total": 220.1,
+        "paid": 0.0,
+        "remaining": 220.1
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 23,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-03661-P02",
+        "employee_name": "عمر البشير محمد عبد الغفار",
+        "beneficiary_name": "البشير محمد عبد الغفار",
+        "date_of_birth": "1944-12-15",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 6,
+      "document_type": "other_document"
+    },
+    {
+      "page": 7,
+      "document_type": "other_document"
+    },
+    {
+      "page": 8,
+      "document_type": "other_document"
+    },
+    {
+      "page": 18,
+      "document_type": "other_document"
+    },
+    {
+      "page": 19,
+      "document_type": "other_document"
+    },
+    {
+      "page": 20,
+      "document_type": "other_document"
+    },
+    {
+      "page": 21,
+      "document_type": "other_document"
+    },
+    {
+      "page": 22,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

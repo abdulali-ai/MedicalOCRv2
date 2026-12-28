@@ -1,0 +1,98 @@
+[
+  {
+    "suite": "epdf_concurrent",
+    "pipeline": "epdf",
+    "concurrent": true,
+    "wall_s": 54.562,
+    "total_pdfs": 2,
+    "total_pages": 20,
+    "pages_per_sec": 0.367,
+    "sec_per_page": 2.728,
+    "vllm_requests": 20,
+    "prompt_tokens": 49606,
+    "generation_tokens": 51669,
+    "prompt_tok_per_s": 909.2,
+    "gen_tok_per_s": 947.0,
+    "prefix_cache_hit_pct": 0.0,
+    "mean_e2e_req_s": 29.804,
+    "mean_ttft_s": 0.614,
+    "mean_prefill_s": 0.207,
+    "mean_decode_s": 29.191,
+    "mean_queue_s": 0.365,
+    "mean_itl_ms": 11.3,
+    "vllm_metrics_diff": {
+      "prefix_cache_queries_total": 49606.0,
+      "prefix_cache_hits_total": 0.0,
+      "mm_cache_queries_total": 0.0,
+      "mm_cache_hits_total": 0.0,
+      "prompt_tokens_total": 49606.0,
+      "generation_tokens_total": 51669.0,
+      "request_success_total[stop]": 20.0,
+      "request_success_total[length]": 0.0,
+      "request_success_total[abort]": 0.0,
+      "request_success_total[error]": 0.0,
+      "request_success_total[repetition]": 0.0,
+      "time_to_first_token_seconds_count": 20.0,
+      "time_to_first_token_seconds_sum": 12.278918743133545,
+      "inter_token_latency_seconds_count": 51649.0,
+      "inter_token_latency_seconds_sum": 583.8206767761149,
+      "e2e_request_latency_seconds_count": 20.0,
+      "e2e_request_latency_seconds_sum": 596.0771698951721,
+      "request_queue_time_seconds_count": 20.0,
+      "request_queue_time_seconds_sum": 7.307181620737538,
+      "request_inference_time_seconds_count": 20.0,
+      "request_inference_time_seconds_sum": 587.9677567849867,
+      "request_prefill_time_seconds_count": 20.0,
+      "request_prefill_time_seconds_sum": 4.147080008871853,
+      "request_decode_time_seconds_count": 20.0,
+      "request_decode_time_seconds_sum": 583.8206767761149
+    },
+    "gpu_telemetry": {
+      "n_samples": 413,
+      "gpu_util_mean_pct": 98.88,
+      "gpu_util_max_pct": 100.0,
+      "gpu_util_p50_pct": 100.0,
+      "gpu_idle_le5_pct": 0.97,
+      "gpu_low_lt30_pct": 0.97,
+      "gpu_high_ge80_pct": 99.03,
+      "power_mean_w": 217.9,
+      "power_max_w": 282.2,
+      "sm_clock_mean_mhz": 2835.0,
+      "mem_used_max_mib": 15584.0
+    },
+    "jobs": [
+      {
+        "task_id": "328066d4-3f10-4f2c-b726-4a674fa04385",
+        "template": "janzour",
+        "file": "document - 2026-10-28T121905.859.pdf",
+        "pipeline": "epdf",
+        "status": "completed",
+        "pages": 8,
+        "page_kinds": {
+          "invoice": 8
+        },
+        "invoices_count": 1,
+        "id_cards_count": 0,
+        "errors_count": 0,
+        "elapsed_s": 40.088,
+        "upload_s": 0.005
+      },
+      {
+        "task_id": "7011fdaa-551b-4f73-9c64-9bb6515002a9",
+        "template": "janzour",
+        "file": "document - 2026-10-28T121733.990.pdf",
+        "pipeline": "epdf",
+        "status": "completed",
+        "pages": 12,
+        "page_kinds": {
+          "invoice": 12
+        },
+        "invoices_count": 1,
+        "id_cards_count": 0,
+        "errors_count": 0,
+        "elapsed_s": 54.556,
+        "upload_s": 0.004
+      }
+    ]
+  }
+]

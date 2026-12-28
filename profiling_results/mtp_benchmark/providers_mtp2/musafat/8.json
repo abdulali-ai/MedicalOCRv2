@@ -1,0 +1,270 @@
+{
+  "task_id": "c9ee0b13-fc9f-45e4-86a5-4e8776b5e771",
+  "filename": "8.pdf",
+  "batch_id": null,
+  "template": "musafat",
+  "processed_at": 1796901846.5984073,
+  "raw_pages_path": "/data/results/c9ee0b13-fc9f-45e4-86a5-4e8776b5e771.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "AL MUASAFAT CLINIC",
+      "document_title": "فاتورة إيواء",
+      "patient": {
+        "file_number": "449705",
+        "name": "سميه نصر علي بلحوق",
+        "company": "شركة ميثاق التأمين",
+        "organization": "الرقابة الإدارية",
+        "employee_number": "ACA-2501-00828-S02",
+        "relationship": "الزوج/الزوجة"
+      },
+      "stay": {
+        "admission_date": "17.07.2025",
+        "discharge_date": "18.07.2025"
+      },
+      "receipt": {
+        "receipt_date": "18.07.2025",
+        "invoice_number": "24438"
+      },
+      "pages": [
+        2
+      ],
+      "sections": [
+        {
+          "section_name": "خدمات أخرى",
+          "items": [
+            {
+              "code": "220000802",
+              "description": "مرور طبيب",
+              "english_description": "Doctor Round",
+              "date": "18.07.2025",
+              "time": "11:25",
+              "quantity": 1,
+              "unit_price": 35.0,
+              "net_price": 35.0
+            },
+            {
+              "code": "2200099",
+              "description": null,
+              "english_description": "ECG",
+              "date": "17.07.2025",
+              "time": "14:28",
+              "quantity": 1,
+              "unit_price": 40.0,
+              "net_price": 40.0
+            },
+            {
+              "code": "213001",
+              "description": null,
+              "english_description": "Pre Anasthetic Visit",
+              "date": "17.07.2025",
+              "time": "10:59",
+              "quantity": 1,
+              "unit_price": 50.0,
+              "net_price": 50.0
+            }
+          ],
+          "section_total": {
+            "net_price": 125.0
+          }
+        },
+        {
+          "section_name": "خدمات إيوائية",
+          "items": [
+            {
+              "code": "23202",
+              "description": "ورقة خروج",
+              "english_description": "Discharge",
+              "date": "18.07.2025",
+              "time": "12:04",
+              "quantity": 1,
+              "unit_price": 30.0,
+              "net_price": 30.0
+            },
+            {
+              "code": "23201",
+              "description": "فتح ملف إيواء",
+              "english_description": "Exam. Of Admission",
+              "date": "17.07.2025",
+              "time": "08:46",
+              "quantity": 1,
+              "unit_price": 35.0,
+              "net_price": 35.0
+            },
+            {
+              "code": "23215",
+              "description": null,
+              "english_description": "follow up spicialist",
+              "date": "18.07.2025",
+              "time": "11:52",
+              "quantity": 1,
+              "unit_price": 90.0,
+              "net_price": 90.0
+            },
+            {
+              "code": "23206",
+              "description": "خدمات تمريض",
+              "english_description": "Nurse care",
+              "date": "17.07.2025",
+              "time": "08:44",
+              "quantity": 1,
+              "unit_price": 65.0,
+              "net_price": 65.0
+            },
+            {
+              "code": "23140504",
+              "description": "الغرفة 15",
+              "english_description": null,
+              "date": "17.07.2025",
+              "time": "08:45",
+              "quantity": 1,
+              "unit_price": 295.0,
+              "net_price": 295.0
+            }
+          ],
+          "section_total": {
+            "net_price": 515.0
+          }
+        },
+        {
+          "section_name": "أدوية ومستلزمات",
+          "items": [
+            {
+              "code": "13",
+              "description": "مستلزمات الايواء أو العناية",
+              "english_description": "InPatient Consumables",
+              "date": "17.07.2025",
+              "time": "11:27",
+              "quantity": 1,
+              "unit_price": 831.0,
+              "net_price": 831.0
+            },
+            {
+              "code": "120",
+              "description": "أدوية من الصيدلية",
+              "english_description": "Pharmacy Medcine",
+              "date": "17.07.2025",
+              "time": "08:44",
+              "quantity": 1,
+              "unit_price": 22.0,
+              "net_price": 22.0
+            }
+          ],
+          "section_total": {
+            "net_price": 853.0
+          }
+        },
+        {
+          "section_name": "عمليات جراحية",
+          "items": [
+            {
+              "code": "237113118",
+              "description": null,
+              "english_description": "Peripheral nerve tumor excisional biopsy minor",
+              "date": "17.07.2025",
+              "time": "10:30",
+              "quantity": 1,
+              "unit_price": 4880.0,
+              "net_price": 4880.0
+            }
+          ],
+          "section_total": {
+            "net_price": 4880.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 6373.0,
+        "paid": 0.0,
+        "remaining": 6373.0
+      }
+    },
+    {
+      "hospital_name": "AL MUASAFAT CLINIC",
+      "document_title": "فاتورة نهائية",
+      "patient": {
+        "file_number": "449705",
+        "name": "سميه نصر علي بلحوق",
+        "company": "شركة ميثاق التأمين",
+        "organization": "الرقابة الإدارية",
+        "employee_number": "ACA-2501-00828-S02",
+        "relationship": "الاخوة"
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "17/07/2025",
+        "invoice_number": "274992"
+      },
+      "pages": [
+        5
+      ],
+      "sections": [
+        {
+          "section_name": "",
+          "items": [
+            {
+              "code": "121159",
+              "description": "Strip",
+              "english_description": "Stopalgic 500mg Tab",
+              "date": "17/07/2025",
+              "time": "17:14",
+              "quantity": 1,
+              "unit_price": 1.0,
+              "net_price": 1.0
+            },
+            {
+              "code": "11010038",
+              "description": "Strip",
+              "english_description": "Keflex cap 500mg F4",
+              "date": "17/07/2025",
+              "time": "17:14",
+              "quantity": 1,
+              "unit_price": 16.0,
+              "net_price": 16.0
+            },
+            {
+              "code": "11012989",
+              "description": "Strip",
+              "english_description": "PROFEN 400",
+              "date": "17/07/2025",
+              "time": "17:14",
+              "quantity": 1,
+              "unit_price": 5.0,
+              "net_price": 5.0
+            }
+          ],
+          "section_total": {
+            "net_price": 22.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 22.0,
+        "paid": 0.0,
+        "remaining": 22.0
+      }
+    }
+  ],
+  "id_cards": [],
+  "other_pages": [
+    {
+      "page": 1,
+      "document_type": "other_document"
+    },
+    {
+      "page": 3,
+      "document_type": "other_document"
+    },
+    {
+      "page": 4,
+      "document_type": "other_document"
+    },
+    {
+      "page": 6,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

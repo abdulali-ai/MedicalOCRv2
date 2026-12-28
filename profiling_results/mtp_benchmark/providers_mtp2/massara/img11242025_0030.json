@@ -1,0 +1,231 @@
+{
+  "task_id": "cae84977-cbce-421b-a420-033a540e2219",
+  "filename": "img11242025_0030.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901806.9713378,
+  "raw_pages_path": "/data/results/cae84977-cbce-421b-a420-033a540e2219.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "تحاليل طبية",
+      "patient": {
+        "file_number": "445404",
+        "name": "ليلي الصديق عريان الراس",
+        "company": "شركة ميثاق للتأمين",
+        "organization": "هيئة الرقابة الادراية",
+        "employee_number": "ACA-2501-01284-S02",
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "08.04.2025",
+        "invoice_number": null
+      },
+      "pages": [
+        1
+      ],
+      "sections": [
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": null,
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "08/04/2025",
+              "time": "5:48 pm",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": null,
+              "description": "تحليل املاح الدم",
+              "english_description": "K+",
+              "date": "08/04/2025",
+              "time": "5:51 pm",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "تحليل املاح الدم",
+              "english_description": "Na+",
+              "date": "08/04/2025",
+              "time": "5:51 pm",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "تحليل سكر الدم",
+              "english_description": "Fastling Blood Sugar",
+              "date": "08/04/2025",
+              "time": "6:26 pm",
+              "quantity": 1,
+              "unit_price": 12.0,
+              "net_price": 12.0
+            },
+            {
+              "code": null,
+              "description": "تحليل املاح الدم",
+              "english_description": "S. Calcium",
+              "date": "08/04/2025",
+              "time": "6:26 pm",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "تحليل وظائف الكلى",
+              "english_description": "S. Creatinine",
+              "date": "08/04/2025",
+              "time": "6:26 pm",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "تحليل املاح الدم",
+              "english_description": "S. Magnesium",
+              "date": "08/04/2025",
+              "time": "6:26 pm",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "Urea",
+              "english_description": "تحليل",
+              "date": "08/04/2025",
+              "time": "6:26 pm",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "تحليل هرمون الغدة الدرقية",
+              "english_description": "T3",
+              "date": "08/04/2025",
+              "time": "6:26 pm",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": null,
+              "description": "تحليل فيتامين",
+              "english_description": "B12",
+              "date": "08/04/2025",
+              "time": "6:26 pm",
+              "quantity": 1,
+              "unit_price": 36.0,
+              "net_price": 36.0
+            },
+            {
+              "code": null,
+              "description": "تحليل هرمون الغدة الدرقية",
+              "english_description": "T4",
+              "date": "08/04/2025",
+              "time": "6:46 pm",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": null,
+              "description": "هرمون",
+              "english_description": "FT3",
+              "date": "08/04/2025",
+              "time": "7:14 pm",
+              "quantity": 1,
+              "unit_price": 40.0,
+              "net_price": 40.0
+            },
+            {
+              "code": null,
+              "description": "هرمون",
+              "english_description": "FT4",
+              "date": "08/04/2025",
+              "time": "7:14 pm",
+              "quantity": 1,
+              "unit_price": 40.0,
+              "net_price": 40.0
+            },
+            {
+              "code": null,
+              "description": "تحليل هرمون الغدة الدرقية",
+              "english_description": "TSH",
+              "date": "08/04/2025",
+              "time": "7:14 pm",
+              "quantity": 1,
+              "unit_price": 40.0,
+              "net_price": 40.0
+            },
+            {
+              "code": null,
+              "description": "تحليل فيتامين د الكلي",
+              "english_description": "Vit D total (25-HYDROXYVITAMINE)",
+              "date": "08/04/2025",
+              "time": "7:14 pm",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": null,
+              "description": "نسبة السكر التراكمي",
+              "english_description": "HbA1C",
+              "date": "08/04/2025",
+              "time": "8:02 pm",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            }
+          ],
+          "section_total": {
+            "net_price": 531.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 531.0,
+        "paid": null,
+        "remaining": null
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 3,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-01284-S02",
+        "employee_name": "محمد مصطفى على ابو عرقوب",
+        "beneficiary_name": "نيلي الصانق حسن عريان الراس",
+        "date_of_birth": "1979-11-11",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 2,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,91 @@
+{
+  "task_id": "56d1bf5f-bc50-47d6-bf53-fdeecd2811dd",
+  "filename": "img11242025_0022.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901783.1959522,
+  "raw_pages_path": "/data/results/56d1bf5f-bc50-47d6-bf53-fdeecd2811dd.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "خدمات أخرى",
+      "patient": {
+        "file_number": "1105577",
+        "name": "رضوان فوزي سويسي قودي",
+        "company": "شركة ميثاق للتأمين",
+        "organization": "هيئة الرقابة الادراية",
+        "employee_number": "aca-2501-00206-c03",
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "17.04.2025",
+        "invoice_number": null
+      },
+      "pages": [
+        1
+      ],
+      "sections": [
+        {
+          "section_name": "خدمات أخرى",
+          "items": [
+            {
+              "code": null,
+              "description": "دوبلر للخصية",
+              "english_description": "Doppler Scrotal",
+              "date": "17/04/2025",
+              "time": "1:22 am",
+              "quantity": 1,
+              "unit_price": 125.0,
+              "net_price": 125.0
+            },
+            {
+              "code": null,
+              "description": "RADIOLOGICAL CONSULTATION",
+              "english_description": "RADIOLOGICAL CONSULTATION",
+              "date": "17/04/2025",
+              "time": "1:30 am",
+              "quantity": 1,
+              "unit_price": 125.0,
+              "net_price": 125.0
+            }
+          ],
+          "section_total": {
+            "net_price": 250.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 250.0,
+        "paid": null,
+        "remaining": null
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 3,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-00206-C03",
+        "employee_name": "فوزي سويسى على قويدى",
+        "beneficiary_name": "رضوان فوزى سويسى قويدى",
+        "date_of_birth": "2000-02-15",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 2,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

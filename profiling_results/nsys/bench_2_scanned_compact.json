@@ -1,0 +1,137 @@
+[
+  {
+    "suite": "scanned_compact_4providers",
+    "pipeline": "scanned",
+    "concurrent": true,
+    "wall_s": 39.031,
+    "total_pdfs": 4,
+    "total_pages": 14,
+    "pages_per_sec": 0.359,
+    "sec_per_page": 2.788,
+    "vllm_requests": 21,
+    "prompt_tokens": 149228,
+    "generation_tokens": 8939,
+    "prompt_tok_per_s": 3823.3,
+    "gen_tok_per_s": 229.0,
+    "prefix_cache_hit_pct": 23.33,
+    "mean_e2e_req_s": 12.225,
+    "mean_ttft_s": 3.759,
+    "mean_prefill_s": 0.949,
+    "mean_decode_s": 8.475,
+    "mean_queue_s": 2.525,
+    "mean_itl_ms": 19.96,
+    "vllm_metrics_diff": {
+      "prefix_cache_queries_total": 149228.0,
+      "prefix_cache_hits_total": 34816.0,
+      "mm_cache_queries_total": 101.0,
+      "mm_cache_hits_total": 58.0,
+      "prompt_tokens_total": 149228.0,
+      "generation_tokens_total": 8939.0,
+      "request_success_total[stop]": 21.0,
+      "request_success_total[length]": 0.0,
+      "request_success_total[abort]": 0.0,
+      "request_success_total[error]": 0.0,
+      "request_success_total[repetition]": 0.0,
+      "time_to_first_token_seconds_count": 21.0,
+      "time_to_first_token_seconds_sum": 78.93151021003723,
+      "inter_token_latency_seconds_count": 8918.0,
+      "inter_token_latency_seconds_sum": 177.97787612280808,
+      "e2e_request_latency_seconds_count": 21.0,
+      "e2e_request_latency_seconds_sum": 256.7342872619629,
+      "request_queue_time_seconds_count": 21.0,
+      "request_queue_time_seconds_sum": 53.025732839945704,
+      "request_inference_time_seconds_count": 21.0,
+      "request_inference_time_seconds_sum": 197.89731783489697,
+      "request_prefill_time_seconds_count": 21.0,
+      "request_prefill_time_seconds_sum": 19.919441712088883,
+      "request_decode_time_seconds_count": 21.0,
+      "request_decode_time_seconds_sum": 177.97787612280808
+    },
+    "gpu_telemetry": {
+      "n_samples": 363,
+      "gpu_util_mean_pct": 78.73,
+      "gpu_util_max_pct": 100.0,
+      "gpu_util_p50_pct": 100.0,
+      "gpu_idle_le5_pct": 20.11,
+      "gpu_low_lt30_pct": 20.11,
+      "gpu_high_ge80_pct": 77.69,
+      "power_mean_w": 206.0,
+      "power_max_w": 287.5,
+      "sm_clock_mean_mhz": 2757.0,
+      "mem_used_max_mib": 15526.0
+    },
+    "jobs": [
+      {
+        "task_id": "f77e0b94-8d25-4bf6-9711-9f77cab3b352",
+        "template": "janzour",
+        "file": "Claim 1.pdf",
+        "pipeline": "scanned",
+        "status": "completed",
+        "pages": 5,
+        "page_kinds": {
+          "invoice": 4,
+          "id_cards": 1
+        },
+        "invoices_count": 1,
+        "id_cards_count": 1,
+        "errors_count": 0,
+        "elapsed_s": 39.031,
+        "upload_s": 0.012
+      },
+      {
+        "task_id": "76fad006-58d0-48c5-830d-92ddfdde022e",
+        "template": "safwa",
+        "file": "3.pdf",
+        "pipeline": "scanned",
+        "status": "completed",
+        "pages": 3,
+        "page_kinds": {
+          "invoice": 1,
+          "other": 1,
+          "id_cards": 1
+        },
+        "invoices_count": 1,
+        "id_cards_count": 1,
+        "errors_count": 0,
+        "elapsed_s": 20.859,
+        "upload_s": 0.004
+      },
+      {
+        "task_id": "488ec83d-4f22-47bb-acc9-741db7195fe6",
+        "template": "musafat",
+        "file": "6.pdf",
+        "pipeline": "scanned",
+        "status": "completed",
+        "pages": 3,
+        "page_kinds": {
+          "other": 1,
+          "id_cards": 1,
+          "invoice": 1
+        },
+        "invoices_count": 1,
+        "id_cards_count": 1,
+        "errors_count": 0,
+        "elapsed_s": 20.595,
+        "upload_s": 0.003
+      },
+      {
+        "task_id": "7a65291f-f89d-40b2-9de4-06ccf9c7906f",
+        "template": "massara",
+        "file": "img11242025_0015.pdf",
+        "pipeline": "scanned",
+        "status": "completed",
+        "pages": 3,
+        "page_kinds": {
+          "invoice": 1,
+          "other": 1,
+          "id_cards": 1
+        },
+        "invoices_count": 1,
+        "id_cards_count": 1,
+        "errors_count": 0,
+        "elapsed_s": 33.929,
+        "upload_s": 0.006
+      }
+    ]
+  }
+]

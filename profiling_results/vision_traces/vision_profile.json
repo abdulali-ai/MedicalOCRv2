@@ -1,0 +1,472 @@
+{
+  "n_pages": 17,
+  "model_load_s": 0.801,
+  "wall_s": 4.58,
+  "pages_per_sec": 3.712,
+  "mean_ms_per_page": 269.42,
+  "stage_totals_ms": {
+    "read_bgr_ms": 637.52,
+    "yolo_detect_ms": 354.05,
+    "yolo_orient_ms": 351.9,
+    "opencv_deskew_ms": 2170.1,
+    "write_png_ms": 1066.34
+  },
+  "stage_pct": {
+    "read_bgr_ms": 13.92,
+    "yolo_detect_ms": 7.73,
+    "yolo_orient_ms": 7.68,
+    "opencv_deskew_ms": 47.38,
+    "write_png_ms": 23.28
+  },
+  "torch_profiler_top_cpu_ops": [
+    {
+      "name": "aten::mkldnn_convolution",
+      "count": 1309,
+      "self_cpu_ms": 244.85,
+      "cpu_total_ms": 245.92,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::silu_",
+      "count": 1564,
+      "self_cpu_ms": 38.49,
+      "cpu_total_ms": 38.49,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1492,
+      "self_cpu_ms": 14.82,
+      "cpu_total_ms": 14.82,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::_slow_conv2d_forward",
+      "count": 442,
+      "self_cpu_ms": 8.73,
+      "cpu_total_ms": 10.76,
+      "self_cpu_mem_mb": -40.71
+    },
+    {
+      "name": "aten::cat",
+      "count": 428,
+      "self_cpu_ms": 8.34,
+      "cpu_total_ms": 9.63,
+      "self_cpu_mem_mb": 374.82
+    },
+    {
+      "name": "aten::_convolution",
+      "count": 1751,
+      "self_cpu_ms": 3.06,
+      "cpu_total_ms": 266.73,
+      "self_cpu_mem_mb": -166.84
+    },
+    {
+      "name": "aten::add",
+      "count": 329,
+      "self_cpu_ms": 2.1,
+      "cpu_total_ms": 2.13,
+      "self_cpu_mem_mb": 62.31
+    },
+    {
+      "name": "aten::div_",
+      "count": 136,
+      "self_cpu_ms": 1.89,
+      "cpu_total_ms": 2.14,
+      "self_cpu_mem_mb": -0.0
+    },
+    {
+      "name": "aten::convolution",
+      "count": 1751,
+      "self_cpu_ms": 1.63,
+      "cpu_total_ms": 268.35,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::conv2d",
+      "count": 1751,
+      "self_cpu_ms": 1.57,
+      "cpu_total_ms": 269.92,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 51,
+      "self_cpu_ms": 1.51,
+      "cpu_total_ms": 1.84,
+      "self_cpu_mem_mb": 0.31
+    },
+    {
+      "name": "aten::max_pool2d_with_indices",
+      "count": 51,
+      "self_cpu_ms": 1.36,
+      "cpu_total_ms": 1.36,
+      "self_cpu_mem_mb": 22.85
+    },
+    {
+      "name": "aten::as_strided",
+      "count": 3413,
+      "self_cpu_ms": 1.27,
+      "cpu_total_ms": 1.27,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::empty",
+      "count": 2474,
+      "self_cpu_ms": 1.13,
+      "cpu_total_ms": 1.13,
+      "self_cpu_mem_mb": 252.36
+    },
+    {
+      "name": "aten::slice",
+      "count": 1647,
+      "self_cpu_ms": 1.04,
+      "cpu_total_ms": 1.58,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::resize_",
+      "count": 1791,
+      "self_cpu_ms": 0.92,
+      "cpu_total_ms": 0.92,
+      "self_cpu_mem_mb": 798.85
+    },
+    {
+      "name": "aten::narrow",
+      "count": 1471,
+      "self_cpu_ms": 0.87,
+      "cpu_total_ms": 2.29,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::upsample_nearest2d",
+      "count": 34,
+      "self_cpu_ms": 0.65,
+      "cpu_total_ms": 0.65,
+      "self_cpu_mem_mb": 60.94
+    },
+    {
+      "name": "aten::clone",
+      "count": 462,
+      "self_cpu_ms": 0.62,
+      "cpu_total_ms": 14.38,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::flip",
+      "count": 34,
+      "self_cpu_ms": 0.55,
+      "cpu_total_ms": 0.73,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::empty_like",
+      "count": 479,
+      "self_cpu_ms": 0.52,
+      "cpu_total_ms": 1.22,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::view",
+      "count": 739,
+      "self_cpu_ms": 0.51,
+      "cpu_total_ms": 0.51,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::bmm",
+      "count": 34,
+      "self_cpu_ms": 0.47,
+      "cpu_total_ms": 0.48,
+      "self_cpu_mem_mb": 0.72
+    },
+    {
+      "name": "aten::_to_copy",
+      "count": 357,
+      "self_cpu_ms": 0.45,
+      "cpu_total_ms": 1.85,
+      "self_cpu_mem_mb": 0.0
+    },
+    {
+      "name": "aten::select",
+      "count": 496,
+      "self_cpu_ms": 0.38,
+      "cpu_total_ms": 0.47,
+      "self_cpu_mem_mb": 0.0
+    }
+  ],
+  "per_page": [
+    {
+      "file": "01_janzour_Claim_1_page_1.png",
+      "shape": [
+        3506,
+        2481,
+        3
+      ],
+      "route": "classify",
+      "deskew_angle": -0.2,
+      "read_bgr_ms": 36.21,
+      "yolo_detect_ms": 17.95,
+      "yolo_orient_ms": 34.76,
+      "opencv_deskew_ms": 157.21,
+      "write_png_ms": 77.1,
+      "total_ms": 323.24
+    },
+    {
+      "file": "02_janzour_Claim_1_page_2.png",
+      "shape": [
+        3506,
+        2481,
+        3
+      ],
+      "route": "classify",
+      "deskew_angle": -0.2,
+      "read_bgr_ms": 36.87,
+      "yolo_detect_ms": 20.7,
+      "yolo_orient_ms": 28.97,
+      "opencv_deskew_ms": 158.79,
+      "write_png_ms": 73.94,
+      "total_ms": 319.27
+    },
+    {
+      "file": "03_janzour_Claim_1_page_3.png",
+      "shape": [
+        3506,
+        2481,
+        3
+      ],
+      "route": "classify",
+      "deskew_angle": -0.4,
+      "read_bgr_ms": 35.51,
+      "yolo_detect_ms": 18.12,
+      "yolo_orient_ms": 24.89,
+      "opencv_deskew_ms": 156.87,
+      "write_png_ms": 81.95,
+      "total_ms": 317.34
+    },
+    {
+      "file": "04_janzour_Claim_1_page_4.png",
+      "shape": [
+        3506,
+        2481,
+        3
+      ],
+      "route": "classify",
+      "deskew_angle": -0.2,
+      "read_bgr_ms": 22.65,
+      "yolo_detect_ms": 19.25,
+      "yolo_orient_ms": 23.26,
+      "opencv_deskew_ms": 157.87,
+      "write_png_ms": 56.23,
+      "total_ms": 279.26
+    },
+    {
+      "file": "05_janzour_Claim_1_page_5.png",
+      "shape": [
+        3506,
+        2481,
+        3
+      ],
+      "route": "id_card(1)",
+      "deskew_angle": 0.0,
+      "read_bgr_ms": 22.83,
+      "yolo_detect_ms": 22.11,
+      "yolo_orient_ms": 6.13,
+      "opencv_deskew_ms": 0.0,
+      "write_png_ms": 5.89,
+      "total_ms": 56.97
+    },
+    {
+      "file": "06_janzour_Claim_2_page_1.png",
+      "shape": [
+        3506,
+        2481,
+        3
+      ],
+      "route": "classify",
+      "deskew_angle": -0.0,
+      "read_bgr_ms": 30.68,
+      "yolo_detect_ms": 16.81,
+      "yolo_orient_ms": 23.85,
+      "opencv_deskew_ms": 156.83,
+      "write_png_ms": 73.39,
+      "total_ms": 301.56
+    },
+    {
+      "file": "07_janzour_Claim_2_page_2.png",
+      "shape": [
+        3506,
+        2481,
+        3
+      ],
+      "route": "classify",
+      "deskew_angle": -0.0,
+      "read_bgr_ms": 21.31,
+      "yolo_detect_ms": 19.6,
+      "yolo_orient_ms": 28.19,
+      "opencv_deskew_ms": 157.09,
+      "write_png_ms": 56.69,
+      "total_ms": 282.88
+    },
+    {
+      "file": "08_janzour_Claim_2_page_3.png",
+      "shape": [
+        3506,
+        2481,
+        3
+      ],
+      "route": "id_card(1)",
+      "deskew_angle": 0.0,
+      "read_bgr_ms": 37.85,
+      "yolo_detect_ms": 20.09,
+      "yolo_orient_ms": 6.56,
+      "opencv_deskew_ms": 0.0,
+      "write_png_ms": 6.35,
+      "total_ms": 70.85
+    },
+    {
+      "file": "09_massara_img11242025_0015_page_1.png",
+      "shape": [
+        3542,
+        2475,
+        3
+      ],
+      "route": "classify",
+      "deskew_angle": -0.0,
+      "read_bgr_ms": 36.8,
+      "yolo_detect_ms": 26.45,
+      "yolo_orient_ms": 24.71,
+      "opencv_deskew_ms": 158.4,
+      "write_png_ms": 89.4,
+      "total_ms": 335.77
+    },
+    {
+      "file": "10_massara_img11242025_0015_page_2.png",
+      "shape": [
+        3542,
+        2484,
+        3
+      ],
+      "route": "classify",
+      "deskew_angle": -0.2,
+      "read_bgr_ms": 50.24,
+      "yolo_detect_ms": 20.02,
+      "yolo_orient_ms": 25.88,
+      "opencv_deskew_ms": 158.8,
+      "write_png_ms": 91.18,
+      "total_ms": 346.13
+    },
+    {
+      "file": "11_massara_img11242025_0015_page_3.png",
+      "shape": [
+        3534,
+        2480,
+        3
+      ],
+      "route": "id_card(1)",
+      "deskew_angle": 0.0,
+      "read_bgr_ms": 62.95,
+      "yolo_detect_ms": 20.66,
+      "yolo_orient_ms": 8.45,
+      "opencv_deskew_ms": 0.0,
+      "write_png_ms": 14.67,
+      "total_ms": 106.74
+    },
+    {
+      "file": "12_musafat_6_page_1.png",
+      "shape": [
+        3300,
+        2550,
+        3
+      ],
+      "route": "classify",
+      "deskew_angle": 3.6,
+      "read_bgr_ms": 57.42,
+      "yolo_detect_ms": 26.92,
+      "yolo_orient_ms": 24.3,
+      "opencv_deskew_ms": 259.88,
+      "write_png_ms": 129.34,
+      "total_ms": 497.85
+    },
+    {
+      "file": "13_musafat_6_page_2.png",
+      "shape": [
+        3300,
+        2550,
+        3
+      ],
+      "route": "id_card(1)",
+      "deskew_angle": 0.0,
+      "read_bgr_ms": 45.19,
+      "yolo_detect_ms": 20.69,
+      "yolo_orient_ms": 5.95,
+      "opencv_deskew_ms": 0.0,
+      "write_png_ms": 8.13,
+      "total_ms": 79.96
+    },
+    {
+      "file": "14_musafat_6_page_3.png",
+      "shape": [
+        3300,
+        2550,
+        3
+      ],
+      "route": "classify",
+      "deskew_angle": 2.2,
+      "read_bgr_ms": 30.51,
+      "yolo_detect_ms": 19.02,
+      "yolo_orient_ms": 27.37,
+      "opencv_deskew_ms": 238.88,
+      "write_png_ms": 88.72,
+      "total_ms": 404.5
+    },
+    {
+      "file": "15_safwa_3_page_1.png",
+      "shape": [
+        3300,
+        2550,
+        3
+      ],
+      "route": "classify",
+      "deskew_angle": 3.6,
+      "read_bgr_ms": 27.44,
+      "yolo_detect_ms": 20.81,
+      "yolo_orient_ms": 27.78,
+      "opencv_deskew_ms": 257.71,
+      "write_png_ms": 74.31,
+      "total_ms": 408.05
+    },
+    {
+      "file": "16_safwa_3_page_2.png",
+      "shape": [
+        3300,
+        2550,
+        3
+      ],
+      "route": "classify",
+      "deskew_angle": -0.0,
+      "read_bgr_ms": 47.91,
+      "yolo_detect_ms": 20.01,
+      "yolo_orient_ms": 23.58,
+      "opencv_deskew_ms": 151.76,
+      "write_png_ms": 131.63,
+      "total_ms": 374.9
+    },
+    {
+      "file": "17_safwa_3_page_3.png",
+      "shape": [
+        3300,
+        2550,
+        3
+      ],
+      "route": "id_card(1)",
+      "deskew_angle": 0.0,
+      "read_bgr_ms": 35.15,
+      "yolo_detect_ms": 24.84,
+      "yolo_orient_ms": 7.24,
+      "opencv_deskew_ms": 0.0,
+      "write_png_ms": 7.42,
+      "total_ms": 74.65
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "task_id": "15c1fb23-7b5e-43d3-88f2-0caf247c6d26",
+  "filename": "7.pdf",
+  "batch_id": null,
+  "template": "musafat",
+  "processed_at": 1796901843.8225965,
+  "raw_pages_path": "/data/results/15c1fb23-7b5e-43d3-88f2-0caf247c6d26.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "AL MUASAFAT CLINIC",
+      "document_title": "فاتورة إيواء",
+      "patient": {
+        "file_number": "439692",
+        "name": "جلال محمد ابراهيم شرود",
+        "company": "شركة ميثاق التأمين",
+        "organization": "الرقابة الإدارية",
+        "employee_number": "aca-2501-00522-e01",
+        "relationship": "نفسه"
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "01.07.2025",
+        "invoice_number": "21631"
+      },
+      "pages": [
+        3
+      ],
+      "sections": [
+        {
+          "section_name": "كشفات",
+          "items": [
+            {
+              "code": "222301",
+              "description": "كشف طبيب",
+              "english_description": "Examination",
+              "date": "01.07.2025",
+              "time": "21:50",
+              "quantity": 1,
+              "unit_price": 30.0,
+              "net_price": 30.0
+            }
+          ],
+          "section_total": {
+            "net_price": 30.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 30.0,
+        "paid": 0.0,
+        "remaining": 30.0
+      }
+    },
+    {
+      "hospital_name": "AL MUASAFAT CLINIC",
+      "document_title": "فاتورة إيواء",
+      "patient": {
+        "file_number": "439692",
+        "name": "جلال محمد ابراهيم شرود",
+        "company": "شركة ميثاق التأمين",
+        "organization": "الرقابة الإدارية",
+        "employee_number": "aca-2501-00522-e01",
+        "relationship": "نفسه"
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "01.07.2025",
+        "invoice_number": "21639"
+      },
+      "pages": [
+        5
+      ],
+      "sections": [
+        {
+          "section_name": "خدمات أخرى",
+          "items": [
+            {
+              "code": "2222003",
+              "description": "تركيب كانيولا",
+              "english_description": "canula",
+              "date": "02.07.2025",
+              "time": "06:32",
+              "quantity": 1,
+              "unit_price": 5.0,
+              "net_price": 5.0
+            },
+            {
+              "code": "2222001",
+              "description": "حقنه في العضل",
+              "english_description": "IM inj",
+              "date": "02.07.2025",
+              "time": "06:32",
+              "quantity": 1,
+              "unit_price": 3.0,
+              "net_price": 3.0
+            },
+            {
+              "code": "2222002",
+              "description": "حقنه في الوريد",
+              "english_description": "iv inj",
+              "date": "02.07.2025",
+              "time": "06:32",
+              "quantity": 1,
+              "unit_price": 5.0,
+              "net_price": 5.0
+            }
+          ],
+          "section_total": {
+            "net_price": 13.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 13.0,
+        "paid": 0.0,
+        "remaining": 13.0
+      }
+    },
+    {
+      "hospital_name": "AL MUASAFAT CLINIC",
+      "document_title": "فاتورة إيواء",
+      "patient": {
+        "file_number": "439692",
+        "name": "جلال محمد ابراهيم شرود",
+        "company": "شركة ميثاق التأمين",
+        "organization": "الرقابة الإدارية",
+        "employee_number": "aca-2501-00522-e01",
+        "relationship": "نفسه"
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "01.07.2025",
+        "invoice_number": "21640"
+      },
+      "pages": [
+        7
+      ],
+      "sections": [
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": "211152",
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "01.07.2025",
+              "time": "22:06",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            }
+          ],
+          "section_total": {
+            "net_price": 15.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 15.0,
+        "paid": 0.0,
+        "remaining": 15.0
+      }
+    },
+    {
+      "hospital_name": "AL MUASAFAT CLINIC",
+      "document_title": "فاتورة إيواء",
+      "patient": {
+        "file_number": "439692",
+        "name": "جلال محمد ابراهيم شرود",
+        "company": "شركة ميثاق التأمين",
+        "organization": "الرقابة الإدارية",
+        "employee_number": "aca-2501-00522-e01",
+        "relationship": "نفسه"
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "01.07.2025",
+        "invoice_number": "21641"
+      },
+      "pages": [
+        9
+      ],
+      "sections": [
+        {
+          "section_name": "أشعة",
+          "items": [
+            {
+              "code": "212001182",
+              "description": "صورة عادية علي الصدر",
+              "english_description": "Chest Lordotic View",
+              "date": "02.07.2025",
+              "time": "10:37",
+              "quantity": 1,
+              "unit_price": 50.0,
+              "net_price": 50.0
+            }
+          ],
+          "section_total": {
+            "net_price": 50.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 50.0,
+        "paid": 0.0,
+        "remaining": 50.0
+      }
+    },
+    {
+      "hospital_name": null,
+      "document_title": "فاتورة نهائية",
+      "patient": {
+        "file_number": "439692",
+        "name": "جلال محمد ابراهيم شroud",
+        "company": null,
+        "organization": "الرقابة الإدارية",
+        "employee_number": null,
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "01/07/2025",
+        "invoice_number": "270098"
+      },
+      "pages": [
+        11
+      ],
+      "sections": [
+        {
+          "section_name": "",
+          "items": [
+            {
+              "code": "1102165",
+              "description": null,
+              "english_description": "PARACETAMOL 1000 MG INFUSION",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": "1102497",
+              "description": null,
+              "english_description": "Dexamethasone (4mg ...2ML) /// IM/IV",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 5.0,
+              "net_price": 5.0
+            },
+            {
+              "code": "11046",
+              "description": null,
+              "english_description": "Combivent Neb",
+              "date": null,
+              "time": null,
+              "quantity": 2,
+              "unit_price": 10.0,
+              "net_price": 20.0
+            },
+            {
+              "code": "111114",
+              "description": null,
+              "english_description": "Pulmicort 0.5mg Neb Orginal",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            }
+          ],
+          "section_total": {
+            "net_price": 45.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 45.0,
+        "paid": 0.0,
+        "remaining": 45.0
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 2,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-00522-E01",
+        "employee_name": "جلال محمد إبراهيم شروود",
+        "beneficiary_name": null,
+        "date_of_birth": "1970-10-15",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 1,
+      "document_type": "other_document"
+    },
+    {
+      "page": 4,
+      "document_type": "other_document"
+    },
+    {
+      "page": 6,
+      "document_type": "other_document"
+    },
+    {
+      "page": 8,
+      "document_type": "other_document"
+    },
+    {
+      "page": 10,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

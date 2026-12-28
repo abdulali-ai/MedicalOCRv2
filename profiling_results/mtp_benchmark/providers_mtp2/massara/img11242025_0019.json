@@ -1,0 +1,378 @@
+{
+  "task_id": "5d5e64c5-de31-43ef-aca3-687be2cd8b89",
+  "filename": "img11242025_0019.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901766.736699,
+  "raw_pages_path": "/data/results/5d5e64c5-de31-43ef-aca3-687be2cd8b89.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "فاتورة إيواء",
+      "patient": {
+        "file_number": "1107094",
+        "name": "مسعود سليمان احمد كافو",
+        "company": "شركة ميثاق للتأمين",
+        "organization": "هيئة الرقابة الإدارية",
+        "employee_number": "ACA-2501-04484-P02",
+        "relationship": "اب"
+      },
+      "stay": {
+        "admission_date": "29.04.2025",
+        "discharge_date": "30.04.2025"
+      },
+      "receipt": {
+        "receipt_date": "30.04.2025",
+        "invoice_number": "759962"
+      },
+      "pages": [
+        1
+      ],
+      "sections": [
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": "3131020",
+              "description": "انزيم عضلة القلب",
+              "english_description": "CK MB",
+              "date": "29.04.2025",
+              "time": "09:48",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": "3131055",
+              "description": "تحليل التهاب الكبد ب",
+              "english_description": "HBs Ag by (ECLIA) Roche",
+              "date": "29.04.2025",
+              "time": "10:08",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": "3131185",
+              "description": "تحليل التهاب الكبد ج",
+              "english_description": "HCV Ab. by (ECLIA) Roche",
+              "date": "29.04.2025",
+              "time": "10:08",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": "3131056",
+              "description": "تحليل فيروس",
+              "english_description": "HIV by (ECLIA) Roche",
+              "date": "29.04.2025",
+              "time": "10:08",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": "3131267",
+              "description": "Troponin",
+              "english_description": "Troponin",
+              "date": "29.04.2025",
+              "time": "09:48",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            }
+          ],
+          "section_total": {
+            "net_price": 252.0
+          }
+        },
+        {
+          "section_name": "خدمات أخرى",
+          "items": [
+            {
+              "code": "3142601",
+              "description": "ECG",
+              "english_description": "ECG",
+              "date": "30.04.2025",
+              "time": "08:56",
+              "quantity": 1,
+              "unit_price": 40.0,
+              "net_price": 40.0
+            },
+            {
+              "code": "3142616",
+              "description": "متابعة سرير قسم القسطرة D/N",
+              "english_description": "D/N",
+              "date": "30.04.2025",
+              "time": "08:56",
+              "quantity": 1,
+              "unit_price": 63.0,
+              "net_price": 63.0
+            }
+          ],
+          "section_total": {
+            "net_price": 103.0
+          }
+        },
+        {
+          "section_name": "خدمات إيوائية",
+          "items": [
+            {
+              "code": "316202",
+              "description": "ورقة خروج",
+              "english_description": "Discharge",
+              "date": "30.04.2025",
+              "time": "09:46",
+              "quantity": 1,
+              "unit_price": 10.0,
+              "net_price": 10.0
+            },
+            {
+              "code": "316201",
+              "description": "فتح ملف إيواء",
+              "english_description": "Exam. Of Admission",
+              "date": "29.04.2025",
+              "time": "08:57",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": "31612331",
+              "description": "Mas2-4thF-R3-Bed.1",
+              "english_description": "Mas2-4thF-R3-Bed.1",
+              "date": "29.04.2025",
+              "time": "09:07",
+              "quantity": 1,
+              "unit_price": 313.0,
+              "net_price": 313.0
+            },
+            {
+              "code": "316206",
+              "description": "خدمات تمريض",
+              "english_description": "Nurse care",
+              "date": "29.04.2025",
+              "time": "08:57",
+              "quantity": 1,
+              "unit_price": 63.0,
+              "net_price": 63.0
+            }
+          ],
+          "section_total": {
+            "net_price": 401.0
+          }
+        },
+        {
+          "section_name": "أدوية ومستلزمات",
+          "items": [
+            {
+              "code": "321",
+              "description": "أدوية و معدات من الايواء",
+              "english_description": "InPatient Medicine",
+              "date": "29.04.2025",
+              "time": "10:16",
+              "quantity": 1,
+              "unit_price": 11682.0,
+              "net_price": 11682.0
+            },
+            {
+              "code": "322",
+              "description": "أدوية من الصيدلية",
+              "english_description": "Pharmacy Medicine",
+              "date": "29.04.2025",
+              "time": "08:57",
+              "quantity": 1,
+              "unit_price": 422.0,
+              "net_price": 422.0
+            }
+          ],
+          "section_total": {
+            "net_price": 12104.0
+          }
+        },
+        {
+          "section_name": "عمليات جراحية",
+          "items": [
+            {
+              "code": "316321403",
+              "description": "قسطرة علاجية + 2 دعامه",
+              "english_description": "Coronary pci (2) stent",
+              "date": "29.04.2025",
+              "time": "13:38",
+              "quantity": 1,
+              "unit_price": 10000.0,
+              "net_price": 10000.0
+            },
+            {
+              "code": "316321304",
+              "description": "قسطرة تشخيصية من اليد",
+              "english_description": "Diagnostic angiography radial",
+              "date": "29.04.2025",
+              "time": "13:30",
+              "quantity": 1,
+              "unit_price": 3125.0,
+              "net_price": 3125.0
+            }
+          ],
+          "section_total": {
+            "net_price": 13125.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 25985.0,
+        "paid": 985.0,
+        "remaining": 25000.0
+      }
+    },
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "فاتورة نهائية",
+      "patient": {
+        "file_number": "1107094",
+        "name": "مسعود سليمان احمد كافو",
+        "company": null,
+        "organization": "هيئة الرقابة الادراية",
+        "employee_number": null,
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "29/04/2025",
+        "invoice_number": "1033672"
+      },
+      "pages": [
+        5
+      ],
+      "sections": [
+        {
+          "section_name": "",
+          "items": [
+            {
+              "code": "321010010579",
+              "description": null,
+              "english_description": "ASPIRIN 75mg / 56 tab UK",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 4.65,
+              "net_price": 4.65
+            },
+            {
+              "code": "321010012183",
+              "description": null,
+              "english_description": "BRILINTA 90MG 56TAB SWEDEN",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 217.0,
+              "net_price": 217.0
+            },
+            {
+              "code": "321010013071",
+              "description": null,
+              "english_description": "LASILIX 40MG 20TAB",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 51.15,
+              "net_price": 51.15
+            },
+            {
+              "code": "321010012842",
+              "description": null,
+              "english_description": "ALDACTONE 25 MG PFIZER SPANIA 50TAB",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 38.75,
+              "net_price": 38.75
+            },
+            {
+              "code": "321010011911",
+              "description": null,
+              "english_description": "Candesartan 4mg 28 TAB CRESENT",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 13.95,
+              "net_price": 13.95
+            },
+            {
+              "code": "321010011937",
+              "description": null,
+              "english_description": "TAHOR 80MG28 TAB FRANCE",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 44.56,
+              "net_price": 44.56
+            },
+            {
+              "code": "321010012327",
+              "description": null,
+              "english_description": "JARDIQAN 10MG 30 FILM COATED TABLETS ITQAN",
+              "date": null,
+              "time": null,
+              "quantity": 1,
+              "unit_price": 51.67,
+              "net_price": 51.67
+            }
+          ],
+          "section_total": {
+            "net_price": 421.73
+          }
+        }
+      ],
+      "summary": {
+        "total": 421.73,
+        "paid": 0.0,
+        "remaining": 421.73
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 8,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-04484-P02",
+        "employee_name": "سليمان مسعود سليمان كافو",
+        "beneficiary_name": "مسعود سليمان أحمد كافو",
+        "date_of_birth": "1950-04-08",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 3,
+      "document_type": "other_document"
+    },
+    {
+      "page": 4,
+      "document_type": "other_document"
+    },
+    {
+      "page": 6,
+      "document_type": "other_document"
+    },
+    {
+      "page": 7,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": [
+    {
+      "page": 2,
+      "message": "empty invoice"
+    }
+  ]
+}

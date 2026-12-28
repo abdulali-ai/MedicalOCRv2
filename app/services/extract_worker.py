@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import asyncio
+from collections import Counter, defaultdict, deque
 import logging
 import os
 import socket
@@ -13,7 +14,7 @@ import redis
 import redis.asyncio as aioredis
 
 from app.config import settings
-from app.core.extract.budget import CLASSIFY_IMAGE_DPI, VLLM_IMAGE_DPI
+from app.core.extract.budget import CLASSIFY_IMAGE_DPI, ID_CARD_IMAGE_DPI, VLLM_IMAGE_DPI
 from app.core.extract.client import ExtractError, extract_image, extract_text
 from app.core.extract.examples import classifier_examples, id_card_examples, invoice_examples
 from app.core.extract.parse import invoice_is_empty
@@ -47,14 +48,98 @@ async def _reclaim(client, stream: str, group: str, consumer: str, count: int):
         return None
 
 
+_STAGE_PRIORITY = {
+    "classify": 0,
+    "id_card": 1,
+}
+
+
+def _template_key(fields: dict | None) -> str:
+    raw = (fields or {}).get("template_name") or ""
+    return str(raw).strip().lower() or "_default"
+
+
+def _stage_rank(fields: dict | None) -> int:
+    stage = str((fields or {}).get("stage") or "")
+    return _STAGE_PRIORITY.get(stage, 2)
+
+
+class TemplateBatchQueue:
+    """Group queued extract messages by template so vLLM keeps prefix/MM cache hot.
+
+    Only one template is dispatched at a time until all queued and in-flight
+    messages for that template drain (including follow-up classify -> invoice
+    messages that arrive while it is active), then switches FIFO to the next
+    waiting template so no template starves.
+    """
+
+    def __init__(self) -> None:
+        self._by_template: dict[str, dict[int, deque[tuple[str, dict]]]] = defaultdict(
+            lambda: defaultdict(deque)
+        )
+        self._template_order: deque[str] = deque()
+        self._queued_ids: set[str] = set()
+        self.active_template: str | None = None
+
+    def __len__(self) -> int:
+        return len(self._queued_ids)
+
+    def has_message(self, message_id: str) -> bool:
+        return message_id in self._queued_ids
+
+    def enqueue(self, message_id: str, fields: dict, inflight_ids: set[str]) -> bool:
+        if message_id in self._queued_ids or message_id in inflight_ids:
+            return False
+        tpl = _template_key(fields)
+        if not self._template_has_pending(tpl) and tpl not in self._template_order:
+            self._template_order.append(tpl)
+        self._by_template[tpl][_stage_rank(fields)].append((message_id, fields))
+        self._queued_ids.add(message_id)
+        return True
+
+    def _template_has_pending(self, tpl: str) -> bool:
+        stages = self._by_template.get(tpl)
+        return bool(stages and any(stages.values()))
+
+    def _pop_from(self, tpl: str) -> tuple[str, dict]:
+        stages = self._by_template[tpl]
+        for rank in sorted(stages):
+            bucket = stages[rank]
+            if bucket:
+                message_id, fields = bucket.popleft()
+                self._queued_ids.discard(message_id)
+                if not bucket:
+                    del stages[rank]
+                if not stages:
+                    del self._by_template[tpl]
+                return message_id, fields
+        raise RuntimeError(f"Template queue {tpl} unexpectedly empty")
+
+    def pop_next(self, inflight_by_template: Counter[str] | None = None) -> tuple[str, dict] | None:
+        if self.active_template is not None:
+            if self._template_has_pending(self.active_template):
+                return self._pop_from(self.active_template)
+            # Active template has no more queued items; hand over immediately
+            # instead of stalling free concurrency slots on its tail decode.
+            self.active_template = None
+
+        while self._template_order:
+            candidate = self._template_order.popleft()
+            if self._template_has_pending(candidate):
+                self.active_template = candidate
+                return self._pop_from(candidate)
+        return None
+
+
 async def run() -> None:
     registry = load_registry()
     store = JobStore()
     store.ensure_group(settings.STREAM_EXTRACT, settings.GROUP_EXTRACT)
     max_concurrency = max(1, int(settings.MAX_CONCURRENT_EXTRACTS))
+    max_buffered = max_concurrency * 8
     semaphore = asyncio.Semaphore(max_concurrency)
     logger.info(
-        "Extract dispatcher model=%s max_model_len=%s max_concurrency=%s mtp=off",
+        "Extract dispatcher model=%s max_model_len=%s max_concurrency=%s template_affinity=on",
         settings.VLLM_MODEL_NAME,
         settings.VLLM_MAX_MODEL_LEN,
         max_concurrency,
@@ -63,6 +148,8 @@ async def run() -> None:
     consumer = f"{socket.gethostname()}-{os.getpid()}"
     inflight: set[asyncio.Task] = set()
     inflight_ids: set[str] = set()
+    inflight_by_template: Counter[str] = Counter()
+    queue = TemplateBatchQueue()
     timeout = httpx.Timeout(settings.VLLM_TIMEOUT_SECONDS)
     limits = httpx.Limits(
         max_connections=max_concurrency * 2,
@@ -70,52 +157,92 @@ async def run() -> None:
     )
     async with httpx.AsyncClient(timeout=timeout, limits=limits) as http:
         while True:
-            if len(inflight) >= max_concurrency:
-                done, _pending = await asyncio.wait(inflight, return_when=asyncio.FIRST_COMPLETED)
+            # 1. Reclaim any stalled messages if buffer has room.
+            buffer_space = max_buffered - len(queue)
+            if buffer_space > 0:
+                claimed = await _reclaim(
+                    async_redis,
+                    settings.STREAM_EXTRACT,
+                    settings.GROUP_EXTRACT,
+                    consumer,
+                    count=min(buffer_space, max_concurrency * 2),
+                )
+                if claimed:
+                    _next, messages, *_rest = claimed
+                    for message_id, fields in messages or []:
+                        queue.enqueue(message_id, fields, inflight_ids)
+
+            # 2. Read new messages into the template-affinity buffer.
+            buffer_space = max_buffered - len(queue)
+            if buffer_space > 0:
+                # Block briefly when active work or buffered items exist so we
+                # pick up newly routed classify -> invoice pages without delay.
+                block_ms = 2000 if (not inflight and len(queue) == 0) else 50
+                try:
+                    response = await async_redis.xreadgroup(
+                        groupname=settings.GROUP_EXTRACT,
+                        consumername=consumer,
+                        streams={settings.STREAM_EXTRACT: ">"},
+                        count=min(buffer_space, max_concurrency * 4),
+                        block=block_ms,
+                    )
+                except redis.TimeoutError:
+                    response = None
+                if response:
+                    for _stream, messages in response:
+                        for message_id, fields in messages:
+                            queue.enqueue(message_id, fields, inflight_ids)
+
+            # 3. Dispatch as many same-template messages as concurrency allows.
+            dispatched = 0
+            while len(inflight) < max_concurrency:
+                nxt = queue.pop_next(inflight_by_template)
+                if nxt is None:
+                    break
+                message_id, fields = nxt
+                if _spawn(
+                    inflight,
+                    inflight_ids,
+                    semaphore,
+                    store,
+                    registry,
+                    http,
+                    async_redis,
+                    message_id,
+                    fields,
+                    inflight_by_template=inflight_by_template,
+                ):
+                    dispatched += 1
+
+            # 4. Wait briefly for in-flight completions when saturated or draining.
+            if inflight and (len(inflight) >= max_concurrency or dispatched == 0):
+                done, _pending = await asyncio.wait(
+                    inflight,
+                    timeout=0.05,
+                    return_when=asyncio.FIRST_COMPLETED,
+                )
                 inflight.difference_update(done)
 
-            available = max(1, max_concurrency - len(inflight))
-            claimed = await _reclaim(
-                async_redis,
-                settings.STREAM_EXTRACT,
-                settings.GROUP_EXTRACT,
-                consumer,
-                count=available,
-            )
-            if claimed:
-                _next, messages, *_rest = claimed
-                for message_id, fields in messages or []:
-                    _spawn(inflight, inflight_ids, semaphore, store, registry, http, async_redis, message_id, fields)
 
-            available = max_concurrency - len(inflight)
-            if available <= 0:
-                continue
-
-            try:
-                response = await async_redis.xreadgroup(
-                    groupname=settings.GROUP_EXTRACT,
-                    consumername=consumer,
-                    streams={settings.STREAM_EXTRACT: ">"},
-                    count=available,
-                    block=2000,
-                )
-            except redis.TimeoutError:
-                continue
-            if not response:
-                if inflight:
-                    done, _pending = await asyncio.wait(inflight, timeout=0.2)
-                    inflight.difference_update(done)
-                continue
-            for _stream, messages in response:
-                for message_id, fields in messages:
-                    _spawn(inflight, inflight_ids, semaphore, store, registry, http, async_redis, message_id, fields)
-
-
-def _spawn(inflight, inflight_ids, semaphore, store, registry, http, async_redis, message_id, fields) -> bool:
+def _spawn(
+    inflight,
+    inflight_ids,
+    semaphore,
+    store,
+    registry,
+    http,
+    async_redis,
+    message_id,
+    fields,
+    inflight_by_template: Counter[str] | None = None,
+) -> bool:
     if message_id in inflight_ids:
         logger.debug("Skipping reclaim of already in-flight extract message %s", message_id)
         return False
     inflight_ids.add(message_id)
+    tpl = _template_key(fields)
+    if inflight_by_template is not None:
+        inflight_by_template[tpl] += 1
     task = asyncio.create_task(
         _process_and_ack(semaphore, store, registry, http, async_redis, message_id, fields)
     )
@@ -124,6 +251,10 @@ def _spawn(inflight, inflight_ids, semaphore, store, registry, http, async_redis
     def _done(finished_task: asyncio.Task) -> None:
         inflight.discard(finished_task)
         inflight_ids.discard(message_id)
+        if inflight_by_template is not None:
+            inflight_by_template[tpl] -= 1
+            if inflight_by_template[tpl] <= 0:
+                del inflight_by_template[tpl]
 
     task.add_done_callback(_done)
     return True
@@ -313,8 +444,16 @@ async def _call_extract(http, fields: dict, job: dict, stage: str, template: dic
         instructions=instructions,
         page_id=page,
         guard_query=_is_invoice_stage(stage),
-        max_dpi=CLASSIFY_IMAGE_DPI if stage == "classify" else VLLM_IMAGE_DPI,
+        max_dpi=_max_dpi_for(stage),
     )
+
+
+def _max_dpi_for(stage: str) -> float:
+    if stage == "classify":
+        return CLASSIFY_IMAGE_DPI
+    if stage == "id_card":
+        return ID_CARD_IMAGE_DPI
+    return VLLM_IMAGE_DPI
 
 
 def _max_tokens_for(stage: str) -> int:

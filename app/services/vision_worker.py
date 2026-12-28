@@ -49,8 +49,8 @@ def handle(store: JobStore, models: VisionModels, fields: dict) -> None:
     upright, angle = deskew(upright, min_deg=0.5)
     if abs(angle) >= 0.5:
         logger.info("deskewed task=%s page=%s angle=%.2f", task_id, page, angle)
-    upright_path = write_bgr(page_dir / f"page_{page}_upright.png", upright)
-    classify_path = write_bgr(page_dir / f"page_{page}_top.png", top_crop(upright))
+    upright_path = write_bgr(page_dir / f"page_{page}_upright.jpg", upright)
+    classify_path = write_bgr(page_dir / f"page_{page}_top.jpg", top_crop(upright))
     store.enqueue(settings.STREAM_EXTRACT, {
         "task_id": task_id,
         "page": page,

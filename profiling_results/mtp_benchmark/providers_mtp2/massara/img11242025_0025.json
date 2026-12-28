@@ -1,0 +1,119 @@
+{
+  "task_id": "acc54a0c-d62c-431e-8a90-b512368bfcbb",
+  "filename": "img11242025_0025.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901784.3960745,
+  "raw_pages_path": "/data/results/acc54a0c-d62c-431e-8a90-b512368bfcbb.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "تحاليل طبية",
+      "patient": {
+        "file_number": "1105653",
+        "name": "عانشه عبدالقادر احمد عامر",
+        "company": "شركة ميثاق للتأمين",
+        "organization": "هيئة الرقابة الادراية",
+        "employee_number": "ACA-2501-07666-C05",
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "07.04.2025",
+        "invoice_number": null
+      },
+      "pages": [
+        1
+      ],
+      "sections": [
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": null,
+              "description": "تحليل الحديد في الدم",
+              "english_description": "Ferritin",
+              "date": "07/04/2025",
+              "time": "5:39 pm",
+              "quantity": 1,
+              "unit_price": 54.0,
+              "net_price": 54.0
+            },
+            {
+              "code": null,
+              "description": "تحليل فيتامين د الكلي",
+              "english_description": "Vit D total (25-HYROXYVITAMINE)",
+              "date": "07/04/2025",
+              "time": "5:39 pm",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": null,
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "09/04/2025",
+              "time": "12:48 pm",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            }
+          ],
+          "section_total": {
+            "net_price": 129.0
+          }
+        },
+        {
+          "section_name": "كشوفات",
+          "items": [
+            {
+              "code": null,
+              "description": "كشف مستشار +++",
+              "english_description": "Consultant Examination+++",
+              "date": "07/04/2025",
+              "time": "4:04 pm",
+              "quantity": 1,
+              "unit_price": 38.0,
+              "net_price": 38.0
+            }
+          ],
+          "section_total": {
+            "net_price": 38.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 167.0,
+        "paid": null,
+        "remaining": null
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 3,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-07666-C05",
+        "employee_name": "عبدالقادر احمد محمد عامر",
+        "beneficiary_name": "عائشة عبدالقادر احمد عامر",
+        "date_of_birth": "1989-10-23",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 2,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

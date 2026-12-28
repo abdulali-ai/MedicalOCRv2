@@ -1,0 +1,567 @@
+{
+  "task_id": "59826053-dc6c-493e-8d72-bc8f16210922",
+  "filename": "Claim 2.pdf",
+  "batch_id": null,
+  "template": "janzour",
+  "processed_at": 1796901333.9059238,
+  "raw_pages_path": "/data/results/59826053-dc6c-493e-8d72-bc8f16210922.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+      "document_title": "كشف تفاصيل الخدمات",
+      "print_date": "4/19/25 9:03AM",
+      "patient": {
+        "name": "زهرة البوجعفر محمد بوكر",
+        "admission_no": "OP250020924",
+        "medical_no": "U2500014859",
+        "status": "حالة مستشفى"
+      },
+      "payer": "شركة ميثاق للتأمين",
+      "agreement": "هيئة الرقابة الإدارية",
+      "doctor": "Riyad Alflet / رياض الفليت",
+      "specialty": "أمراض الجهاز الهضمي و المناظير",
+      "room": {
+        "number": null,
+        "type": null
+      },
+      "stay": {
+        "from_date": "19/04/2025",
+        "from_time": "09:03",
+        "to_date": "19/04/2025",
+        "to_time": "09:03"
+      },
+      "run_date": null,
+      "user": null,
+      "pages": [
+        1,
+        2
+      ],
+      "sections": [
+        {
+          "section_name": "كشف",
+          "items": [
+            {
+              "code": "Consu00021",
+              "description": "كشف استشاري",
+              "quantity": 1,
+              "date": "19/04/2025",
+              "time": "9:03",
+              "net_price": 50.0,
+              "patient_share": 0.0,
+              "payer_share": 50.0
+            }
+          ],
+          "section_total": {
+            "net_price": 50.0,
+            "patient_share": 0.0,
+            "payer_share": 50.0
+          }
+        },
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": "BIO00000001",
+              "description": "CBC Complete Blood Count",
+              "quantity": 1,
+              "date": "19/04/2025",
+              "time": "9:11",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            },
+            {
+              "code": "BIO00000210",
+              "description": "D-dimer",
+              "quantity": 1,
+              "date": "19/04/2025",
+              "time": "9:11",
+              "net_price": 60.0,
+              "patient_share": 0.0,
+              "payer_share": 60.0
+            },
+            {
+              "code": "BIO00000703",
+              "description": "HBs Ag by Elisa test",
+              "quantity": 1,
+              "date": "19/04/2025",
+              "time": "9:11",
+              "net_price": 25.0,
+              "patient_share": 0.0,
+              "payer_share": 25.0
+            },
+            {
+              "code": "BIO00000704",
+              "description": "HIV Ag-Ab by Elisa test",
+              "quantity": 1,
+              "date": "19/04/2025",
+              "time": "9:11",
+              "net_price": 25.0,
+              "patient_share": 0.0,
+              "payer_share": 25.0
+            },
+            {
+              "code": "BIO00000705",
+              "description": "HCV Ab by Elisa test",
+              "quantity": 1,
+              "date": "19/04/2025",
+              "time": "9:11",
+              "net_price": 30.0,
+              "patient_share": 0.0,
+              "payer_share": 30.0
+            },
+            {
+              "code": "PAT0000018",
+              "description": "Git Endoscopic Biopsy",
+              "quantity": 1,
+              "date": "19/04/2025",
+              "time": "11:19",
+              "net_price": 175.0,
+              "patient_share": 0.0,
+              "payer_share": 175.0
+            }
+          ],
+          "section_total": {
+            "net_price": 335.0,
+            "patient_share": 0.0,
+            "payer_share": 335.0
+          }
+        },
+        {
+          "section_name": "اجراءات طبية (عمليات جراحية)",
+          "items": [
+            {
+              "code": "MS00000380",
+              "description": "منظار علوي : رياض الفليت /",
+              "quantity": 1,
+              "date": "19/04/2025",
+              "time": "9:57",
+              "net_price": 715.0,
+              "patient_share": 0.0,
+              "payer_share": 715.0
+            },
+            {
+              "code": "MS00000383",
+              "description": "اخذ عينه منظار جهاز هضمي : رياض الفليت /",
+              "quantity": 1,
+              "date": "19/04/2025",
+              "time": "11:19",
+              "net_price": 110.0,
+              "patient_share": 0.0,
+              "payer_share": 110.0
+            }
+          ],
+          "section_total": {
+            "net_price": 825.0,
+            "patient_share": 0.0,
+            "payer_share": 825.0
+          }
+        },
+        {
+          "section_name": "أدوية و مستلزمات طبية",
+          "items": [
+            {
+              "code": "C0000000006",
+              "description": "IV cannula with injection port and wings size 22G",
+              "quantity": 1,
+              "date": "19/04/2025",
+              "time": "9:57",
+              "net_price": 0.0,
+              "patient_share": 0.0,
+              "payer_share": 0.0
+            },
+            {
+              "code": "MASK0000071",
+              "description": "NASAL OXYGEN CANNULA L",
+              "quantity": 1,
+              "date": "19/04/2025",
+              "time": "9:57",
+              "net_price": 0.0,
+              "patient_share": 0.0,
+              "payer_share": 0.0
+            },
+            {
+              "code": "CL002000002",
+              "description": "Propofol 1% inj - IN",
+              "quantity": 2,
+              "date": "19/04/2025",
+              "time": "9:57",
+              "net_price": 0.0,
+              "patient_share": 0.0,
+              "payer_share": 0.0
+            }
+          ],
+          "section_total": {
+            "net_price": 0.0,
+            "patient_share": 0.0,
+            "payer_share": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "total": {
+          "value": 1210.0,
+          "payer_share": 1210.0,
+          "patient_share": 0.0
+        },
+        "medical_service": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "discount": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "vat": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "stamp_duty": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "net": {
+          "value": 1210.0,
+          "payer_share": 1210.0,
+          "patient_share": 0.0
+        }
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 3,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-03442-P03",
+        "employee_name": "محمد عبدالعاطى خليفة الفنتيوي",
+        "beneficiary_name": "زهرة ابوجعفر محمد بوكر",
+        "date_of_birth": "1962-03-09",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [],
+  "errors": [],
+  "raw_pages": [
+    {
+      "kind": "invoice",
+      "page": 1,
+      "data": {
+        "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+        "document_title": "كشف تفاصيل الخدمات",
+        "print_date": "4/19/25 9:03AM",
+        "patient": {
+          "name": "زهرة البوجعفر محمد بوكر",
+          "admission_no": "OP250020924",
+          "medical_no": "U2500014859",
+          "status": "حالة مستشفى"
+        },
+        "payer": "شركة ميثاق للتأمين",
+        "agreement": "هيئة الرقابة الإدارية",
+        "doctor": "Riyad Alflet / رياض الفليت",
+        "specialty": "أمراض الجهاز الهضمي و المناظير",
+        "room": {
+          "number": null,
+          "type": null
+        },
+        "stay": {
+          "from_date": "19/04/2025",
+          "from_time": "09:03",
+          "to_date": "19/04/2025",
+          "to_time": "09:03"
+        },
+        "sections": [
+          {
+            "section_name": "كشف",
+            "items": [
+              {
+                "code": "Consu00021",
+                "description": "كشف استشاري",
+                "quantity": 1,
+                "date": "19/04/2025",
+                "time": "9:03",
+                "net_price": 50.0,
+                "patient_share": 0.0,
+                "payer_share": 50.0
+              }
+            ],
+            "section_total": {
+              "net_price": 50.0,
+              "patient_share": 0.0,
+              "payer_share": 50.0
+            }
+          },
+          {
+            "section_name": "تحاليل طبية",
+            "items": [
+              {
+                "code": "BIO00000001",
+                "description": "CBC Complete Blood Count",
+                "quantity": 1,
+                "date": "19/04/2025",
+                "time": "9:11",
+                "net_price": 20.0,
+                "patient_share": 0.0,
+                "payer_share": 20.0
+              },
+              {
+                "code": "BIO00000210",
+                "description": "D-dimer",
+                "quantity": 1,
+                "date": "19/04/2025",
+                "time": "9:11",
+                "net_price": 60.0,
+                "patient_share": 0.0,
+                "payer_share": 60.0
+              },
+              {
+                "code": "BIO00000703",
+                "description": "HBs Ag by Elisa test",
+                "quantity": 1,
+                "date": "19/04/2025",
+                "time": "9:11",
+                "net_price": 25.0,
+                "patient_share": 0.0,
+                "payer_share": 25.0
+              },
+              {
+                "code": "BIO00000704",
+                "description": "HIV Ag-Ab by Elisa test",
+                "quantity": 1,
+                "date": "19/04/2025",
+                "time": "9:11",
+                "net_price": 25.0,
+                "patient_share": 0.0,
+                "payer_share": 25.0
+              },
+              {
+                "code": "BIO00000705",
+                "description": "HCV Ab by Elisa test",
+                "quantity": 1,
+                "date": "19/04/2025",
+                "time": "9:11",
+                "net_price": 30.0,
+                "patient_share": 0.0,
+                "payer_share": 30.0
+              },
+              {
+                "code": "PAT0000018",
+                "description": "Git Endoscopic Biopsy",
+                "quantity": 1,
+                "date": "19/04/2025",
+                "time": "11:19",
+                "net_price": 175.0,
+                "patient_share": 0.0,
+                "payer_share": 175.0
+              }
+            ],
+            "section_total": {
+              "net_price": 335.0,
+              "patient_share": 0.0,
+              "payer_share": 335.0
+            }
+          },
+          {
+            "section_name": "اجراءات طبية (عمليات جراحية)",
+            "items": [
+              {
+                "code": "MS00000380",
+                "description": "منظار علوي : رياض الفليت /",
+                "quantity": 1,
+                "date": "19/04/2025",
+                "time": "9:57",
+                "net_price": 715.0,
+                "patient_share": 0.0,
+                "payer_share": 715.0
+              },
+              {
+                "code": "MS00000383",
+                "description": "اخذ عينه منظار جهاز هضمي : رياض الفليت /",
+                "quantity": 1,
+                "date": "19/04/2025",
+                "time": "11:19",
+                "net_price": 110.0,
+                "patient_share": 0.0,
+                "payer_share": 110.0
+              }
+            ],
+            "section_total": {
+              "net_price": 825.0,
+              "patient_share": 0.0,
+              "payer_share": 825.0
+            }
+          },
+          {
+            "section_name": "أدوية و مستلزمات طبية",
+            "items": [
+              {
+                "code": "C0000000006",
+                "description": "IV cannula with injection port and wings size 22G",
+                "quantity": 1,
+                "date": "19/04/2025",
+                "time": "9:57",
+                "net_price": 0.0,
+                "patient_share": 0.0,
+                "payer_share": 0.0
+              },
+              {
+                "code": "MASK0000071",
+                "description": "NASAL OXYGEN CANNULA L",
+                "quantity": 1,
+                "date": "19/04/2025",
+                "time": "9:57",
+                "net_price": 0.0,
+                "patient_share": 0.0,
+                "payer_share": 0.0
+              },
+              {
+                "code": "CL002000002",
+                "description": "Propofol 1% inj - IN",
+                "quantity": 2,
+                "date": "19/04/2025",
+                "time": "9:57",
+                "net_price": 0.0,
+                "patient_share": 0.0,
+                "payer_share": 0.0
+              }
+            ],
+            "section_total": {
+              "net_price": 0.0,
+              "patient_share": 0.0,
+              "payer_share": 0.0
+            }
+          }
+        ],
+        "summary": {
+          "total": {
+            "value": null,
+            "payer_share": null,
+            "patient_share": null
+          },
+          "medical_service": {
+            "value": null,
+            "payer_share": null,
+            "patient_share": null
+          },
+          "discount": {
+            "value": null,
+            "payer_share": null,
+            "patient_share": null
+          },
+          "vat": {
+            "value": null,
+            "payer_share": null,
+            "patient_share": null
+          },
+          "stamp_duty": {
+            "value": null,
+            "payer_share": null,
+            "patient_share": null
+          },
+          "net": {
+            "value": null,
+            "payer_share": null,
+            "patient_share": null
+          }
+        },
+        "run_date": null,
+        "user": null
+      },
+      "document_type": "invoice"
+    },
+    {
+      "kind": "invoice",
+      "page": 2,
+      "data": {
+        "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+        "document_title": "كشف تفاصيل الخدمات",
+        "print_date": "4/19/25 9:03AM",
+        "patient": {
+          "name": "زهرة البوجعفر كمد بوكر",
+          "admission_no": "OP250020924",
+          "medical_no": "U2500014859",
+          "status": "حالة مستشفى"
+        },
+        "payer": "شركة ميثاق للتأمين",
+        "agreement": "هيئة الرقابة الإدارية",
+        "doctor": "Riyad Alflet / رياض الفليت",
+        "specialty": "أمراض الجهاز الهضمي و المناظير",
+        "room": {
+          "number": null,
+          "type": null
+        },
+        "stay": {
+          "from_date": "19/04/2025",
+          "from_time": "09:03",
+          "to_date": "19/04/2025",
+          "to_time": "09:03"
+        },
+        "sections": [],
+        "summary": {
+          "total": {
+            "value": 1210.0,
+            "payer_share": 1210.0,
+            "patient_share": 0.0
+          },
+          "medical_service": {
+            "value": 0.0,
+            "payer_share": 0.0,
+            "patient_share": 0.0
+          },
+          "discount": {
+            "value": 0.0,
+            "payer_share": 0.0,
+            "patient_share": 0.0
+          },
+          "vat": {
+            "value": 0.0,
+            "payer_share": 0.0,
+            "patient_share": 0.0
+          },
+          "stamp_duty": {
+            "value": 0.0,
+            "payer_share": 0.0,
+            "patient_share": 0.0
+          },
+          "net": {
+            "value": 1210.0,
+            "payer_share": 1210.0,
+            "patient_share": 0.0
+          }
+        },
+        "run_date": null,
+        "user": null
+      },
+      "document_type": "invoice"
+    },
+    {
+      "kind": "id_cards",
+      "page": 3,
+      "cards": [
+        {
+          "page": 3,
+          "source": "detector",
+          "data": {
+            "card_number": "ACA-2501-03442-P03",
+            "employee_name": "محمد عبدالعاطى خليفة الفنتيوي",
+            "beneficiary_name": "زهرة ابوجعفر محمد بوكر",
+            "date_of_birth": "1962-03-09",
+            "validity_period": {
+              "start_date": "2025-02-17",
+              "end_date": "2026-02-16"
+            }
+          }
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

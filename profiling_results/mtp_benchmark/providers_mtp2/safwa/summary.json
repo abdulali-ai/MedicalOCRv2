@@ -1,0 +1,215 @@
+{
+  "provider": "safwa",
+  "total_pdfs": 5,
+  "total_pages": 30,
+  "wall_s": 38.96,
+  "pages_per_sec": 0.77,
+  "gen_tok_per_s": 368.8,
+  "spec_acc_pct": 97.84,
+  "spec_mean_len": 2.952,
+  "field_match_pct": 78.77,
+  "field_exact": "1050/1333",
+  "numeric_match_pct": 89.6,
+  "numeric_exact": "534/596",
+  "id_card_match_pct": 62.5,
+  "id_card_exact": "15/24",
+  "items_ref_vs_got": "123 -> 118",
+  "totals_exact_pdfs": "3/5",
+  "total_errors": 0,
+  "per_pdf": [
+    {
+      "file": "1.pdf",
+      "ref_dir": "2026-11-17",
+      "pages": 7,
+      "elapsed_s": 38.94,
+      "field_match_pct": 89.89,
+      "num_match_pct": 98.33,
+      "num_exact": "413/420",
+      "ref_items": 95,
+      "got_items": 94,
+      "ref_totals": [
+        5080.1,
+        5080.1
+      ],
+      "got_totals": [
+        5080.1,
+        5080.1
+      ],
+      "total_exact": true,
+      "errors": 0,
+      "sample_num_diffs": [
+        [
+          "invoices[1].sections[4].items[13].net_price",
+          42.0,
+          null
+        ],
+        [
+          "invoices[1].sections[4].items[13].patient_share",
+          0.0,
+          null
+        ],
+        [
+          "invoices[1].sections[4].items[13].payer_share",
+          42.0,
+          null
+        ],
+        [
+          "invoices[1].sections[4].items[13].quantity",
+          1,
+          null
+        ],
+        [
+          "invoices[1].sections[5].items[10].quantity",
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "file": "2.pdf",
+      "ref_dir": "2026-11-17",
+      "pages": 9,
+      "elapsed_s": 30.79,
+      "field_match_pct": 88.37,
+      "num_match_pct": 97.75,
+      "num_exact": "87/89",
+      "ref_items": 11,
+      "got_items": 11,
+      "ref_totals": [
+        5709.04
+      ],
+      "got_totals": [
+        5709.04
+      ],
+      "total_exact": true,
+      "errors": 0,
+      "sample_num_diffs": [
+        [
+          "invoices[0].sections[3].items[0].quantity",
+          1,
+          2
+        ],
+        [
+          "invoices[0].sections[3].section_total.patient_share",
+          0.0,
+          null
+        ]
+      ]
+    },
+    {
+      "file": "3.pdf",
+      "ref_dir": "2026-11-17",
+      "pages": 3,
+      "elapsed_s": 25.76,
+      "field_match_pct": 70.73,
+      "num_match_pct": 100.0,
+      "num_exact": "7/7",
+      "ref_items": 1,
+      "got_items": 1,
+      "ref_totals": [
+        25.0
+      ],
+      "got_totals": [
+        25.0
+      ],
+      "total_exact": true,
+      "errors": 0,
+      "sample_num_diffs": []
+    },
+    {
+      "file": "4.pdf",
+      "ref_dir": "2026-11-17",
+      "pages": 5,
+      "elapsed_s": 27.93,
+      "field_match_pct": 44.05,
+      "num_match_pct": 44.44,
+      "num_exact": "8/18",
+      "ref_items": 2,
+      "got_items": 2,
+      "ref_totals": [
+        1.85
+      ],
+      "got_totals": [
+        0.6,
+        1.25
+      ],
+      "total_exact": false,
+      "errors": 0,
+      "sample_num_diffs": [
+        [
+          "invoices[0].pages[1]",
+          2,
+          null
+        ],
+        [
+          "invoices[0].sections[1].items[0].net_price",
+          1.25,
+          null
+        ],
+        [
+          "invoices[0].sections[1].items[0].quantity",
+          1,
+          null
+        ],
+        [
+          "invoices[0].sections[1].items[0].unit_price",
+          1.25,
+          null
+        ],
+        [
+          "invoices[0].sections[1].section_total.net_price",
+          1.25,
+          null
+        ]
+      ]
+    },
+    {
+      "file": "8(1).pdf",
+      "ref_dir": "2026-11-15",
+      "pages": 6,
+      "elapsed_s": 29.71,
+      "field_match_pct": 36.22,
+      "num_match_pct": 30.65,
+      "num_exact": "19/62",
+      "ref_items": 14,
+      "got_items": 10,
+      "ref_totals": [
+        6373.0,
+        22.0
+      ],
+      "got_totals": [
+        5080.1,
+        22.0
+      ],
+      "total_exact": false,
+      "errors": 0,
+      "sample_num_diffs": [
+        [
+          "invoices[0].sections[0].items[0].net_price",
+          35.0,
+          1367.8
+        ],
+        [
+          "invoices[0].sections[0].items[0].unit_price",
+          35.0,
+          1367.8
+        ],
+        [
+          "invoices[0].sections[0].items[1].net_price",
+          40.0,
+          1089.0
+        ],
+        [
+          "invoices[0].sections[0].items[1].unit_price",
+          40.0,
+          1089.0
+        ],
+        [
+          "invoices[0].sections[0].items[2].net_price",
+          50.0,
+          274.4
+        ]
+      ]
+    }
+  ]
+}

@@ -2,9 +2,7 @@
 """Refuse to serve unless the NuExtract3-FP8 checkpoint config matches this deployment.
 
 Reads the local checkpoint config. Does not download weights.
-MTP is reported and then left disabled: model_mtp.safetensors is in the repo and
-text_config.mtp_num_hidden_layers is 1, but speculative decoding on this FP8
-build is not turned on.
+Validates MTP weights are present when VLLM_MTP_NUM_SPEC_TOKENS > 0.
 """
 from __future__ import annotations
 
@@ -44,6 +42,15 @@ def main() -> None:
     if max_pos < MAX_MODEL_LEN:
         sys.exit(f"Checkpoint context {max_pos} is smaller than --max-model-len {MAX_MODEL_LEN}")
 
+    mtp_tokens = int(os.environ.get("VLLM_MTP_NUM_SPEC_TOKENS", "0") or "0")
+    mtp_layers = int(text.get("mtp_num_hidden_layers") or 0)
+    if mtp_tokens > 0:
+        if mtp_layers < 1 or not (MODEL_DIR / "model_mtp.safetensors").is_file():
+            sys.exit(
+                f"MTP enabled (num_speculative_tokens={mtp_tokens}) but checkpoint is missing "
+                f"MTP weights (mtp_num_hidden_layers={mtp_layers})"
+            )
+
     print(
         "checkpoint ok:"
         f" quantization={quant.get('quant_method')}"
@@ -51,8 +58,9 @@ def main() -> None:
         f" merge={vision.get('spatial_merge_size')}"
         f" max_position_embeddings={max_pos}"
         f" serving_max_model_len={MAX_MODEL_LEN}"
-        f" mtp_num_hidden_layers={text.get('mtp_num_hidden_layers')}"
-        " mtp_enabled=false"
+        f" mtp_num_hidden_layers={mtp_layers}"
+        f" mtp_enabled={str(mtp_tokens > 0).lower()}"
+        f" mtp_num_spec_tokens={mtp_tokens}"
     )
 
 

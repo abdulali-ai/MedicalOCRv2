@@ -25,6 +25,7 @@ class ContextOverflow(RuntimeError):
 # do not carry a DPI tag, so a missing tag means that render resolution.
 RENDER_DPI = 300
 VLLM_IMAGE_DPI = 250
+ID_CARD_IMAGE_DPI = 300
 CLASSIFY_IMAGE_DPI = 150
 
 

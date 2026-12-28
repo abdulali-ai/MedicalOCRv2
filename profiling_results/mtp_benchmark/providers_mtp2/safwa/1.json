@@ -1,0 +1,1135 @@
+{
+  "task_id": "c9097c95-3b79-4c11-8c7e-fcce1355529c",
+  "filename": "1.pdf",
+  "batch_id": null,
+  "template": "safwa",
+  "processed_at": 1796901890.3603895,
+  "raw_pages_path": "/data/results/c9097c95-3b79-4c11-8c7e-fcce1355529c.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "مستشفى الصفوة الدولي",
+      "document_title": "فاتورة رقم : FI2500001740",
+      "print_date": "07/08/2025 14:52",
+      "invoice_number": "FI2500001740",
+      "patient": {
+        "name": "خديجه ابراهيم محمد عقيبه",
+        "admission_no": "IP2500001615",
+        "medical_no": "U2200036133",
+        "status": "حالة مستشفى"
+      },
+      "payer": "شركة ميثاق للتأمين (ACA)",
+      "agreement": "هيئة الرقابة الإدارية",
+      "doctor": "د.سالم كشبة / dr.salem keshba",
+      "specialty": "باطنة أطفال",
+      "room": {
+        "number": "VIRT-4",
+        "type": "VIP Room- جناح فاخر"
+      },
+      "stay": {
+        "from_date": "17/07/2025",
+        "from_time": "19:12",
+        "to_date": "21/07/2025",
+        "to_time": "3:05"
+      },
+      "run_date": "23/07/2025",
+      "user": null,
+      "pages": [
+        3
+      ],
+      "sections": [
+        {
+          "section_name": "حالة مستشفى",
+          "items": [
+            {
+              "code": null,
+              "description": "خدمات الإقامة والاعاشة",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 1367.8,
+              "net_price": 1367.8
+            },
+            {
+              "code": null,
+              "description": "أجور أطباء",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 1089.0,
+              "net_price": 1089.0
+            },
+            {
+              "code": null,
+              "description": "المختبر",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 274.4,
+              "net_price": 274.4
+            },
+            {
+              "code": null,
+              "description": "الاشعة",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 112.0,
+              "net_price": 112.0
+            },
+            {
+              "code": null,
+              "description": "خدمات طبية و اجهزة طبية",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 1848.0,
+              "net_price": 1848.0
+            },
+            {
+              "code": null,
+              "description": "المستلزمات الطبية",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 187.9,
+              "net_price": 187.9
+            },
+            {
+              "code": null,
+              "description": "الصيدلية الخارجية",
+              "quantity": 1,
+              "date": null,
+              "time": null,
+              "unit_price": 201.0,
+              "net_price": 201.0
+            }
+          ],
+          "section_total": {
+            "net_price": 5080.1
+          }
+        }
+      ],
+      "document_type": "outpatient_invoice"
+    },
+    {
+      "hospital_name": "مستشفى الصفوة الدولي",
+      "document_title": "كشف تفاصيل الخدمات",
+      "print_date": "7/23/25 7:19PM",
+      "patient": {
+        "name": "خديجه ابراهيم محمد عقيبه",
+        "admission_no": "IP2500001615",
+        "medical_no": "U2200036133",
+        "status": "حالة مستشفى"
+      },
+      "payer": "شركة ميثاق للتأمين (ACA)",
+      "agreement": "هيئة الرقابة الادارية",
+      "doctor": "د.سالم كشبة / dr.salem keshba",
+      "specialty": "باطنة أطفال",
+      "room": {
+        "number": "VIRT-4",
+        "type": "VIP Room- جناح فاخر"
+      },
+      "stay": {
+        "from_date": "17/07/2025",
+        "from_time": "03:05",
+        "to_date": "21/07/2025",
+        "to_time": "19:12"
+      },
+      "run_date": null,
+      "user": null,
+      "pages": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "sections": [
+        {
+          "section_name": "خدمات الاقامة والاعاشة",
+          "items": [
+            {
+              "code": "ACC0000012",
+              "description": "غرفة عناية- HDU",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:12",
+              "net_price": 280.0,
+              "patient_share": 0.0,
+              "payer_share": 280.0
+            },
+            {
+              "code": "ACC0000012",
+              "description": "غرفة عناية- HDU",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "0:30",
+              "net_price": 280.0,
+              "patient_share": 0.0,
+              "payer_share": 280.0
+            },
+            {
+              "code": "ACC0000017",
+              "description": "فتح ملف",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "0:39",
+              "net_price": 63.0,
+              "patient_share": 0.0,
+              "payer_share": 63.0
+            },
+            {
+              "code": "ACC0000038",
+              "description": "وجبة خفيفة/",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "11:02",
+              "net_price": 14.0,
+              "patient_share": 0.0,
+              "payer_share": 14.0
+            },
+            {
+              "code": "ACC0000012",
+              "description": "غرفة عناية- HDU",
+              "quantity": 1,
+              "date": "19/07/2025",
+              "time": "0:30",
+              "net_price": 280.0,
+              "patient_share": 0.0,
+              "payer_share": 280.0
+            },
+            {
+              "code": "ACC0000042",
+              "description": "قهوة عربية في القسم",
+              "quantity": 1,
+              "date": "19/07/2025",
+              "time": "11:48",
+              "net_price": 4.2,
+              "patient_share": 0.0,
+              "payer_share": 4.2
+            },
+            {
+              "code": "ACC0000012",
+              "description": "غرفة عناية- HDU",
+              "quantity": 1,
+              "date": "20/07/2025",
+              "time": "0:30",
+              "net_price": 280.0,
+              "patient_share": 0.0,
+              "payer_share": 280.0
+            },
+            {
+              "code": "EXTR000014",
+              "description": "وجبة الفطار",
+              "quantity": 2,
+              "date": "22/07/2025",
+              "time": "2:02",
+              "net_price": 42.0,
+              "patient_share": 0.0,
+              "payer_share": 42.0
+            },
+            {
+              "code": "ACC0000033",
+              "description": "وجبة العشاء/",
+              "quantity": 2,
+              "date": "22/07/2025",
+              "time": "2:02",
+              "net_price": 56.0,
+              "patient_share": 0.0,
+              "payer_share": 56.0
+            },
+            {
+              "code": "EXTR000020",
+              "description": "وجبة غداء بدون دهون",
+              "quantity": 2,
+              "date": "22/07/2025",
+              "time": "2:02",
+              "net_price": 56.0,
+              "patient_share": 0.0,
+              "payer_share": 56.0
+            },
+            {
+              "code": "EXTR000017",
+              "description": "علبة منديل",
+              "quantity": 3,
+              "date": "22/07/2025",
+              "time": "2:05",
+              "net_price": 12.6,
+              "patient_share": 0.0,
+              "payer_share": 12.6
+            }
+          ],
+          "section_total": {
+            "net_price": 1367.8,
+            "patient_share": 0.0,
+            "payer_share": 1367.8
+          }
+        },
+        {
+          "section_name": "أجور اطباء",
+          "items": [
+            {
+              "code": "ACC0000083",
+              "description": "Waled/د. وائل الحامدي Alhamdy",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:44",
+              "net_price": 28.0,
+              "patient_share": 0.0,
+              "payer_share": 28.0
+            },
+            {
+              "code": "SER0000069",
+              "description": "خدمات أتعاب أطباء : طبيب اختصاصي الصفوة",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "0:37",
+              "net_price": 150.0,
+              "patient_share": 0.0,
+              "payer_share": 150.0
+            },
+            {
+              "code": "SER0000069",
+              "description": "خدمات أتعاب أطباء : طبيب مستتفي الصفوة",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "0:37",
+              "net_price": 100.0,
+              "patient_share": 0.0,
+              "payer_share": 100.0
+            },
+            {
+              "code": "ACC0000020",
+              "description": "اتراف طبي HDU",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "0:45",
+              "net_price": 112.0,
+              "patient_share": 0.0,
+              "payer_share": 112.0
+            },
+            {
+              "code": "ACC0000020",
+              "description": "اتراف طبي HDU",
+              "quantity": 2,
+              "date": "19/07/2025",
+              "time": "2:43",
+              "net_price": 224.0,
+              "patient_share": 0.0,
+              "payer_share": 224.0
+            },
+            {
+              "code": "SER0000069",
+              "description": "dr.salem / د.سالم كشبة",
+              "quantity": 1,
+              "date": "22/07/2025",
+              "time": "1:53",
+              "net_price": 200.0,
+              "patient_share": 0.0,
+              "payer_share": 200.0
+            },
+            {
+              "code": "SER0000069",
+              "description": "خدمات أتعاب أطباء : طبيب مستتفي الصفوة",
+              "quantity": 1,
+              "date": "22/07/2025",
+              "time": "1:53",
+              "net_price": 150.0,
+              "patient_share": 0.0,
+              "payer_share": 150.0
+            },
+            {
+              "code": "SER0000069",
+              "description": "خدمات أتعاب أطباء : طبيب اختصاصي الصفوة",
+              "quantity": 1,
+              "date": "22/07/2025",
+              "time": "1:53",
+              "net_price": 100.0,
+              "patient_share": 0.0,
+              "payer_share": 100.0
+            },
+            {
+              "code": "SER0000069",
+              "description": "Waled/د. وائل الحامدي Alhamdy",
+              "quantity": 1,
+              "date": "22/07/2025",
+              "time": "2:01",
+              "net_price": 25.0,
+              "patient_share": 0.0,
+              "payer_share": 25.0
+            }
+          ],
+          "section_total": {
+            "net_price": 1089.0,
+            "patient_share": 0.0,
+            "payer_share": 1089.0
+          }
+        },
+        {
+          "section_name": "المختبر",
+          "items": [
+            {
+              "code": "BIO0000745",
+              "description": "تحليل غازات الدم الوريدي",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:30",
+              "net_price": 154.0,
+              "patient_share": 0.0,
+              "payer_share": 154.0
+            },
+            {
+              "code": "BIO0000745",
+              "description": "تحليل غازات الدم الوريدي",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:30",
+              "net_price": 7.0,
+              "patient_share": 0.0,
+              "payer_share": 7.0
+            },
+            {
+              "code": "BIO0000021",
+              "description": "فصيلة دم",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:30",
+              "net_price": 7.0,
+              "patient_share": 0.0,
+              "payer_share": 7.0
+            },
+            {
+              "code": "BIO0000031",
+              "description": "كريبتالين بالدم",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:30",
+              "net_price": 9.8,
+              "patient_share": 0.0,
+              "payer_share": 9.8
+            },
+            {
+              "code": "BIO0000045",
+              "description": "صوديوم",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:30",
+              "net_price": 14.0,
+              "patient_share": 0.0,
+              "payer_share": 14.0
+            },
+            {
+              "code": "BIO0000046",
+              "description": "بوتاسيوم",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:30",
+              "net_price": 14.0,
+              "patient_share": 0.0,
+              "payer_share": 14.0
+            },
+            {
+              "code": "BIO0000296",
+              "description": "نسبة اليوريا بالدم",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:30",
+              "net_price": 9.8,
+              "patient_share": 0.0,
+              "payer_share": 9.8
+            },
+            {
+              "code": "BIO0000299",
+              "description": "كالسيوم بالدم 6",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:30",
+              "net_price": 11.2,
+              "patient_share": 0.0,
+              "payer_share": 11.2
+            },
+            {
+              "code": "BIO0000403",
+              "description": "البروتين سي المتفاعل",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:30",
+              "net_price": 25.2,
+              "patient_share": 0.0,
+              "payer_share": 25.2
+            }
+          ],
+          "section_total": {
+            "net_price": 274.4,
+            "patient_share": 0.0,
+            "payer_share": 274.4
+          }
+        },
+        {
+          "section_name": "الاشعة",
+          "items": [
+            {
+              "code": "XR00000002",
+              "description": "اتحه صدر امائه",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "20:23",
+              "net_price": 42.0,
+              "patient_share": 0.0,
+              "payer_share": 42.0
+            },
+            {
+              "code": "XR00000026",
+              "description": "اتحه بطن بالم",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "20:23",
+              "net_price": 49.0,
+              "patient_share": 0.0,
+              "payer_share": 49.0
+            },
+            {
+              "code": "XR00000049",
+              "description": "اتحه متلفه",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "20:23",
+              "net_price": 21.0,
+              "patient_share": 0.0,
+              "payer_share": 21.0
+            }
+          ],
+          "section_total": {
+            "net_price": 112.0,
+            "patient_share": 0.0,
+            "payer_share": 112.0
+          }
+        },
+        {
+          "section_name": "خدمات طبية و اجهزة طبية",
+          "items": [
+            {
+              "code": "MS00000059",
+              "description": "مرور طبيب أطفال بالنهاية",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:45",
+              "net_price": 42.0,
+              "patient_share": 0.0,
+              "payer_share": 42.0
+            },
+            {
+              "code": "ACC0000023",
+              "description": "تغيير أنسولة للمريض",
+              "quantity": 2,
+              "date": "18/07/2025",
+              "time": "0:38",
+              "net_price": 84.0,
+              "patient_share": 0.0,
+              "payer_share": 84.0
+            },
+            {
+              "code": "M-SER00065",
+              "description": "مراقبة العلامات الحيوية /24 ساعة في القسم",
+              "quantity": 2,
+              "date": "18/07/2025",
+              "time": "0:38",
+              "net_price": 140.0,
+              "patient_share": 0.0,
+              "payer_share": 140.0
+            },
+            {
+              "code": "MS00000094",
+              "description": "استعاء اختصاصي أطفال طاري بالقسم",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "9:09",
+              "net_price": 560.0,
+              "patient_share": 0.0,
+              "payer_share": 560.0
+            },
+            {
+              "code": "MS00000059",
+              "description": "مرور طبيب أطفال بالنهاية",
+              "quantity": 2,
+              "date": "18/07/2025",
+              "time": "14:10",
+              "net_price": 84.0,
+              "patient_share": 0.0,
+              "payer_share": 84.0
+            },
+            {
+              "code": "MS00000059",
+              "description": "مرور طبيب أطفال بالنهاية",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "21:09",
+              "net_price": 42.0,
+              "patient_share": 0.0,
+              "payer_share": 42.0
+            },
+            {
+              "code": "MS00000008",
+              "description": "مراقبة العلامات الحيوية /24 ساعة",
+              "quantity": 1,
+              "date": "19/07/2025",
+              "time": "2:43",
+              "net_price": 210.0,
+              "patient_share": 0.0,
+              "payer_share": 210.0
+            },
+            {
+              "code": "ACC0000023",
+              "description": "تغيير أنسولة للمريض",
+              "quantity": 3,
+              "date": "19/07/2025",
+              "time": "2:44",
+              "net_price": 126.0,
+              "patient_share": 0.0,
+              "payer_share": 126.0
+            },
+            {
+              "code": "DEV0000018",
+              "description": "جهاز حزن وردي (Syringe Pump)",
+              "quantity": 1,
+              "date": "19/07/2025",
+              "time": "5:00",
+              "net_price": 112.0,
+              "patient_share": 0.0,
+              "payer_share": 112.0
+            },
+            {
+              "code": "MS00000008",
+              "description": "مراقبة العلامات الحيوية /24 ساعة",
+              "quantity": 1,
+              "date": "22/07/2025",
+              "time": "1:49",
+              "net_price": 210.0,
+              "patient_share": 0.0,
+              "payer_share": 210.0
+            },
+            {
+              "code": "DEV0000018",
+              "description": "جهاز حزن وردي (Syringe Pump)",
+              "quantity": 1,
+              "date": "22/07/2025",
+              "time": "1:49",
+              "net_price": 112.0,
+              "patient_share": 0.0,
+              "payer_share": 112.0
+            },
+            {
+              "code": "MS00000059",
+              "description": "مرور طبيب أطفال بالنهاية",
+              "quantity": 1,
+              "date": "22/07/2025",
+              "time": "1:59",
+              "net_price": 42.0,
+              "patient_share": 0.0,
+              "payer_share": 42.0
+            },
+            {
+              "code": "MS00000059",
+              "description": "مرور طبيب أطفال بالنهاية",
+              "quantity": 1,
+              "date": "22/07/2025",
+              "time": "1:59",
+              "net_price": 42.0,
+              "patient_share": 0.0,
+              "payer_share": 42.0
+            }
+          ],
+          "section_total": {
+            "net_price": 1848.0,
+            "patient_share": 0.0,
+            "payer_share": 1848.0
+          }
+        },
+        {
+          "section_name": "المستلزمات الطبية",
+          "items": [
+            {
+              "code": "DIS00000019",
+              "description": "IV SET",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:27",
+              "net_price": 3.6,
+              "patient_share": 0.0,
+              "payer_share": 3.6
+            },
+            {
+              "code": "DIS00000065",
+              "description": "OXYGEN NASAL CANNULA SMAIL",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:27",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "DIS00000015",
+              "description": "IV CANUULA 24G",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:27",
+              "net_price": 3.0,
+              "patient_share": 0.0,
+              "payer_share": 3.0
+            },
+            {
+              "code": "DIS00000016",
+              "description": "IV CANUULA 26G",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:27",
+              "net_price": 3.4,
+              "patient_share": 0.0,
+              "payer_share": 3.4
+            },
+            {
+              "code": "DIS00000045",
+              "description": "PHARMA FIX 10",
+              "quantity": 5,
+              "date": "17/07/2025",
+              "time": "19:27",
+              "net_price": 2.8,
+              "patient_share": 0.0,
+              "payer_share": 2.8
+            },
+            {
+              "code": "NM000600443",
+              "description": "Dextrose saline 0.45%",
+              "quantity": 2,
+              "date": "17/07/2025",
+              "time": "19:27",
+              "net_price": 40.52,
+              "patient_share": 0.0,
+              "payer_share": 40.52
+            },
+            {
+              "code": "DIS00000005",
+              "description": "SYRING 3ML",
+              "quantity": 3,
+              "date": "17/07/2025",
+              "time": "19:27",
+              "net_price": 2.4,
+              "patient_share": 0.0,
+              "payer_share": 2.4
+            },
+            {
+              "code": "DIS00000007",
+              "description": "SYRING 10ML",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:27",
+              "net_price": 2.0,
+              "patient_share": 0.0,
+              "payer_share": 2.0
+            },
+            {
+              "code": "DIS00000001",
+              "description": "DISPOSABLE SHEET",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:27",
+              "net_price": 5.86,
+              "patient_share": 0.0,
+              "payer_share": 5.86
+            },
+            {
+              "code": "DIS00000006",
+              "description": "SYRING 5ML",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:49",
+              "net_price": 1.0,
+              "patient_share": 0.0,
+              "payer_share": 1.0
+            },
+            {
+              "code": "DIS00000014",
+              "description": "IV CANUULA 22G",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:49",
+              "net_price": 3.0,
+              "patient_share": 0.0,
+              "payer_share": 3.0
+            },
+            {
+              "code": "DIS00000007",
+              "description": "SYRING 10ML",
+              "quantity": 3,
+              "date": "17/07/2025",
+              "time": "19:49",
+              "net_price": 6.0,
+              "patient_share": 0.0,
+              "payer_share": 6.0
+            },
+            {
+              "code": "DIS00000008",
+              "description": "SYRING 20ML",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:49",
+              "net_price": 2.4,
+              "patient_share": 0.0,
+              "payer_share": 2.4
+            },
+            {
+              "code": "DIS00000002",
+              "description": "DISPOSABLE GOWN",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "21:32",
+              "net_price": 10.0,
+              "patient_share": 0.0,
+              "payer_share": 10.0
+            },
+            {
+              "code": "DIS00000008",
+              "description": "SYRING 20ML",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "21:32",
+              "net_price": 2.4,
+              "patient_share": 0.0,
+              "payer_share": 2.4
+            },
+            {
+              "code": "DIS00000007",
+              "description": "SYRING 10ML",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "21:32",
+              "net_price": 2.0,
+              "patient_share": 0.0,
+              "payer_share": 2.0
+            },
+            {
+              "code": "DIS00000007",
+              "description": "SYRING 10ML",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "3:41",
+              "net_price": 2.0,
+              "patient_share": 0.0,
+              "payer_share": 2.0
+            },
+            {
+              "code": "DIS00000006",
+              "description": "SYRING 5ML",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "7:15",
+              "net_price": 1.0,
+              "patient_share": 0.0,
+              "payer_share": 1.0
+            },
+            {
+              "code": "NM000600443",
+              "description": "Dextrose saline 0.45%",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "7:15",
+              "net_price": 20.26,
+              "patient_share": 0.0,
+              "payer_share": 20.26
+            },
+            {
+              "code": "DIS00000019",
+              "description": "IV SET",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "7:15",
+              "net_price": 3.6,
+              "patient_share": 0.0,
+              "payer_share": 3.6
+            },
+            {
+              "code": "MD101000002",
+              "description": "CRIP BANDAGE 5 CM",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "8:25",
+              "net_price": 5.4,
+              "patient_share": 0.0,
+              "payer_share": 5.4
+            },
+            {
+              "code": "DIS00000005",
+              "description": "SYRING 3ML",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "9:10",
+              "net_price": 0.8,
+              "patient_share": 0.0,
+              "payer_share": 0.8
+            },
+            {
+              "code": "DIS00000022",
+              "description": "MICRO DRIP",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "11:04",
+              "net_price": 18.0,
+              "patient_share": 0.0,
+              "payer_share": 18.0
+            },
+            {
+              "code": "DIS00000005",
+              "description": "SYRING 3ML",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "11:04",
+              "net_price": 0.8,
+              "patient_share": 0.0,
+              "payer_share": 0.8
+            },
+            {
+              "code": "DIS00000008",
+              "description": "SYRING 20ML",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "11:04",
+              "net_price": 2.4,
+              "patient_share": 0.0,
+              "payer_share": 2.4
+            },
+            {
+              "code": "DIS00000007",
+              "description": "SYRING 10ML",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "19:17",
+              "net_price": 2.0,
+              "patient_share": 0.0,
+              "payer_share": 2.0
+            },
+            {
+              "code": "DIS00000008",
+              "description": "SYRING 20ML",
+              "quantity": 1,
+              "date": "19/07/2025",
+              "time": "5:00",
+              "net_price": 2.4,
+              "patient_share": 0.0,
+              "payer_share": 2.4
+            },
+            {
+              "code": "NM000600443",
+              "description": "Dextrose saline 0.45%",
+              "quantity": 1,
+              "date": "19/07/2025",
+              "time": "7:58",
+              "net_price": 20.26,
+              "patient_share": 0.0,
+              "payer_share": 20.26
+            },
+            {
+              "code": "DIS00000007",
+              "description": "SYRING 10ML",
+              "quantity": 1,
+              "date": "19/07/2025",
+              "time": "20:02",
+              "net_price": 2.0,
+              "patient_share": 0.0,
+              "payer_share": 2.0
+            },
+            {
+              "code": "DIS00000005",
+              "description": "SYRING 3ML",
+              "quantity": 2,
+              "date": "19/07/2025",
+              "time": "20:02",
+              "net_price": 1.6,
+              "patient_share": 0.0,
+              "payer_share": 1.6
+            }
+          ],
+          "section_total": {
+            "net_price": 187.9,
+            "patient_share": null,
+            "payer_share": 187.9
+          }
+        },
+        {
+          "section_name": "الصيدلية الخارجية",
+          "items": [
+            {
+              "code": "PH107170296",
+              "description": "CLINICAL THERMOMETER",
+              "quantity": 2,
+              "date": "17/07/2025",
+              "time": "19:27",
+              "net_price": 24.0,
+              "patient_share": 0.0,
+              "payer_share": 24.0
+            },
+            {
+              "code": "PH107260013",
+              "description": "POTASSIUM CHLORIDE 15% INJECTION KCL",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:34",
+              "net_price": 9.0,
+              "patient_share": 0.0,
+              "payer_share": 9.0
+            },
+            {
+              "code": "PH101050071",
+              "description": "PERFLGAN 1G 11401",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:49",
+              "net_price": 13.5,
+              "patient_share": 0.0,
+              "payer_share": 13.5
+            },
+            {
+              "code": "PH111020085",
+              "description": "FLAGYL)METRONIDAZOL( INFUSION 100ML 11278",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:49",
+              "net_price": 13.5,
+              "patient_share": 0.0,
+              "payer_share": 13.5
+            },
+            {
+              "code": "PH111020154",
+              "description": "CLAFORAN) cefotaxime(1g 9999",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "19:49",
+              "net_price": 13.5,
+              "patient_share": 0.0,
+              "payer_share": 13.5
+            },
+            {
+              "code": "PH111020154",
+              "description": "CLAFORAN) cefotaxime(1g 9999",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "21:32",
+              "net_price": 13.5,
+              "patient_share": 0.0,
+              "payer_share": 13.5
+            },
+            {
+              "code": "PH107170031",
+              "description": "حفاظات كيار بالقطعه",
+              "quantity": 1,
+              "date": "17/07/2025",
+              "time": "21:32",
+              "net_price": 6.0,
+              "patient_share": 0.0,
+              "payer_share": 6.0
+            },
+            {
+              "code": "PH111020154",
+              "description": "CLAFORAN) cefotaxime(1g 9999",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "11:04",
+              "net_price": 13.5,
+              "patient_share": 0.0,
+              "payer_share": 13.5
+            },
+            {
+              "code": "PH111020085",
+              "description": "FLAGYL)METRONIDAZOL( INFUSION 100ML 11278",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "11:04",
+              "net_price": 13.5,
+              "patient_share": 0.0,
+              "payer_share": 13.5
+            },
+            {
+              "code": "PH107170189",
+              "description": "كل الاحجام CONFY DIAPER حفاظات",
+              "quantity": 1,
+              "date": "18/07/2025",
+              "time": "13:28",
+              "net_price": 30.0,
+              "patient_share": 0.0,
+              "payer_share": 30.0
+            },
+            {
+              "code": "PH111020154",
+              "description": "CLAFORAN) cefotaxime(1g 9999",
+              "quantity": 1,
+              "date": "19/07/2025",
+              "time": "5:00",
+              "net_price": 13.5,
+              "patient_share": 0.0,
+              "payer_share": 13.5
+            },
+            {
+              "code": "PH107160156",
+              "description": "APIPRODENT GEL APHTOUS 20GR",
+              "quantity": 1,
+              "date": "19/07/2025",
+              "time": "10:57",
+              "net_price": 37.5,
+              "patient_share": 0.0,
+              "payer_share": 37.5
+            }
+          ],
+          "section_total": {
+            "net_price": 201.0,
+            "patient_share": null,
+            "payer_share": 201.0
+          }
+        }
+      ],
+      "summary": {
+        "total": {
+          "value": 5080.1,
+          "payer_share": 5080.1,
+          "patient_share": 0.0
+        },
+        "medical_service": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "discount": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "vat": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "stamp_duty": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "net": {
+          "value": 5080.1,
+          "payer_share": 5080.1,
+          "patient_share": 0.0
+        }
+      },
+      "document_type": "invoice"
+    }
+  ],
+  "id_cards": [],
+  "other_pages": [
+    {
+      "page": 1,
+      "document_type": "other_document"
+    },
+    {
+      "page": 2,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

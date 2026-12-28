@@ -1,0 +1,532 @@
+{
+  "task_id": "52759ac7-aa12-4fd0-8ee5-1e7e2eb92ea3",
+  "filename": "img11242025_0015.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "pipeline": "ocr",
+  "status": "completed",
+  "page_count": 3,
+  "completed_pages": 3,
+  "pending_pages": 0,
+  "created_at": 1796808747.0428684,
+  "error": null,
+  "result": {
+    "task_id": "52759ac7-aa12-4fd0-8ee5-1e7e2eb92ea3",
+    "filename": "img11242025_0015.pdf",
+    "batch_id": null,
+    "template": "massara",
+    "processed_at": 1796808793.1959362,
+    "raw_pages_path": "/data/results/52759ac7-aa12-4fd0-8ee5-1e7e2eb92ea3.pages.json",
+    "invoices": [
+      {
+        "hospital_name": "Masarra Clinic",
+        "document_title": "تحاليل طبية",
+        "patient": {
+          "file_number": "1107890",
+          "name": "ابراهيم ابوبكر ابراهيم بن جريد",
+          "company": "شركة ميثاق للتأمين",
+          "organization": "هيئة الرقابة الادراية",
+          "employee_number": "ACA-2501-02250-E01",
+          "relationship": null
+        },
+        "stay": {
+          "admission_date": null,
+          "discharge_date": null
+        },
+        "receipt": {
+          "receipt_date": "24.04.2025",
+          "invoice_number": null
+        },
+        "pages": [
+          1
+        ],
+        "sections": [
+          {
+            "section_name": "تحاليل طبية",
+            "items": [
+              {
+                "code": null,
+                "description": "تحليل عدد خلايا الدم",
+                "english_description": "CBC",
+                "date": "24/04/2025",
+                "time": "10:32 am",
+                "quantity": 1,
+                "unit_price": 15.0,
+                "net_price": 15.0
+              },
+              {
+                "code": null,
+                "description": "تحليل بول",
+                "english_description": "Urine R/E",
+                "date": "24/04/2025",
+                "time": "10:42 am",
+                "quantity": 1,
+                "unit_price": 10.0,
+                "net_price": 10.0
+              },
+              {
+                "code": null,
+                "description": "تحليل املاح الدم",
+                "english_description": "S. Magnesium",
+                "date": "24/04/2025",
+                "time": "10:49 am",
+                "quantity": 1,
+                "unit_price": 24.0,
+                "net_price": 24.0
+              },
+              {
+                "code": null,
+                "description": "تحليل سكر الدم",
+                "english_description": "Fasting Blood Sugar",
+                "date": "24/04/2025",
+                "time": "10:49 am",
+                "quantity": 1,
+                "unit_price": 12.0,
+                "net_price": 12.0
+              },
+              {
+                "code": null,
+                "description": "تحليل انزيم الكبد",
+                "english_description": "GOT",
+                "date": "24/04/2025",
+                "time": "10:49 am",
+                "quantity": 1,
+                "unit_price": 24.0,
+                "net_price": 24.0
+              },
+              {
+                "code": null,
+                "description": "تحليل انزيم الكبد",
+                "english_description": "GPT",
+                "date": "24/04/2025",
+                "time": "10:49 am",
+                "quantity": 1,
+                "unit_price": 24.0,
+                "net_price": 24.0
+              },
+              {
+                "code": null,
+                "description": "تحليل كولسترول العالي",
+                "english_description": "HDL",
+                "date": "24/04/2025",
+                "time": "10:49 am",
+                "quantity": 1,
+                "unit_price": 36.0,
+                "net_price": 36.0
+              },
+              {
+                "code": null,
+                "description": "تحليل انزيم القلب",
+                "english_description": "LDH",
+                "date": "24/04/2025",
+                "time": "10:49 am",
+                "quantity": 1,
+                "unit_price": 36.0,
+                "net_price": 36.0
+              },
+              {
+                "code": null,
+                "description": "تحليل Cholesterol",
+                "english_description": "S. Cholesterol",
+                "date": "24/04/2025",
+                "time": "10:49 am",
+                "quantity": 1,
+                "unit_price": 24.0,
+                "net_price": 24.0
+              },
+              {
+                "code": null,
+                "description": "تحليل وظائف الكلى",
+                "english_description": "S. Creatinine",
+                "date": "24/04/2025",
+                "time": "10:49 am",
+                "quantity": 1,
+                "unit_price": 24.0,
+                "net_price": 24.0
+              },
+              {
+                "code": null,
+                "description": "تحليل الدهون الثلاثية",
+                "english_description": "S. Triglycerides",
+                "date": "24/04/2025",
+                "time": "10:49 am",
+                "quantity": 1,
+                "unit_price": 24.0,
+                "net_price": 24.0
+              },
+              {
+                "code": null,
+                "description": "Urea",
+                "english_description": "S. Urea",
+                "date": "24/04/2025",
+                "time": "10:49 am",
+                "quantity": 1,
+                "unit_price": 24.0,
+                "net_price": 24.0
+              },
+              {
+                "code": null,
+                "description": "تحليل الحديد في الدم",
+                "english_description": "Ferritin",
+                "date": "24/04/2025",
+                "time": "10:54 am",
+                "quantity": 1,
+                "unit_price": 54.0,
+                "net_price": 54.0
+              },
+              {
+                "code": null,
+                "description": "تحليل هرمون الغدة الدرقية",
+                "english_description": "T3",
+                "date": "24/04/2025",
+                "time": "10:54 am",
+                "quantity": 1,
+                "unit_price": 48.0,
+                "net_price": 48.0
+              },
+              {
+                "code": null,
+                "description": "تحليل هرمون الغدة الدرقية",
+                "english_description": "T4",
+                "date": "24/04/2025",
+                "time": "10:54 am",
+                "quantity": 1,
+                "unit_price": 48.0,
+                "net_price": 48.0
+              },
+              {
+                "code": null,
+                "description": "تحليل هرمون الغدة الدرقية",
+                "english_description": "TSH",
+                "date": "24/04/2025",
+                "time": "10:54 am",
+                "quantity": 1,
+                "unit_price": 40.0,
+                "net_price": 40.0
+              },
+              {
+                "code": null,
+                "description": "تحليل فيتامين B12",
+                "english_description": "Vitamin B12",
+                "date": "24/04/2025",
+                "time": "10:54 am",
+                "quantity": 1,
+                "unit_price": 36.0,
+                "net_price": 36.0
+              },
+              {
+                "code": null,
+                "description": "نسبة السكر التراكمي",
+                "english_description": "HbA1C",
+                "date": "24/04/2025",
+                "time": "11:10 am",
+                "quantity": 1,
+                "unit_price": 48.0,
+                "net_price": 48.0
+              },
+              {
+                "code": null,
+                "description": "تحليل فيتامين د الكلى (25-HYDROXYVITAMINE)",
+                "english_description": "Vit D total (25-HYDROXYVITAMINE)",
+                "date": "24/04/2025",
+                "time": "11:25 am",
+                "quantity": 1,
+                "unit_price": 60.0,
+                "net_price": 60.0
+              }
+            ],
+            "section_total": {
+              "net_price": 611.0
+            }
+          }
+        ],
+        "summary": {
+          "total": 611.0,
+          "paid": null,
+          "remaining": null
+        }
+      }
+    ],
+    "id_cards": [
+      {
+        "page": 3,
+        "source": "detector",
+        "data": {
+          "card_number": "ACA-2501-02250 - E01",
+          "employee_name": "ايراهيم ابوكر ابراهيم بن جريد",
+          "beneficiary_name": null,
+          "date_of_birth": "1982-01-18",
+          "validity_period": {
+            "start_date": "2025-02-17",
+            "end_date": "2026-02-16"
+          }
+        }
+      }
+    ],
+    "other_pages": [
+      {
+        "page": 2,
+        "document_type": "other_document"
+      }
+    ],
+    "errors": [],
+    "raw_pages": [
+      {
+        "kind": "invoice",
+        "page": 1,
+        "data": {
+          "hospital_name": "Masarra Clinic",
+          "document_title": "تحاليل طبية",
+          "patient": {
+            "file_number": "1107890",
+            "name": "ابراهيم ابوبكر ابراهيم بن جريد",
+            "company": "شركة ميثاق للتأمين",
+            "organization": "هيئة الرقابة الادراية",
+            "employee_number": "ACA-2501-02250-E01",
+            "relationship": null
+          },
+          "stay": {
+            "admission_date": null,
+            "discharge_date": null
+          },
+          "receipt": {
+            "receipt_date": "24.04.2025",
+            "invoice_number": null
+          },
+          "sections": [
+            {
+              "section_name": "تحاليل طبية",
+              "items": [
+                {
+                  "code": null,
+                  "description": "تحليل عدد خلايا الدم",
+                  "english_description": "CBC",
+                  "date": "24/04/2025",
+                  "time": "10:32 am",
+                  "quantity": 1,
+                  "unit_price": 15.0,
+                  "net_price": 15.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل بول",
+                  "english_description": "Urine R/E",
+                  "date": "24/04/2025",
+                  "time": "10:42 am",
+                  "quantity": 1,
+                  "unit_price": 10.0,
+                  "net_price": 10.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل املاح الدم",
+                  "english_description": "S. Magnesium",
+                  "date": "24/04/2025",
+                  "time": "10:49 am",
+                  "quantity": 1,
+                  "unit_price": 24.0,
+                  "net_price": 24.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل سكر الدم",
+                  "english_description": "Fasting Blood Sugar",
+                  "date": "24/04/2025",
+                  "time": "10:49 am",
+                  "quantity": 1,
+                  "unit_price": 12.0,
+                  "net_price": 12.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل انزيم الكبد",
+                  "english_description": "GOT",
+                  "date": "24/04/2025",
+                  "time": "10:49 am",
+                  "quantity": 1,
+                  "unit_price": 24.0,
+                  "net_price": 24.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل انزيم الكبد",
+                  "english_description": "GPT",
+                  "date": "24/04/2025",
+                  "time": "10:49 am",
+                  "quantity": 1,
+                  "unit_price": 24.0,
+                  "net_price": 24.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل كولسترول العالي",
+                  "english_description": "HDL",
+                  "date": "24/04/2025",
+                  "time": "10:49 am",
+                  "quantity": 1,
+                  "unit_price": 36.0,
+                  "net_price": 36.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل انزيم القلب",
+                  "english_description": "LDH",
+                  "date": "24/04/2025",
+                  "time": "10:49 am",
+                  "quantity": 1,
+                  "unit_price": 36.0,
+                  "net_price": 36.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل Cholesterol",
+                  "english_description": "S. Cholesterol",
+                  "date": "24/04/2025",
+                  "time": "10:49 am",
+                  "quantity": 1,
+                  "unit_price": 24.0,
+                  "net_price": 24.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل وظائف الكلى",
+                  "english_description": "S. Creatinine",
+                  "date": "24/04/2025",
+                  "time": "10:49 am",
+                  "quantity": 1,
+                  "unit_price": 24.0,
+                  "net_price": 24.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل الدهون الثلاثية",
+                  "english_description": "S. Triglycerides",
+                  "date": "24/04/2025",
+                  "time": "10:49 am",
+                  "quantity": 1,
+                  "unit_price": 24.0,
+                  "net_price": 24.0
+                },
+                {
+                  "code": null,
+                  "description": "Urea",
+                  "english_description": "S. Urea",
+                  "date": "24/04/2025",
+                  "time": "10:49 am",
+                  "quantity": 1,
+                  "unit_price": 24.0,
+                  "net_price": 24.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل الحديد في الدم",
+                  "english_description": "Ferritin",
+                  "date": "24/04/2025",
+                  "time": "10:54 am",
+                  "quantity": 1,
+                  "unit_price": 54.0,
+                  "net_price": 54.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل هرمون الغدة الدرقية",
+                  "english_description": "T3",
+                  "date": "24/04/2025",
+                  "time": "10:54 am",
+                  "quantity": 1,
+                  "unit_price": 48.0,
+                  "net_price": 48.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل هرمون الغدة الدرقية",
+                  "english_description": "T4",
+                  "date": "24/04/2025",
+                  "time": "10:54 am",
+                  "quantity": 1,
+                  "unit_price": 48.0,
+                  "net_price": 48.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل هرمون الغدة الدرقية",
+                  "english_description": "TSH",
+                  "date": "24/04/2025",
+                  "time": "10:54 am",
+                  "quantity": 1,
+                  "unit_price": 40.0,
+                  "net_price": 40.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل فيتامين B12",
+                  "english_description": "Vitamin B12",
+                  "date": "24/04/2025",
+                  "time": "10:54 am",
+                  "quantity": 1,
+                  "unit_price": 36.0,
+                  "net_price": 36.0
+                },
+                {
+                  "code": null,
+                  "description": "نسبة السكر التراكمي",
+                  "english_description": "HbA1C",
+                  "date": "24/04/2025",
+                  "time": "11:10 am",
+                  "quantity": 1,
+                  "unit_price": 48.0,
+                  "net_price": 48.0
+                },
+                {
+                  "code": null,
+                  "description": "تحليل فيتامين د الكلى (25-HYDROXYVITAMINE)",
+                  "english_description": "Vit D total (25-HYDROXYVITAMINE)",
+                  "date": "24/04/2025",
+                  "time": "11:25 am",
+                  "quantity": 1,
+                  "unit_price": 60.0,
+                  "net_price": 60.0
+                }
+              ],
+              "section_total": {
+                "net_price": 611.0
+              }
+            }
+          ],
+          "summary": {
+            "total": 611.0,
+            "paid": null,
+            "remaining": null
+          }
+        },
+        "document_type": "outpatient_invoice"
+      },
+      {
+        "kind": "other",
+        "page": 2,
+        "document_type": "other_document"
+      },
+      {
+        "kind": "id_cards",
+        "page": 3,
+        "cards": [
+          {
+            "page": 3,
+            "source": "detector",
+            "data": {
+              "card_number": "ACA-2501-02250 - E01",
+              "employee_name": "ايراهيم ابوكر ابراهيم بن جريد",
+              "beneficiary_name": null,
+              "date_of_birth": "1982-01-18",
+              "validity_period": {
+                "start_date": "2025-02-17",
+                "end_date": "2026-02-16"
+              }
+            }
+          }
+        ],
+        "errors": []
+      }
+    ]
+  }
+}

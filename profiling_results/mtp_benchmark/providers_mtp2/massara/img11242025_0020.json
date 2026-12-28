@@ -1,0 +1,33 @@
+{
+  "task_id": "82fac678-04fb-4cb2-aaa0-7e64c6f304da",
+  "filename": "img11242025_0020.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901771.1626842,
+  "raw_pages_path": "/data/results/82fac678-04fb-4cb2-aaa0-7e64c6f304da.pages.json",
+  "invoices": [],
+  "id_cards": [],
+  "other_pages": [
+    {
+      "page": 1,
+      "document_type": "other_document"
+    },
+    {
+      "page": 2,
+      "document_type": "other_document"
+    },
+    {
+      "page": 3,
+      "document_type": "other_document"
+    },
+    {
+      "page": 4,
+      "document_type": "other_document"
+    },
+    {
+      "page": 5,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

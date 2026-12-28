@@ -3,8 +3,15 @@ wheels/
 results/
 **/__pycache__/
 **/*.py[cod]
-**/.env
 **/.cache/
 models/NuExtract3-FP8/
 celerybeat-schedule.db
 *.deb
+profiling_results/**/*.sqlite
+profiling_results/**/*.nsys-rep
+profiling_results/**/*.trace.json*
+profiling_results/**/*_torch_trace.json
+profiling_results/rendered_pages*/
+profiling_results/vision_sample*/
+config.bat
+node_modules

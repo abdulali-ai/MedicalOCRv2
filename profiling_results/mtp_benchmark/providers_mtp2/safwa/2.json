@@ -1,0 +1,289 @@
+{
+  "task_id": "73ac47c1-339a-4ccd-b617-c6e2d5c4d7ec",
+  "filename": "2.pdf",
+  "batch_id": null,
+  "template": "safwa",
+  "processed_at": 1796901882.062195,
+  "raw_pages_path": "/data/results/73ac47c1-339a-4ccd-b617-c6e2d5c4d7ec.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "مستشفى الصفوة الدولي",
+      "document_title": "كشف تفاصيل الخدمات",
+      "print_date": "7/18/25 4:06PM",
+      "patient": {
+        "name": "خديجه محمد امحمد البرقلي",
+        "admission_no": "IP2500001595",
+        "medical_no": "U2200018217",
+        "status": "حالة مستشفى"
+      },
+      "payer": "شركة ميثاق للتأمين (ACA)",
+      "agreement": "هيئة الرقابة الادارية",
+      "doctor": "د.خالد المبارك",
+      "specialty": "جراحة عيون",
+      "room": {
+        "number": "VIRT-1",
+        "type": "غرفة زوجية"
+      },
+      "stay": {
+        "from_date": "15/07/2025",
+        "from_time": "08:39",
+        "to_date": "15/07/2025",
+        "to_time": "14:46"
+      },
+      "run_date": "18/08/2025",
+      "user": "مبروك امحمد",
+      "pages": [
+        4,
+        5
+      ],
+      "sections": [
+        {
+          "section_name": "خدمات الاقامة والاعاشة",
+          "items": [
+            {
+              "code": "ACC0000009",
+              "description": "غرفة زوجية",
+              "quantity": 1,
+              "date": "15/07/2025",
+              "time": "8:39",
+              "net_price": 126.0,
+              "patient_share": 0.0,
+              "payer_share": 126.0
+            },
+            {
+              "code": "ACC0000017",
+              "description": "فتح ملف",
+              "quantity": 1,
+              "date": "15/07/2025",
+              "time": "14:30",
+              "net_price": 63.0,
+              "patient_share": 0.0,
+              "payer_share": 63.0
+            }
+          ],
+          "section_total": {
+            "net_price": 189.0,
+            "patient_share": 0.0,
+            "payer_share": 189.0
+          }
+        },
+        {
+          "section_name": "المختبر",
+          "items": [
+            {
+              "code": "BIO0000863",
+              "description": "تحليل الثلاثي السريع",
+              "quantity": 1,
+              "date": "15/07/2025",
+              "time": "9:33",
+              "net_price": 37.8,
+              "patient_share": 0.0,
+              "payer_share": 37.8
+            }
+          ],
+          "section_total": {
+            "net_price": 37.8,
+            "patient_share": 0.0,
+            "payer_share": 37.8
+          }
+        },
+        {
+          "section_name": "خدمات طبية و اجهزة طبية",
+          "items": [
+            {
+              "code": "M-SER00065",
+              "description": "مراقبة العلامات الحيوية /24 ساعة في القسم",
+              "quantity": 1,
+              "date": "15/07/2025",
+              "time": "8:44",
+              "net_price": 70.0,
+              "patient_share": 0.0,
+              "payer_share": 70.0
+            }
+          ],
+          "section_total": {
+            "net_price": 70.0,
+            "patient_share": 0.0,
+            "payer_share": 70.0
+          }
+        },
+        {
+          "section_name": "المستلزمات الطبية",
+          "items": [
+            {
+              "code": "DIS00000006",
+              "description": "SYRING 5ML",
+              "quantity": 2,
+              "date": "15/07/2025",
+              "time": "9:20",
+              "net_price": 2.0,
+              "patient_share": 0.0,
+              "payer_share": 2.0
+            },
+            {
+              "code": "DIS00000046",
+              "description": "PHARMA FIX 15",
+              "quantity": 2,
+              "date": "15/07/2025",
+              "time": "9:20",
+              "net_price": 3.44,
+              "patient_share": 0.0,
+              "payer_share": 3.44
+            },
+            {
+              "code": "DIS00000006",
+              "description": "SYRING 5ML",
+              "quantity": 1,
+              "date": "15/07/2025",
+              "time": "10:45",
+              "net_price": 1.0,
+              "patient_share": 0.0,
+              "payer_share": 1.0
+            },
+            {
+              "code": "DIS00000005",
+              "description": "SYRING 3ML",
+              "quantity": 1,
+              "date": "15/07/2025",
+              "time": "10:46",
+              "net_price": 0.8,
+              "patient_share": 0.0,
+              "payer_share": 0.8
+            }
+          ],
+          "section_total": {
+            "net_price": 7.24,
+            "patient_share": null,
+            "payer_share": 7.24
+          }
+        },
+        {
+          "section_name": "العملية الجراحية",
+          "items": [
+            {
+              "code": "SUR-O00067",
+              "description": "أجار غرفه العمليات : إزالة المياه البيضاء phaco + عدسه متطورة",
+              "quantity": 1,
+              "date": "15/07/2025",
+              "time": "10:45",
+              "net_price": 3725.0,
+              "patient_share": 0.0,
+              "payer_share": 3725.0
+            },
+            {
+              "code": "SUR-O00067",
+              "description": "أجار غرفه العمليات : حقنة افاستين بالعين",
+              "quantity": 1,
+              "date": "15/07/2025",
+              "time": "10:50",
+              "net_price": 980.0,
+              "patient_share": 0.0,
+              "payer_share": 980.0
+            }
+          ],
+          "section_total": {
+            "net_price": 4705.0,
+            "patient_share": 0.0,
+            "payer_share": 4705.0
+          }
+        },
+        {
+          "section_name": "أجور اطباء",
+          "items": [
+            {
+              "code": "SUR-O00821",
+              "description": "عدسه متطورة",
+              "quantity": 1,
+              "date": "15/07/2025",
+              "time": "10:45",
+              "net_price": 700.0,
+              "patient_share": 0.0,
+              "payer_share": 700.0
+            }
+          ],
+          "section_total": {
+            "net_price": 700.0,
+            "patient_share": 0.0,
+            "payer_share": 700.0
+          }
+        }
+      ],
+      "summary": {
+        "total": {
+          "value": 5709.04,
+          "payer_share": 5709.04,
+          "patient_share": 0.0
+        },
+        "medical_service": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "discount": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "vat": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "stamp_duty": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "net": {
+          "value": 5709.04,
+          "payer_share": 5709.04,
+          "patient_share": 0.0
+        }
+      },
+      "document_type": "invoice"
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 9,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-01871-P02",
+        "employee_name": "وليد محمد علي الهيشي",
+        "beneficiary_name": "حنيجه محمد امحمد البرقلي",
+        "date_of_birth": "1957-01-01",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 1,
+      "document_type": "other_document"
+    },
+    {
+      "page": 2,
+      "document_type": "other_document"
+    },
+    {
+      "page": 3,
+      "document_type": "other_document"
+    },
+    {
+      "page": 6,
+      "document_type": "other_document"
+    },
+    {
+      "page": 7,
+      "document_type": "other_document"
+    },
+    {
+      "page": 8,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,172 @@
+{
+  "task_id": "d92285c1-7f17-4b0f-b0eb-638919778cad",
+  "filename": "6.pdf",
+  "batch_id": null,
+  "template": "musafat",
+  "pipeline": "ocr",
+  "status": "completed",
+  "page_count": 3,
+  "completed_pages": 3,
+  "pending_pages": 0,
+  "created_at": 1796810372.3006384,
+  "error": null,
+  "result": {
+    "task_id": "d92285c1-7f17-4b0f-b0eb-638919778cad",
+    "filename": "6.pdf",
+    "batch_id": null,
+    "template": "musafat",
+    "processed_at": 1796810407.4258451,
+    "raw_pages_path": "/data/results/d92285c1-7f17-4b0f-b0eb-638919778cad.pages.json",
+    "invoices": [
+      {
+        "hospital_name": "AL MUASAFAT CLINIC",
+        "document_title": "فاتورة إيواء",
+        "patient": {
+          "file_number": "436099",
+          "name": "جمعه ابو القاسم التائب خليفة",
+          "company": "شركة ميثاق التأمين",
+          "organization": "الرقابة الإدارية",
+          "employee_number": "aca-2501-05229-p02",
+          "relationship": "أب"
+        },
+        "stay": {
+          "admission_date": null,
+          "discharge_date": null
+        },
+        "receipt": {
+          "receipt_date": "07.07.2025",
+          "invoice_number": "22512"
+        },
+        "pages": [
+          3
+        ],
+        "sections": [
+          {
+            "section_name": "كشوفات",
+            "items": [
+              {
+                "code": "222300",
+                "description": "كشف طبيب",
+                "english_description": null,
+                "date": "07.07.2025",
+                "time": "18:48",
+                "quantity": 1,
+                "unit_price": 40.0,
+                "net_price": 40.0
+              }
+            ],
+            "section_total": {
+              "net_price": 40.0
+            }
+          }
+        ],
+        "summary": {
+          "total": 40.0,
+          "paid": 0.0,
+          "remaining": 40.0
+        }
+      }
+    ],
+    "id_cards": [
+      {
+        "page": 2,
+        "source": "detector",
+        "data": {
+          "card_number": "ACA-2501-05229-P02",
+          "employee_name": "ايوب جمعة ابوالقاسم التانب خليفة",
+          "beneficiary_name": "جمعة ابوالقاسم التانب خليفة",
+          "date_of_birth": "1967-01-01",
+          "validity_period": {
+            "start_date": "2025-02-17",
+            "end_date": "2026-02-16"
+          }
+        }
+      }
+    ],
+    "other_pages": [
+      {
+        "page": 1,
+        "document_type": "other_document"
+      }
+    ],
+    "errors": [],
+    "raw_pages": [
+      {
+        "kind": "other",
+        "page": 1,
+        "document_type": "other_document"
+      },
+      {
+        "kind": "id_cards",
+        "page": 2,
+        "cards": [
+          {
+            "page": 2,
+            "source": "detector",
+            "data": {
+              "card_number": "ACA-2501-05229-P02",
+              "employee_name": "ايوب جمعة ابوالقاسم التانب خليفة",
+              "beneficiary_name": "جمعة ابوالقاسم التانب خليفة",
+              "date_of_birth": "1967-01-01",
+              "validity_period": {
+                "start_date": "2025-02-17",
+                "end_date": "2026-02-16"
+              }
+            }
+          }
+        ],
+        "errors": []
+      },
+      {
+        "kind": "invoice",
+        "page": 3,
+        "data": {
+          "hospital_name": "AL MUASAFAT CLINIC",
+          "document_title": "فاتورة إيواء",
+          "patient": {
+            "file_number": "436099",
+            "name": "جمعه ابو القاسم التائب خليفة",
+            "company": "شركة ميثاق التأمين",
+            "organization": "الرقابة الإدارية",
+            "employee_number": "aca-2501-05229-p02",
+            "relationship": "أب"
+          },
+          "stay": {
+            "admission_date": null,
+            "discharge_date": null
+          },
+          "receipt": {
+            "receipt_date": "07.07.2025",
+            "invoice_number": "22512"
+          },
+          "sections": [
+            {
+              "section_name": "كشوفات",
+              "items": [
+                {
+                  "code": "222300",
+                  "description": "كشف طبيب",
+                  "english_description": null,
+                  "date": "07.07.2025",
+                  "time": "18:48",
+                  "quantity": 1,
+                  "unit_price": 40.0,
+                  "net_price": 40.0
+                }
+              ],
+              "section_total": {
+                "net_price": 40.0
+              }
+            }
+          ],
+          "summary": {
+            "total": 40.0,
+            "paid": 0.0,
+            "remaining": 40.0
+          }
+        },
+        "document_type": "invoice"
+      }
+    ]
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "task_id": "d061a457-acad-4d52-a29f-b11dc64c7d87",
+  "filename": "img02012026_0000010.pdf",
+  "batch_id": null,
+  "template": "janzour",
+  "processed_at": 1796894605.2872362,
+  "raw_pages_path": "/data/results/d061a457-acad-4d52-a29f-b11dc64c7d87.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+      "document_title": "كشف تفاصيل الخدمات",
+      "print_date": "12/16/25 10:00PM",
+      "patient": {
+        "name": "عمر جمعه علي عطيه",
+        "admission_no": "IP250001855",
+        "medical_no": "U2500041321",
+        "status": "حالة مستشفى"
+      },
+      "payer": "شركة ميثاق للتأمين",
+      "agreement": "هيئة الرقابة الإدارية",
+      "doctor": "Hussein Salem / حسين سالم",
+      "specialty": "علاج كيمائي",
+      "room": {
+        "number": "423-1",
+        "type": "إقامة اقتصادية"
+      },
+      "stay": {
+        "from_date": "16/12/2025",
+        "from_time": "09:53",
+        "to_date": "16/12/2025",
+        "to_time": "18:06"
+      },
+      "run_date": "08/01/2026",
+      "user": "kanz",
+      "pages": [
+        3,
+        4
+      ],
+      "sections": [
+        {
+          "section_name": "اقامة مريض",
+          "items": [
+            {
+              "code": "ACC0000066",
+              "description": "إقامة اقتصادية",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "9:53",
+              "net_price": 220.0,
+              "patient_share": 0.0,
+              "payer_share": 220.0
+            }
+          ],
+          "section_total": {
+            "net_price": 220.0,
+            "patient_share": 0.0,
+            "payer_share": 220.0
+          }
+        },
+        {
+          "section_name": "الاشراف الطبي",
+          "items": [
+            {
+              "code": "MCA0000060",
+              "description": "خدمات تمريض",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "9:53",
+              "net_price": 45.0,
+              "patient_share": 0.0,
+              "payer_share": 45.0
+            }
+          ],
+          "section_total": {
+            "net_price": 45.0,
+            "patient_share": 0.0,
+            "payer_share": 45.0
+          }
+        },
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": "BIO0000001",
+              "description": "CBC Complete Blood Count",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "11:08",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            }
+          ],
+          "section_total": {
+            "net_price": 20.0,
+            "patient_share": 0.0,
+            "payer_share": 20.0
+          }
+        },
+        {
+          "section_name": "خدمات طبية",
+          "items": [
+            {
+              "code": "Onco000122",
+              "description": "chemotherapy 8 h",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "10:29",
+              "net_price": 825.0,
+              "patient_share": 0.0,
+              "payer_share": 825.0
+            }
+          ],
+          "section_total": {
+            "net_price": 825.0,
+            "patient_share": 0.0,
+            "payer_share": 825.0
+          }
+        },
+        {
+          "section_name": "أدوية و مستلزمات طبية",
+          "items": [
+            {
+              "code": "IV000000003",
+              "description": "Micro drip150ml",
+              "quantity": 5,
+              "date": "16/12/2025",
+              "time": "11:46",
+              "net_price": 50.03,
+              "patient_share": 0.0,
+              "payer_share": 50.03
+            },
+            {
+              "code": "GA000000031",
+              "description": "Sterile gauze swab size 10x10",
+              "quantity": 5,
+              "date": "16/12/2025",
+              "time": "11:46",
+              "net_price": 2.99,
+              "patient_share": 0.0,
+              "payer_share": 2.99
+            },
+            {
+              "code": "SYR00000026",
+              "description": "Syringe 10ml",
+              "quantity": 2,
+              "date": "16/12/2025",
+              "time": "11:46",
+              "net_price": 1.38,
+              "patient_share": 0.0,
+              "payer_share": 1.38
+            },
+            {
+              "code": "SYR00000016",
+              "description": "Syringe 20ml",
+              "quantity": 5,
+              "date": "16/12/2025",
+              "time": "11:46",
+              "net_price": 5.98,
+              "patient_share": 0.0,
+              "payer_share": 5.98
+            },
+            {
+              "code": "NEED0000052",
+              "description": "Disposable needle size 19G",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "11:46",
+              "net_price": 0.17,
+              "patient_share": 0.0,
+              "payer_share": 0.17
+            },
+            {
+              "code": "CL022000002",
+              "description": "N/S 0.9% INFUSION 500ML - IN",
+              "quantity": 2,
+              "date": "16/12/2025",
+              "time": "11:46",
+              "net_price": 34.5,
+              "patient_share": 0.0,
+              "payer_share": 34.5
+            },
+            {
+              "code": "CL020000007",
+              "description": "DEXAMETHASONE 8mg - IN",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "11:46",
+              "net_price": 9.2,
+              "patient_share": 0.0,
+              "payer_share": 9.2
+            },
+            {
+              "code": "CL010000005",
+              "description": "Zofran 8mg - IN",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "11:46",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL010000003",
+              "description": "OMEPRAZOLE 40 MG VIAL - IN",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "11:46",
+              "net_price": 17.25,
+              "patient_share": 0.0,
+              "payer_share": 17.25
+            },
+            {
+              "code": "C0000000006",
+              "description": "IV cannula with injection port and wings size 22G",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "15:00",
+              "net_price": 1.5,
+              "patient_share": 0.0,
+              "payer_share": 1.5
+            },
+            {
+              "code": "CL010000005",
+              "description": "Zofran 8mg - IN",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "15:00",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            }
+          ],
+          "section_total": {
+            "net_price": 146.0,
+            "patient_share": 0.0,
+            "payer_share": 146.0
+          }
+        }
+      ],
+      "summary": {
+        "total": {
+          "value": 1371.0,
+          "payer_share": 1371.0,
+          "patient_share": 0.0
+        },
+        "medical_service": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "discount": {
+          "value": 115.0,
+          "payer_share": 115.0,
+          "patient_share": 0.0
+        },
+        "vat": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "stamp_duty": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "net": {
+          "value": 1256.0,
+          "payer_share": 1256.0,
+          "patient_share": 0.0
+        }
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 5,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-02959-P03",
+        "employee_name": "حسام عامر جمعة عطية",
+        "beneficiary_name": "عامر جمعة علي عطية",
+        "date_of_birth": "1957-06-01",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 1,
+      "document_type": "other_document"
+    },
+    {
+      "page": 2,
+      "document_type": "medicine_details"
+    }
+  ],
+  "errors": []
+}

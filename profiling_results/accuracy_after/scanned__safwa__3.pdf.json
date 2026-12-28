@@ -1,0 +1,177 @@
+{
+  "task_id": "09313801-2236-48cf-93e3-aba7125f9543",
+  "filename": "3.pdf",
+  "batch_id": null,
+  "template": "safwa",
+  "pipeline": "ocr",
+  "status": "completed",
+  "page_count": 3,
+  "completed_pages": 3,
+  "pending_pages": 0,
+  "created_at": 1796802600.2551064,
+  "error": null,
+  "result": {
+    "task_id": "09313801-2236-48cf-93e3-aba7125f9543",
+    "filename": "3.pdf",
+    "batch_id": null,
+    "template": "safwa",
+    "processed_at": 1796802638.0507538,
+    "raw_pages_path": "/data/results/09313801-2236-48cf-93e3-aba7125f9543.pages.json",
+    "invoices": [
+      {
+        "hospital_name": "مستشفى الصفوة الدولي",
+        "document_title": "إيصال رقم: RG2500172090",
+        "print_date": null,
+        "invoice_number": "RG2500172090",
+        "patient": {
+          "name": "ريان فرج ابوبكر الخراز",
+          "admission_no": "OP2500090469",
+          "medical_no": "U2500005228",
+          "status": null
+        },
+        "payer": "شركة ميثاق للتأمين (ACA)",
+        "agreement": "هيئة الرقابة الإدارية",
+        "doctor": "د.غزاله هب الريح/dr.gazalla hab elreh",
+        "specialty": "نساء و ولادة",
+        "room": {
+          "number": null,
+          "type": null
+        },
+        "stay": {
+          "from_date": null,
+          "from_time": null,
+          "to_date": null,
+          "to_time": null
+        },
+        "run_date": "18/07/2025 14:49",
+        "user": "بشري.محمد",
+        "pages": [
+          1
+        ],
+        "sections": [
+          {
+            "section_name": "عيادة النساء مناوبات",
+            "items": [
+              {
+                "code": "SPE0000017",
+                "description": "كشف طبيب مناوب : د.غزاله هب الريح/dr.gazalla hab elreh",
+                "quantity": 1,
+                "date": "18/07/2025",
+                "time": "14:49",
+                "unit_price": 25.0,
+                "net_price": 25.0
+              }
+            ],
+            "section_total": {
+              "net_price": 25.0
+            }
+          }
+        ],
+        "document_type": "outpatient_invoice"
+      }
+    ],
+    "id_cards": [
+      {
+        "page": 3,
+        "source": "detector",
+        "data": {
+          "card_number": "ACA-2501-04175-S04",
+          "employee_name": "أحمد ياسين عدا السحيد المحسنو",
+          "beneficiary_name": "عمر فرح يوسف المحار",
+          "date_of_birth": "2004-10-23",
+          "validity_period": {
+            "start_date": "2025-02-17",
+            "end_date": "2026-02-16"
+          }
+        }
+      }
+    ],
+    "other_pages": [
+      {
+        "page": 2,
+        "document_type": "other_document"
+      }
+    ],
+    "errors": [],
+    "raw_pages": [
+      {
+        "kind": "invoice",
+        "page": 1,
+        "data": {
+          "hospital_name": "مستشفى الصفوة الدولي",
+          "document_title": "إيصال رقم: RG2500172090",
+          "print_date": null,
+          "invoice_number": "RG2500172090",
+          "patient": {
+            "name": "ريان فرج ابوبكر الخراز",
+            "admission_no": "OP2500090469",
+            "medical_no": "U2500005228",
+            "status": null
+          },
+          "payer": "شركة ميثاق للتأمين (ACA)",
+          "agreement": "هيئة الرقابة الإدارية",
+          "doctor": "د.غزاله هب الريح/dr.gazalla hab elreh",
+          "specialty": "نساء و ولادة",
+          "room": {
+            "number": null,
+            "type": null
+          },
+          "stay": {
+            "from_date": null,
+            "from_time": null,
+            "to_date": null,
+            "to_time": null
+          },
+          "sections": [
+            {
+              "section_name": "عيادة النساء مناوبات",
+              "items": [
+                {
+                  "code": "SPE0000017",
+                  "description": "كشف طبيب مناوب : د.غزاله هب الريح/dr.gazalla hab elreh",
+                  "quantity": 1,
+                  "date": "18/07/2025",
+                  "time": "14:49",
+                  "unit_price": 25.0,
+                  "net_price": 25.0
+                }
+              ],
+              "section_total": {
+                "net_price": 25.0
+              }
+            }
+          ],
+          "run_date": "18/07/2025 14:49",
+          "user": "بشري.محمد"
+        },
+        "document_type": "outpatient_invoice"
+      },
+      {
+        "kind": "other",
+        "page": 2,
+        "document_type": "other_document"
+      },
+      {
+        "kind": "id_cards",
+        "page": 3,
+        "cards": [
+          {
+            "page": 3,
+            "source": "detector",
+            "data": {
+              "card_number": "ACA-2501-04175-S04",
+              "employee_name": "أحمد ياسين عدا السحيد المحسنو",
+              "beneficiary_name": "عمر فرح يوسف المحار",
+              "date_of_birth": "2004-10-23",
+              "validity_period": {
+                "start_date": "2025-02-17",
+                "end_date": "2026-02-16"
+              }
+            }
+          }
+        ],
+        "errors": []
+      }
+    ]
+  }
+}

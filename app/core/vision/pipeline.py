@@ -24,24 +24,43 @@ def rotate_to_upright(image: np.ndarray, predicted_angle: str) -> np.ndarray:
     return image
 
 
+def _projection_variance(binary: np.ndarray, angle: float) -> float:
+    crop_h, crop_w = binary.shape
+    matrix = cv2.getRotationMatrix2D((crop_w / 2, crop_h / 2), float(angle), 1.0)
+    rotated = cv2.warpAffine(binary, matrix, (crop_w, crop_h), flags=cv2.INTER_NEAREST)
+    return float(np.var(rotated.sum(axis=1, dtype=np.float64)))
+
+
 def skew_angle(gray: np.ndarray, max_deg: float = 10, step: float = 0.2) -> float:
     """Angle, in degrees, that makes text rows horizontal.
 
-    Search a downscaled binarized copy. The projection-profile variance peaks
-    when the row sums have the sharpest peaks and valleys.
+    Two-stage coarse-to-fine search on a downscaled binarized copy (max edge
+    1000 px): first sweeps 1.0 deg steps, then refines +/-1.0 deg at `step`.
     """
     height, width = gray.shape
     margin_y, margin_x = int(height * 0.04), int(width * 0.04)
     cropped = gray[margin_y:height - margin_y, margin_x:width - margin_x]
-    if max(cropped.shape) > 2000:
-        cropped = cv2.resize(cropped, None, fx=0.5, fy=0.5, interpolation=cv2.INTER_AREA)
+    max_edge = max(cropped.shape)
+    if max_edge > 1000:
+        scale = 1000.0 / max_edge
+        cropped = cv2.resize(cropped, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA)
     binary = cv2.threshold(cropped, 0, 255, cv2.THRESH_BINARY_INV | cv2.THRESH_OTSU)[1]
-    crop_h, crop_w = binary.shape
-    best, best_score = 0.0, -1.0
-    for angle in np.arange(-max_deg, max_deg + step, step):
-        matrix = cv2.getRotationMatrix2D((crop_w / 2, crop_h / 2), float(angle), 1.0)
-        rotated = cv2.warpAffine(binary, matrix, (crop_w, crop_h), flags=cv2.INTER_NEAREST)
-        score = float(np.var(rotated.sum(axis=1, dtype=np.float64)))
+
+    coarse_step = max(1.0, float(step))
+    coarse_best, best_score = 0.0, -1.0
+    for angle in np.arange(-max_deg, max_deg + coarse_step * 0.5, coarse_step):
+        score = _projection_variance(binary, float(angle))
+        if score > best_score:
+            coarse_best, best_score = float(angle), score
+
+    if step >= coarse_step:
+        return coarse_best
+
+    best = coarse_best
+    lo = max(-max_deg, coarse_best - coarse_step)
+    hi = min(max_deg, coarse_best + coarse_step)
+    for angle in np.arange(lo, hi + step * 0.5, step):
+        score = _projection_variance(binary, float(angle))
         if score > best_score:
             best, best_score = float(angle), score
     return best
@@ -62,10 +81,27 @@ def _rotation_canvas(width: int, height: int, angle: float) -> tuple[np.ndarray,
     return matrix, bound_w, bound_h
 
 
+def _crop_to_original_size(image: np.ndarray, orig_h: int, orig_w: int) -> np.ndarray:
+    """Restore exact original (orig_h, orig_w) after rotation expansion.
+
+    If vertical height increased, trim excess rows from the top.
+    If horizontal width increased, trim excess columns evenly from both sides.
+    """
+    cur_h, cur_w = image.shape[:2]
+    y0 = max(0, cur_h - orig_h)
+    y1 = y0 + min(orig_h, cur_h)
+    dw = max(0, cur_w - orig_w)
+    x0 = dw // 2
+    x1 = x0 + min(orig_w, cur_w)
+    return image[y0:y1, x0:x1]
+
+
 def deskew(image: np.ndarray, min_deg: float = 0.3) -> tuple[np.ndarray, float]:
     """Rotate the full-resolution image once by the angle found on a downscaled copy.
 
     Angles below min_deg are left alone so the interpolation does not blur the page.
+    Output dimensions are cropped back to match the input (H, W) so downstream
+    vision-token shapes stay stable and avoid cuDNN/CUDA graph recompilation.
     """
     gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
     angle = skew_angle(gray)
@@ -79,6 +115,7 @@ def deskew(image: np.ndarray, min_deg: float = 0.3) -> tuple[np.ndarray, float]:
         borderMode=cv2.BORDER_CONSTANT,
         borderValue=(255, 255, 255),
     )
+    corrected = _crop_to_original_size(corrected, height, width)
     return corrected, angle
 
 
@@ -143,10 +180,15 @@ def read_bgr(path: str | Path) -> np.ndarray:
     return image
 
 
-def write_bgr(path: str | Path, image: np.ndarray) -> str:
+def write_bgr(path: str | Path, image: np.ndarray, jpeg_quality: int = 92) -> str:
     destination = Path(path)
     destination.parent.mkdir(parents=True, exist_ok=True)
-    if not cv2.imwrite(str(destination), image):
+    params = (
+        [int(cv2.IMWRITE_JPEG_QUALITY), int(jpeg_quality)]
+        if destination.suffix.lower() in {".jpg", ".jpeg"}
+        else []
+    )
+    if not cv2.imwrite(str(destination), image, params):
         raise OSError(f"Could not write {destination}")
     return str(destination)
 

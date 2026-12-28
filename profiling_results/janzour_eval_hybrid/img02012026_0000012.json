@@ -1,0 +1,1077 @@
+{
+  "task_id": "66917bd1-8129-497f-bcc0-4806f8c6fb7d",
+  "filename": "img02012026_0000012.pdf",
+  "batch_id": null,
+  "template": "janzour",
+  "processed_at": 1796894626.7579873,
+  "raw_pages_path": "/data/results/66917bd1-8129-497f-bcc0-4806f8c6fb7d.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+      "document_title": "كشف تفاصيل الخدمات",
+      "print_date": "12/16/25 10:00PM",
+      "patient": {
+        "name": "فوزي عبد القادر احمد المناعي",
+        "admission_no": "IP250001842",
+        "medical_no": "U2500052976",
+        "status": "حالة مستشفى"
+      },
+      "payer": "شركة ميثاق للتأمين",
+      "agreement": "هيئة الرقابة الإدارية",
+      "doctor": "Adel Alayashy / عادل العيashi",
+      "specialty": "قلب",
+      "room": {
+        "number": "420-2",
+        "type": "غرفة زوجية"
+      },
+      "stay": {
+        "from_date": "14/12/2025",
+        "from_time": "12:54",
+        "to_date": "16/12/2025",
+        "to_time": "14:36"
+      },
+      "run_date": "08/01/2026",
+      "user": "kanz",
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sections": [
+        {
+          "section_name": "اقامة مرض",
+          "items": [
+            {
+              "code": "ACC0000062",
+              "description": "غرفة زوجية",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "12:54",
+              "net_price": 385.0,
+              "patient_share": 0.0,
+              "payer_share": 385.0
+            },
+            {
+              "code": "ACC0000071",
+              "description": "سريبر عناية فائقة",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "0:25",
+              "net_price": 750.0,
+              "patient_share": 0.0,
+              "payer_share": 750.0
+            },
+            {
+              "code": "ACC0000062",
+              "description": "غرفة زوجية",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "0:25",
+              "net_price": 385.0,
+              "patient_share": 0.0,
+              "payer_share": 385.0
+            }
+          ],
+          "section_total": {
+            "net_price": 1520.0,
+            "patient_share": 0.0,
+            "payer_share": 1520.0
+          }
+        },
+        {
+          "section_name": "الاشراف الطبي",
+          "items": [
+            {
+              "code": "MCA0000060",
+              "description": "خدمات تمريض",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "12:54",
+              "net_price": 45.0,
+              "patient_share": 0.0,
+              "payer_share": 45.0
+            },
+            {
+              "code": "MCA0000062",
+              "description": "خدمات تمريض عناية",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "0:25",
+              "net_price": 70.0,
+              "patient_share": 0.0,
+              "payer_share": 70.0
+            },
+            {
+              "code": "MCA0000060",
+              "description": "خدمات تمريض",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "0:25",
+              "net_price": 45.0,
+              "patient_share": 0.0,
+              "payer_share": 45.0
+            }
+          ],
+          "section_total": {
+            "net_price": 160.0,
+            "patient_share": 0.0,
+            "payer_share": 160.0
+          }
+        },
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": "BIO0000001",
+              "description": "CBC Complete Blood Count",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            },
+            {
+              "code": "BIO00000017",
+              "description": "PT- Prothrombin time & conc",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            },
+            {
+              "code": "BIO00000018",
+              "description": "aPTT",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            },
+            {
+              "code": "BIO00000031",
+              "description": "Creatinine",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO00000045",
+              "description": "SODIUM-Na",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO00000046",
+              "description": "Potassium-K",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO00000049",
+              "description": "Chloride",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO00000056",
+              "description": "CK MB",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 30.0,
+              "patient_share": 0.0,
+              "payer_share": 30.0
+            },
+            {
+              "code": "BIO00000184",
+              "description": "Troponin I",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "BIO00000296",
+              "description": "Blood Urea",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO00000703",
+              "description": "HBs Ag by Elisa test",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 25.0,
+              "patient_share": 0.0,
+              "payer_share": 25.0
+            },
+            {
+              "code": "BIO00000704",
+              "description": "HIV Ag-Ab by Elisa test",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 25.0,
+              "patient_share": 0.0,
+              "payer_share": 25.0
+            },
+            {
+              "code": "BIO00000705",
+              "description": "HCV Ab by Elisa test",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "13:49",
+              "net_price": 30.0,
+              "patient_share": 0.0,
+              "payer_share": 30.0
+            },
+            {
+              "code": "BIO00000180",
+              "description": "(Nasal C/S Right",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "20:36",
+              "net_price": 45.0,
+              "patient_share": 0.0,
+              "payer_share": 45.0
+            },
+            {
+              "code": "BIO00000001",
+              "description": "CBC Complete Blood Count",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "6:35",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            },
+            {
+              "code": "BIO00000017",
+              "description": "PT- Prothrombin time & conc",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "6:35",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            },
+            {
+              "code": "BIO00000018",
+              "description": "aPTT",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "6:35",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            },
+            {
+              "code": "BIO00000031",
+              "description": "Creatinine",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "6:35",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO00000045",
+              "description": "SODIUM-Na",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "6:35",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO0000046",
+              "description": "Potassium-K",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "6:35",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO0000056",
+              "description": "CK MB",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "6:35",
+              "net_price": 30.0,
+              "patient_share": 0.0,
+              "payer_share": 30.0
+            },
+            {
+              "code": "BIO0000184",
+              "description": "Troponin I",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "6:35",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "BIO0000296",
+              "description": "Blood Urea",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "6:35",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO0000056",
+              "description": "CK MB",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "6:43",
+              "net_price": 30.0,
+              "patient_share": 0.0,
+              "payer_share": 30.0
+            },
+            {
+              "code": "BIO0000184",
+              "description": "Troponin I",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "6:43",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            }
+          ],
+          "section_total": {
+            "net_price": 575.0,
+            "patient_share": 0.0,
+            "payer_share": 575.0
+          }
+        },
+        {
+          "section_name": "خدمات طبية",
+          "items": [
+            {
+              "code": "MS00000537",
+              "description": "ECG IN Patient",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "14:31",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000326",
+              "description": "استدعاء طبيب اختصاصي",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "15:12",
+              "net_price": 135.0,
+              "patient_share": 0.0,
+              "payer_share": 135.0
+            },
+            {
+              "code": "MS00000359",
+              "description": "مرور رئيس قسم القلب",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "17:09",
+              "net_price": 125.0,
+              "patient_share": 0.0,
+              "payer_share": 125.0
+            },
+            {
+              "code": "MS00000325",
+              "description": "استدعاء طبيب استشاري",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "17:10",
+              "net_price": 155.0,
+              "patient_share": 0.0,
+              "payer_share": 155.0
+            },
+            {
+              "code": "MS00000363",
+              "description": "فتح ملف دخول",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "17:12",
+              "net_price": 30.0,
+              "patient_share": 0.0,
+              "payer_share": 30.0
+            },
+            {
+              "code": "MS00000419",
+              "description": "مرور طبيب باطنه/نهار",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "17:12",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MED0001187",
+              "description": "ICU Assessment",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "19:36",
+              "net_price": 90.0,
+              "patient_share": 0.0,
+              "payer_share": 90.0
+            },
+            {
+              "code": "MS00000345",
+              "description": "مرور طبيب الحادية /ليل",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "3:22",
+              "net_price": 80.0,
+              "patient_share": 0.0,
+              "payer_share": 80.0
+            },
+            {
+              "code": "MS00000537",
+              "description": "ECG IN Patient",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "3:24",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000326",
+              "description": "استدعاء طبيب اختصاصي",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "9:27",
+              "net_price": 135.0,
+              "patient_share": 0.0,
+              "payer_share": 135.0
+            },
+            {
+              "code": "MS00000344",
+              "description": "مرور طبيب الحادية /نهار",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "9:52",
+              "net_price": 80.0,
+              "patient_share": 0.0,
+              "payer_share": 80.0
+            },
+            {
+              "code": "MS00000419",
+              "description": "مرور طبيب باطنه/نهار",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "20:56",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000537",
+              "description": "ECG IN Patient",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "5:26",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000418",
+              "description": "مرور طبيب باطنه/ليل",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "5:27",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000419",
+              "description": "مرور طبيب باطنه/نهار",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "12:46",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000332",
+              "description": "ورقة خروج",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "13:52",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            }
+          ],
+          "section_total": {
+            "net_price": 1110.0,
+            "patient_share": 0.0,
+            "payer_share": 1110.0
+          }
+        },
+        {
+          "section_name": "استخدام أجهزة طبية",
+          "items": [
+            {
+              "code": "DEV0000124",
+              "description": "IN-PATIENT جهاز ايكو على القلب",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "15:12",
+              "net_price": 150.0,
+              "patient_share": 0.0,
+              "payer_share": 150.0
+            },
+            {
+              "code": "DEV0000117",
+              "description": "سرير هوائي لـ 24 ساعة",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "17:37",
+              "net_price": 25.0,
+              "patient_share": 0.0,
+              "payer_share": 25.0
+            },
+            {
+              "code": "DEV0000132",
+              "description": "محطة كهربائية / 24 ساعة",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "17:37",
+              "net_price": 60.0,
+              "patient_share": 0.0,
+              "payer_share": 60.0
+            },
+            {
+              "code": "DEV0000117",
+              "description": "سربير هوائي ل 24 ساعة",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "5:02",
+              "net_price": 25.0,
+              "patient_share": 0.0,
+              "payer_share": 25.0
+            },
+            {
+              "code": "DEV0000132",
+              "description": "محطة كهربائية / 24 ساعة",
+              "quantity": 1,
+              "date": "15/12/2025",
+              "time": "5:02",
+              "net_price": 60.0,
+              "patient_share": 0.0,
+              "payer_share": 60.0
+            },
+            {
+              "code": "DEV0000124",
+              "description": "IN-PATIENT جهاز ايكو على القلب",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "13:21",
+              "net_price": 150.0,
+              "patient_share": 0.0,
+              "payer_share": 150.0
+            }
+          ],
+          "section_total": {
+            "net_price": 470.0,
+            "patient_share": 0.0,
+            "payer_share": 470.0
+          }
+        },
+        {
+          "section_name": "الصيدلية الخارجية",
+          "items": [
+            {
+              "code": "PH010000406",
+              "description": "tahor 40mg 28tab algeria larg",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "21:21",
+              "net_price": 46.0,
+              "patient_share": 0.0,
+              "payer_share": 46.0
+            },
+            {
+              "code": "PH010000375",
+              "description": "brilinta 90mg 56tab astrazeneca",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "21:21",
+              "net_price": 158.7,
+              "patient_share": 0.0,
+              "payer_share": 158.7
+            }
+          ],
+          "section_total": {
+            "net_price": 204.7,
+            "patient_share": 0.0,
+            "payer_share": 204.7
+          }
+        },
+        {
+          "section_name": "أدوية و مستلزمات طبية",
+          "items": [
+            {
+              "code": "SHEE0000042",
+              "description": "DISPOSABLE BED SHEET (BLUE",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "14:49",
+              "net_price": 2.68,
+              "patient_share": 0.0,
+              "payer_share": 2.68
+            },
+            {
+              "code": "DIAP0000003",
+              "description": "diaper adultsize L",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "14:49",
+              "net_price": 3.75,
+              "patient_share": 0.0,
+              "payer_share": 3.75
+            },
+            {
+              "code": "GOW00000038",
+              "description": "patient gown size L",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "14:49",
+              "net_price": 3.8,
+              "patient_share": 0.0,
+              "payer_share": 3.8
+            },
+            {
+              "code": "CL022000002",
+              "description": "N/S 0.9% INFUSION 500ML - IN",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "14:49",
+              "net_price": 17.25,
+              "patient_share": 0.0,
+              "payer_share": 17.25
+            },
+            {
+              "code": "CL017000032",
+              "description": "Atropine Sulfate 1mg/ml - IN",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:43",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL020000007",
+              "description": "DEXAMETHASONE 8mg - IN",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:49",
+              "net_price": 9.2,
+              "patient_share": 0.0,
+              "payer_share": 9.2
+            },
+            {
+              "code": "DRAP0000025",
+              "description": "Cardiovascular drape",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 122.83,
+              "patient_share": 0.0,
+              "payer_share": 122.83
+            },
+            {
+              "code": "CATHE000020",
+              "description": "terumo radial sheet 6f",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 287.5,
+              "patient_share": 0.0,
+              "payer_share": 287.5
+            },
+            {
+              "code": "CATHE000051",
+              "description": "terumo diagnostic catheter 5f TIG 3.5",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 310.5,
+              "patient_share": 0.0,
+              "payer_share": 310.5
+            },
+            {
+              "code": "CT000000015",
+              "description": "OMNIPAQUE 350MG 100ML",
+              "quantity": 2,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 477.25,
+              "patient_share": 0.0,
+              "payer_share": 477.25
+            },
+            {
+              "code": "CATHE000021",
+              "description": "manifold kit",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 155.25,
+              "patient_share": 0.0,
+              "payer_share": 155.25
+            },
+            {
+              "code": "CATHE000010",
+              "description": "y-connector set PUSH PULL",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 124.2,
+              "patient_share": 0.0,
+              "payer_share": 124.2
+            },
+            {
+              "code": "CATHE000094",
+              "description": "BALLON INFLATION Device 30 ml classic",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 186.88,
+              "patient_share": 0.0,
+              "payer_share": 186.88
+            },
+            {
+              "code": "CATHE000350",
+              "description": "asahi sion black",
+              "quantity": 2,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 1719.25,
+              "patient_share": 0.0,
+              "payer_share": 1719.25
+            },
+            {
+              "code": "CATHE000064",
+              "description": "PTCA WIRE BMW",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 925.75,
+              "patient_share": 0.0,
+              "payer_share": 925.75
+            },
+            {
+              "code": "CATHE000234",
+              "description": "PTCA dialataion catheter rx ryurei 1.25-15",
+              "quantity": 2,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 1058.0,
+              "patient_share": 0.0,
+              "payer_share": 1058.0
+            },
+            {
+              "code": "CATHE000233",
+              "description": "PTCA dialataion catheter rx ryurei 1.25-10",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 529.0,
+              "patient_share": 0.0,
+              "payer_share": 529.0
+            },
+            {
+              "code": "CATHE000111",
+              "description": "BOSTON NC Apex Balloon 2.75*20 mm",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 462.88,
+              "patient_share": 0.0,
+              "payer_share": 462.88
+            },
+            {
+              "code": "CATHE000326",
+              "description": "BOSTON MAVERICK 1.50 *20MM",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 502.55,
+              "patient_share": 0.0,
+              "payer_share": 502.55
+            },
+            {
+              "code": "CATHE000123",
+              "description": "BOSTON Promus Preimer Stent 2.25*12 mm",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 1518.0,
+              "patient_share": 0.0,
+              "payer_share": 1518.0
+            },
+            {
+              "code": "CATHE000316",
+              "description": "boston promus premier select 2.75*38mm",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 1518.0,
+              "patient_share": 0.0,
+              "payer_share": 1518.0
+            },
+            {
+              "code": "CATHE000215",
+              "description": "GUIDING CATHETER CLIMBER 6FR *100 CM EBU3",
+              "quantity": 2,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 872.85,
+              "patient_share": 0.0,
+              "payer_share": 872.85
+            },
+            {
+              "code": "CATHE000012",
+              "description": "balloon inflation device",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "16:58",
+              "net_price": 215.63,
+              "patient_share": 0.0,
+              "payer_share": 215.63
+            },
+            {
+              "code": "SYR00000016",
+              "description": "Syringe 20ml",
+              "quantity": 2,
+              "date": "16/12/2025",
+              "time": "2:48",
+              "net_price": 2.39,
+              "patient_share": 0.0,
+              "payer_share": 2.39
+            },
+            {
+              "code": "SYR00000026",
+              "description": "Syringe 10ml",
+              "quantity": 3,
+              "date": "16/12/2025",
+              "time": "2:48",
+              "net_price": 2.07,
+              "patient_share": 0.0,
+              "payer_share": 2.07
+            },
+            {
+              "code": "SYR00000003",
+              "description": "Syringe 5ml",
+              "quantity": 3,
+              "date": "16/12/2025",
+              "time": "2:48",
+              "net_price": 1.38,
+              "patient_share": 0.0,
+              "payer_share": 1.38
+            },
+            {
+              "code": "IV000000022",
+              "description": "Disposable Infusion Set I.V ( SET",
+              "quantity": 3,
+              "date": "16/12/2025",
+              "time": "2:48",
+              "net_price": 5.18,
+              "patient_share": 0.0,
+              "payer_share": 5.18
+            },
+            {
+              "code": "URINE000008",
+              "description": "Urine bag 2000ml",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "2:48",
+              "net_price": 2.59,
+              "patient_share": 0.0,
+              "payer_share": 2.59
+            },
+            {
+              "code": "DIAP0000003",
+              "description": "diaper adultsize L",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "2:48",
+              "net_price": 3.75,
+              "patient_share": 0.0,
+              "payer_share": 3.75
+            },
+            {
+              "code": "C000000003",
+              "description": "IV cannula with injection port and wings size 20G",
+              "quantity": 3,
+              "date": "16/12/2025",
+              "time": "2:48",
+              "net_price": 4.49,
+              "patient_share": 0.0,
+              "payer_share": 4.49
+            },
+            {
+              "code": "CL010000002",
+              "description": "pantoprazole 40mg inj - IN",
+              "quantity": 1,
+              "date": "16/12/2025",
+              "time": "2:48",
+              "net_price": 28.75,
+              "patient_share": 0.0,
+              "payer_share": 28.75
+            }
+          ],
+          "section_total": {
+            "net_price": 11085.1,
+            "patient_share": 0.0,
+            "payer_share": 11085.1
+          }
+        },
+        {
+          "section_name": "اجراءات طبية (عمليات جراحية)",
+          "items": [
+            {
+              "code": "CAT-000168",
+              "description": "قسطرة تداخلية",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "17:00",
+              "net_price": 3420.0,
+              "patient_share": 0.0,
+              "payer_share": 3420.0
+            },
+            {
+              "code": "CAT-000149",
+              "description": "تركيب دعامة قين",
+              "quantity": 1,
+              "date": "14/12/2025",
+              "time": "18:10",
+              "net_price": 15600.0,
+              "patient_share": 0.0,
+              "payer_share": 15600.0
+            }
+          ],
+          "section_total": {
+            "net_price": 19020.0,
+            "patient_share": 0.0,
+            "payer_share": 19020.0
+          }
+        }
+      ],
+      "summary": {
+        "total": {
+          "value": 34554.8,
+          "payer_share": 34554.8,
+          "patient_share": 0.0
+        },
+        "medical_service": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "discount": {
+          "value": 410.0,
+          "payer_share": 410.0,
+          "patient_share": 0.0
+        },
+        "vat": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "stamp_duty": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "net": {
+          "value": 34144.8,
+          "payer_share": 34144.8,
+          "patient_share": 0.0
+        }
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 11,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-04571-P02",
+        "employee_name": "محمد فوزي عبدالقادر المناعي",
+        "beneficiary_name": "فوزي عبدالقادر محمد المناعي",
+        "date_of_birth": "1957-04-10",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 1,
+      "document_type": "other_document"
+    },
+    {
+      "page": 2,
+      "document_type": "other_document"
+    },
+    {
+      "page": 3,
+      "document_type": "discharge_sheet"
+    },
+    {
+      "page": 4,
+      "document_type": "discharge_sheet"
+    },
+    {
+      "page": 5,
+      "document_type": "discharge_sheet"
+    }
+  ],
+  "errors": []
+}

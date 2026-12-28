@@ -1,0 +1,139 @@
+{
+  "task_id": "36f9d1f1-512c-48c1-af23-f22ddca47ddb",
+  "filename": "img11242025_0027.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901803.573778,
+  "raw_pages_path": "/data/results/36f9d1f1-512c-48c1-af23-f22ddca47ddb.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "تحاليل طبية",
+      "patient": {
+        "file_number": "1107973",
+        "name": "هاجر محمد احمد السبعي",
+        "company": "شركة ميثاق للتأمين",
+        "organization": "هيئة الرقابة الادراية",
+        "employee_number": "ACA-2501-02531-S02",
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "20.04.2025",
+        "invoice_number": null
+      },
+      "pages": [
+        1
+      ],
+      "sections": [
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": null,
+              "description": "تحليل عدد خلايا الدم",
+              "english_description": "CBC",
+              "date": "20/04/2025",
+              "time": "7:40 pm",
+              "quantity": 1,
+              "unit_price": 15.0,
+              "net_price": 15.0
+            },
+            {
+              "code": null,
+              "description": "تحليل املاح الدم",
+              "english_description": "S. Magnesium",
+              "date": "20/04/2025",
+              "time": "8:07 pm",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "تحليل iron",
+              "english_description": "S.iron",
+              "date": "20/04/2025",
+              "time": "8:07 pm",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "تحليل TIBC",
+              "english_description": "TIBC",
+              "date": "20/04/2025",
+              "time": "8:08 pm",
+              "quantity": 1,
+              "unit_price": 60.0,
+              "net_price": 60.0
+            },
+            {
+              "code": null,
+              "description": "تحليل سرعة ترسب الخلايا الحمراء",
+              "english_description": "ESR",
+              "date": "20/04/2025",
+              "time": "9:31 pm",
+              "quantity": 1,
+              "unit_price": 12.0,
+              "net_price": 12.0
+            }
+          ],
+          "section_total": {
+            "net_price": 135.0
+          }
+        },
+        {
+          "section_name": "كشوفات",
+          "items": [
+            {
+              "code": null,
+              "description": "كشف مستشار ++++",
+              "english_description": "Consultant Exam++++",
+              "date": "20/04/2025",
+              "time": "7:21 pm",
+              "quantity": 1,
+              "unit_price": 63.0,
+              "net_price": 63.0
+            }
+          ],
+          "section_total": {
+            "net_price": 63.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 198.0,
+        "paid": null,
+        "remaining": null
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 3,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-02531-S02",
+        "employee_name": "على عبدالسلام على العموري",
+        "beneficiary_name": "هاجر محمد أحمد السبتي",
+        "date_of_birth": "1989-12-24",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 2,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

@@ -906,11 +906,17 @@ class BudgetTests(unittest.TestCase):
         )
 
     def test_dpi_above_250_is_reduced_to_250(self):
-        image = Image.new("RGB", (300, 600), "white")
-        self.assertEqual(cap_image_dpi(image, 300).size, (250, 500))
-        self.assertEqual(cap_image_dpi(image, 250).size, (300, 600))
-        self.assertEqual(cap_image_dpi(image, 200).size, (300, 600))
-        self.assertEqual(cap_image_dpi(image, 150).size, (300, 600))
+        from app.services.extract_worker import _max_dpi_for
+
+        image = Image.new("RGB", (400, 800), "white")
+        self.assertEqual(cap_image_dpi(image, 300).size, (333, 667))
+        self.assertEqual(cap_image_dpi(image, 250).size, (400, 800))
+        self.assertEqual(cap_image_dpi(image, 200).size, (400, 800))
+        self.assertEqual(cap_image_dpi(image, 150).size, (400, 800))
+        self.assertEqual(_max_dpi_for("classify"), 150)
+        self.assertEqual(_max_dpi_for("invoice"), 250)
+        self.assertEqual(_max_dpi_for("inpatient_invoice"), 250)
+        self.assertEqual(_max_dpi_for("id_card"), 300)
 
     def test_shrink_and_refuse(self):
         original = settings.VLLM_MAX_MODEL_LEN
@@ -1306,6 +1312,45 @@ class ExtractWorkerDispatchTests(unittest.TestCase):
                 self.assertEqual(len(inflight_ids), 0)
 
         asyncio.run(scenario())
+
+    def test_template_batch_queue_groups_same_template_and_stages(self):
+        from collections import Counter
+        from app.services.extract_worker import TemplateBatchQueue
+
+        q = TemplateBatchQueue()
+        inflight_ids: set[str] = set()
+        inflight_by_tpl: Counter[str] = Counter()
+
+        # Interleaved messages across janzour, safwa, and massara.
+        self.assertTrue(q.enqueue("1-0", {"template_name": "janzour", "stage": "invoice"}, inflight_ids))
+        self.assertTrue(q.enqueue("2-0", {"template_name": "safwa", "stage": "classify"}, inflight_ids))
+        self.assertTrue(q.enqueue("3-0", {"template_name": "janzour", "stage": "classify"}, inflight_ids))
+        self.assertTrue(q.enqueue("4-0", {"template_name": "massara", "stage": "classify"}, inflight_ids))
+        # Duplicate message_id is rejected.
+        self.assertFalse(q.enqueue("3-0", {"template_name": "janzour", "stage": "classify"}, inflight_ids))
+
+        # First template is janzour; classify is dispatched before invoice.
+        m1 = q.pop_next(inflight_by_tpl)
+        self.assertEqual(m1[0], "3-0")
+        inflight_by_tpl["janzour"] += 1
+
+        m2 = q.pop_next(inflight_by_tpl)
+        self.assertEqual(m2[0], "1-0")
+        inflight_by_tpl["janzour"] += 1
+
+        # Follow-up janzour invoice arrives while janzour is active -> dispatched immediately.
+        self.assertTrue(q.enqueue("5-0", {"template_name": "janzour", "stage": "invoice"}, inflight_ids))
+        m3 = q.pop_next(inflight_by_tpl)
+        self.assertEqual(m3[0], "5-0")
+        inflight_by_tpl["janzour"] += 1
+
+        # Once janzour has no more queued items, hand over immediately (no tail-drain stall)
+        # FIFO to safwa, then massara.
+        m4 = q.pop_next(inflight_by_tpl)
+        self.assertEqual(m4[0], "2-0")
+        m5 = q.pop_next(inflight_by_tpl)
+        self.assertEqual(m5[0], "4-0")
+        self.assertIsNone(q.pop_next(inflight_by_tpl))
 
 
 if __name__ == "__main__":

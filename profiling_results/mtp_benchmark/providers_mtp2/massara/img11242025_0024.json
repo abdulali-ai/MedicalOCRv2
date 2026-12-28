@@ -1,0 +1,171 @@
+{
+  "task_id": "3db86190-374b-4009-9cb5-b49bb1901d29",
+  "filename": "img11242025_0024.pdf",
+  "batch_id": null,
+  "template": "massara",
+  "processed_at": 1796901785.7816923,
+  "raw_pages_path": "/data/results/3db86190-374b-4009-9cb5-b49bb1901d29.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "Masarra Clinic",
+      "document_title": "تحاليل طبية",
+      "patient": {
+        "file_number": "1108629",
+        "name": "هويده رمضان محمود الصغير",
+        "company": "شركة ميثاق للتأمين",
+        "organization": "هيئة الرقابة الادراية",
+        "employee_number": "ACA-2501-00983-S02",
+        "relationship": null
+      },
+      "stay": {
+        "admission_date": null,
+        "discharge_date": null
+      },
+      "receipt": {
+        "receipt_date": "24.04.2025",
+        "invoice_number": null
+      },
+      "pages": [
+        1
+      ],
+      "sections": [
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": null,
+              "description": "تحليل كولسترول العالي",
+              "english_description": "HDL",
+              "date": "24/04/2025",
+              "time": "10:55 am",
+              "quantity": 1,
+              "unit_price": 36.0,
+              "net_price": 36.0
+            },
+            {
+              "code": null,
+              "description": "تحليل الكولسترول المنخفض",
+              "english_description": "LDL",
+              "date": "24/04/2025",
+              "time": "10:55 am",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "تحليل Cholesterol",
+              "english_description": "S. Cholesterol",
+              "date": "24/04/2025",
+              "time": "10:55 am",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            },
+            {
+              "code": null,
+              "description": "تحليل الدهون الثلاثية",
+              "english_description": "S. Triglycerides",
+              "date": "24/04/2025",
+              "time": "10:56 am",
+              "quantity": 1,
+              "unit_price": 24.0,
+              "net_price": 24.0
+            }
+          ],
+          "section_total": {
+            "net_price": 108.0
+          }
+        },
+        {
+          "section_name": "خدمات أخرى",
+          "items": [
+            {
+              "code": null,
+              "description": "EAR examination under microscope",
+              "english_description": "EAR examination under microscope",
+              "date": "24/04/2025",
+              "time": "11:05 am",
+              "quantity": 1,
+              "unit_price": 75.0,
+              "net_price": 75.0
+            },
+            {
+              "code": null,
+              "description": "تحويل جسم غريب من الاذن",
+              "english_description": "F.B. Extraction From Ear",
+              "date": "24/04/2025",
+              "time": "11:06 am",
+              "quantity": 1,
+              "unit_price": 125.0,
+              "net_price": 125.0
+            }
+          ],
+          "section_total": {
+            "net_price": 200.0
+          }
+        },
+        {
+          "section_name": "كشوفات",
+          "items": [
+            {
+              "code": null,
+              "description": "كشف اخصاني/++",
+              "english_description": "Specialest Examination/++",
+              "date": "24/04/2025",
+              "time": "10:35 am",
+              "quantity": 1,
+              "unit_price": 48.0,
+              "net_price": 48.0
+            },
+            {
+              "code": null,
+              "description": "كشف طبيب+++",
+              "english_description": null,
+              "date": "24/04/2025",
+              "time": "11:20 am",
+              "quantity": 1,
+              "unit_price": 38.0,
+              "net_price": 38.0
+            }
+          ],
+          "section_total": {
+            "net_price": 86.0
+          }
+        }
+      ],
+      "summary": {
+        "total": 394.0,
+        "paid": null,
+        "remaining": null
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 3,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-00983-S02",
+        "employee_name": "عمر الهادي عمر البدوي",
+        "beneficiary_name": "هويدة رمضان محمود الصغير",
+        "date_of_birth": "1979-06-04",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 2,
+      "document_type": "other_document"
+    },
+    {
+      "page": 4,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,2072 @@
+{
+  "task_id": "2f5536fc-e465-43fe-acac-a4ac9daafe9a",
+  "filename": "img02012026_0000002.pdf",
+  "batch_id": null,
+  "template": "janzour",
+  "processed_at": 1796899999.5939832,
+  "raw_pages_path": "/data/results/2f5536fc-e465-43fe-acac-a4ac9daafe9a.pages.json",
+  "invoices": [
+    {
+      "hospital_name": "INTERNATIONAL HOSPITAL / المستشفى الدولي",
+      "document_title": "كشف تفاصيل الخدمات",
+      "print_date": "12/23/25 10:00PM",
+      "patient": {
+        "name": "نجاه محمد احمد سليمان",
+        "admission_no": "EP250052249",
+        "medical_no": "U2500021020",
+        "status": "حالة مستشفى"
+      },
+      "payer": "شركة ميثاق للتأمين",
+      "agreement": "هيئة الرقابة الإدارية",
+      "doctor": "Mohamed Almihdi Aljermi/ محمد المهدي الجرمي",
+      "specialty": "إسعاف باطنة",
+      "room": {
+        "number": "315-1",
+        "type": "غرفة زوجية"
+      },
+      "stay": {
+        "from_date": "18/12/2025",
+        "from_time": "06:29",
+        "to_date": "23/12/2025",
+        "to_time": "17:11"
+      },
+      "run_date": "08/01/2026",
+      "user": "kanz",
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sections": [
+        {
+          "section_name": "كشف",
+          "items": [
+            {
+              "code": "ER-Co00006",
+              "description": "كشف طوارئ",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:29",
+              "net_price": 30.0,
+              "patient_share": 0.0,
+              "payer_share": 30.0
+            }
+          ],
+          "section_total": {
+            "net_price": 30.0,
+            "patient_share": 0.0,
+            "payer_share": 30.0
+          }
+        },
+        {
+          "section_name": "اقامة مريض",
+          "items": [
+            {
+              "code": "ACC0000062",
+              "description": "غرفة زوجية",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "7:34",
+              "net_price": 385.0,
+              "patient_share": 0.0,
+              "payer_share": 385.0
+            },
+            {
+              "code": "ACC0000062",
+              "description": "غرفة زوجية",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "0:25",
+              "net_price": 385.0,
+              "patient_share": 0.0,
+              "payer_share": 385.0
+            },
+            {
+              "code": "ACC0000062",
+              "description": "غرفة زوجية",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "0:25",
+              "net_price": 385.0,
+              "patient_share": 0.0,
+              "payer_share": 385.0
+            },
+            {
+              "code": "ACC0000062",
+              "description": "غرفة زوجية",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "0:25",
+              "net_price": 385.0,
+              "patient_share": 0.0,
+              "payer_share": 385.0
+            },
+            {
+              "code": "ACC0000062",
+              "description": "غرفة زوجية",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "0:25",
+              "net_price": 385.0,
+              "patient_share": 0.0,
+              "payer_share": 385.0
+            },
+            {
+              "code": "ACC0000062",
+              "description": "غرفة زوجية",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "0:25",
+              "net_price": 385.0,
+              "patient_share": 0.0,
+              "payer_share": 385.0
+            }
+          ],
+          "section_total": {
+            "net_price": 2310.0,
+            "patient_share": 0.0,
+            "payer_share": 2310.0
+          }
+        },
+        {
+          "section_name": "الاشراف الطبي",
+          "items": [
+            {
+              "code": "MCA0000060",
+              "description": "خدمات تمريض",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "7:34",
+              "net_price": 45.0,
+              "patient_share": 0.0,
+              "payer_share": 45.0
+            },
+            {
+              "code": "MCA0000060",
+              "description": "خدمات تمريض",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "0:25",
+              "net_price": 45.0,
+              "patient_share": 0.0,
+              "payer_share": 45.0
+            },
+            {
+              "code": "MCA0000060",
+              "description": "خدمات تمريض",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "0:25",
+              "net_price": 45.0,
+              "patient_share": 0.0,
+              "payer_share": 45.0
+            },
+            {
+              "code": "MCA0000060",
+              "description": "خدمات تمريض",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "0:25",
+              "net_price": 45.0,
+              "patient_share": 0.0,
+              "payer_share": 45.0
+            },
+            {
+              "code": "MCA0000060",
+              "description": "خدمات تمريض",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "0:25",
+              "net_price": 45.0,
+              "patient_share": 0.0,
+              "payer_share": 45.0
+            },
+            {
+              "code": "MCA0000060",
+              "description": "خدمات تمريض",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "0:25",
+              "net_price": 45.0,
+              "patient_share": 0.0,
+              "payer_share": 45.0
+            }
+          ],
+          "section_total": {
+            "net_price": 270.0,
+            "patient_share": 0.0,
+            "payer_share": 270.0
+          }
+        },
+        {
+          "section_name": "تحاليل طبية",
+          "items": [
+            {
+              "code": "BIO0000001",
+              "description": "CBC Complete Blood Count",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:39",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            },
+            {
+              "code": "BIO0000031",
+              "description": "Creatinine",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:39",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO0000043",
+              "description": "(CK Total CPK",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:39",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            },
+            {
+              "code": "BIO0000044",
+              "description": "(LDH serum",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:39",
+              "net_price": 25.0,
+              "patient_share": 0.0,
+              "payer_share": 25.0
+            },
+            {
+              "code": "BIO0000045",
+              "description": "SODIUM-Na",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:39",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO0000046",
+              "description": "Potassium-K",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:39",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO0000049",
+              "description": "Chloride",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:39",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO0000056",
+              "description": "CK MB",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:39",
+              "net_price": 30.0,
+              "patient_share": 0.0,
+              "payer_share": 30.0
+            },
+            {
+              "code": "BIO0000184",
+              "description": "Troponin I",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:39",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "BIO0000296",
+              "description": "Blood Urea",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:39",
+              "net_price": 15.0,
+              "patient_share": 0.0,
+              "payer_share": 15.0
+            },
+            {
+              "code": "BIO0000403",
+              "description": "CRP C-Reactive Protein",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:39",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            },
+            {
+              "code": "BIO0000050",
+              "description": "(ABG/VBGBlood Gases",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:39",
+              "net_price": 85.0,
+              "patient_share": 0.0,
+              "payer_share": 85.0
+            },
+            {
+              "code": "BIO0000056",
+              "description": "CK MB",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "18:55",
+              "net_price": 30.0,
+              "patient_share": 0.0,
+              "payer_share": 30.0
+            },
+            {
+              "code": "BIO0000184",
+              "description": "Troponin I",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "18:55",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "BIO0000050",
+              "description": "(ABG/VBGBlood Gases",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "0:21",
+              "net_price": 85.0,
+              "patient_share": 0.0,
+              "payer_share": 85.0
+            }
+          ],
+          "section_total": {
+            "net_price": 460.0,
+            "patient_share": 0.0,
+            "payer_share": 460.0
+          }
+        },
+        {
+          "section_name": "الاشعة",
+          "items": [
+            {
+              "code": "XR00000329",
+              "description": "صورة علي الصدر",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:52",
+              "net_price": 50.0,
+              "patient_share": 0.0,
+              "payer_share": 50.0
+            },
+            {
+              "code": "CT00000146",
+              "description": "أشعة مقطعية علي الصدر عالية الجودة",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "0:43",
+              "net_price": 290.0,
+              "patient_share": 0.0,
+              "payer_share": 290.0
+            }
+          ],
+          "section_total": {
+            "net_price": 340.0,
+            "patient_share": 0.0,
+            "payer_share": 340.0
+          }
+        },
+        {
+          "section_name": "العلاج الطبي",
+          "items": [
+            {
+              "code": "PHY0000047",
+              "description": "علاج طبيعي صدرية",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "18:26",
+              "net_price": 95.0,
+              "patient_share": 0.0,
+              "payer_share": 95.0
+            },
+            {
+              "code": "PHY0000047",
+              "description": "علاج طبيعي صدرية",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "7:59",
+              "net_price": 95.0,
+              "patient_share": 0.0,
+              "payer_share": 95.0
+            },
+            {
+              "code": "PHY0000047",
+              "description": "علاج طبيعي صدرية",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "19:31",
+              "net_price": 95.0,
+              "patient_share": 0.0,
+              "payer_share": 95.0
+            },
+            {
+              "code": "PHY0000047",
+              "description": "علاج طبيعي صدرية",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "9:52",
+              "net_price": 95.0,
+              "patient_share": 0.0,
+              "payer_share": 95.0
+            }
+          ],
+          "section_total": {
+            "net_price": 380.0,
+            "patient_share": 0.0,
+            "payer_share": 380.0
+          }
+        },
+        {
+          "section_name": "خدمات طبية",
+          "items": [
+            {
+              "code": "MS00000338",
+              "description": "مرور طبيب استشاري",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "16:17",
+              "net_price": 110.0,
+              "patient_share": 0.0,
+              "payer_share": 110.0
+            },
+            {
+              "code": "MS00000419",
+              "description": "مرور طبيب باطنة/ نهار",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "17:50",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000418",
+              "description": "مرور طبيب باطنة/ليل",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "1:53",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000537",
+              "description": "ECG IN Patient",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "1:54",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000419",
+              "description": "مرور طبيب باطنه/ نهار",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "20:10",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000338",
+              "description": "مرور طبيب استشاري",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "21:22",
+              "net_price": 110.0,
+              "patient_share": 0.0,
+              "payer_share": 110.0
+            },
+            {
+              "code": "MS00000418",
+              "description": "مرور طبيب باطنه/ ليل",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "22:19",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000326",
+              "description": "استدعاء طبيب اختصاصي",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "23:12",
+              "net_price": 135.0,
+              "patient_share": 0.0,
+              "payer_share": 135.0
+            },
+            {
+              "code": "MS00000419",
+              "description": "مرور طبيب باطنه/ نهار",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "20:56",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000418",
+              "description": "مرور طبيب باطنه/ ليل",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "0:17",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000419",
+              "description": "مرور طبيب باطنه/ نهار",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "11:23",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000338",
+              "description": "مرور طبيب استشاري",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "19:25",
+              "net_price": 110.0,
+              "patient_share": 0.0,
+              "payer_share": 110.0
+            },
+            {
+              "code": "MS00000418",
+              "description": "مرور طبيب باطنه/ ليل",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "4:26",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000338",
+              "description": "مرور طبيب استشاري",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "16:14",
+              "net_price": 110.0,
+              "patient_share": 0.0,
+              "payer_share": 110.0
+            },
+            {
+              "code": "MS00000419",
+              "description": "مرور طبيب باطنه/ نهار",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "20:21",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000418",
+              "description": "مرور طبيب باطنه/ ليل",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "4:02",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000338",
+              "description": "مرور طبيب استشاري",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "16:00",
+              "net_price": 110.0,
+              "patient_share": 0.0,
+              "payer_share": 110.0
+            },
+            {
+              "code": "MS00000419",
+              "description": "مرور طبيب باطنه/ نهار",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "16:48",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            },
+            {
+              "code": "MS00000332",
+              "description": "ورقة خروج",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "16:56",
+              "net_price": 35.0,
+              "patient_share": 0.0,
+              "payer_share": 35.0
+            }
+          ],
+          "section_total": {
+            "net_price": 1140.0,
+            "patient_share": 0.0,
+            "payer_share": 1140.0
+          }
+        },
+        {
+          "section_name": "خدمات الاسعاف والطوارئ",
+          "items": [
+            {
+              "code": "EMR0000133",
+              "description": "IV Injection ER",
+              "quantity": 2,
+              "date": "18/12/2025",
+              "time": "6:59",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            },
+            {
+              "code": "EMR0000127",
+              "description": "Observation 2-4 Hr",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "7:01",
+              "net_price": 110.0,
+              "patient_share": 0.0,
+              "payer_share": 110.0
+            }
+          ],
+          "section_total": {
+            "net_price": 130.0,
+            "patient_share": 0.0,
+            "payer_share": 130.0
+          }
+        },
+        {
+          "section_name": "استخدام اجهزة طبية",
+          "items": [
+            {
+              "code": "DEV0000099",
+              "description": "ECG",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "7:00",
+              "net_price": 30.0,
+              "patient_share": 0.0,
+              "payer_share": 30.0
+            },
+            {
+              "code": "DEV0000124",
+              "description": "IN-PATIENT جهاز ايكو على القلب",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "23:12",
+              "net_price": 150.0,
+              "patient_share": 0.0,
+              "payer_share": 150.0
+            },
+            {
+              "code": "DEV0000127",
+              "description": "جلسة بخار من اكسجين",
+              "quantity": 6,
+              "date": "21/12/2025",
+              "time": "19:46",
+              "net_price": 120.0,
+              "patient_share": 0.0,
+              "payer_share": 120.0
+            },
+            {
+              "code": "DEV0000127",
+              "description": "جلسة بخار من اكسجين",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "7:38",
+              "net_price": 20.0,
+              "patient_share": 0.0,
+              "payer_share": 20.0
+            }
+          ],
+          "section_total": {
+            "net_price": 320.0,
+            "patient_share": 0.0,
+            "payer_share": 320.0
+          }
+        },
+        {
+          "section_name": "أدوية طوارئ",
+          "items": [
+            {
+              "code": "CL290000004",
+              "description": "PARACETAMOL 1g/100ml - IN",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:50",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:50",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL024000007",
+              "description": "pulmicort 0.25mcg/ml - IN",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:50",
+              "net_price": 16.1,
+              "patient_share": 0.0,
+              "payer_share": 16.1
+            }
+          ],
+          "section_total": {
+            "net_price": 41.4,
+            "patient_share": 0.0,
+            "payer_share": 41.4
+          }
+        },
+        {
+          "section_name": "مستلزمات الإسعاف والطوارئ",
+          "items": [
+            {
+              "code": "IV000000022",
+              "description": "Disposable Infusion Set I.V ( SET",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:50",
+              "net_price": 2.3,
+              "patient_share": 0.0,
+              "payer_share": 2.3
+            },
+            {
+              "code": "MASK0000007",
+              "description": "Nebulizer mask size L",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:50",
+              "net_price": 5.75,
+              "patient_share": 0.0,
+              "payer_share": 5.75
+            },
+            {
+              "code": "SYR00000003",
+              "description": "Syringe 5ml",
+              "quantity": 2,
+              "date": "18/12/2025",
+              "time": "6:59",
+              "net_price": 0.0,
+              "patient_share": 0.0,
+              "payer_share": 0.0
+            },
+            {
+              "code": "SYR00000026",
+              "description": "Syringe 10ml",
+              "quantity": 2,
+              "date": "18/12/2025",
+              "time": "6:59",
+              "net_price": 0.0,
+              "patient_share": 0.0,
+              "payer_share": 0.0
+            }
+          ],
+          "section_total": {
+            "net_price": 8.05,
+            "patient_share": 0.0,
+            "payer_share": 8.05
+          }
+        },
+        {
+          "section_name": "الصيدلية الخارجية",
+          "items": [
+            {
+              "code": "PH018000229",
+              "description": "promethazine 25mg inj syncom",
+              "quantity": 2,
+              "date": "19/12/2025",
+              "time": "1:57",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "ph004000010",
+              "description": "congestal 20 tablets / sigma مصر",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "3:05",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "ph003000009",
+              "description": "bisolvon 8mg/5ml syrup - 100ml/sanofi germany",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "3:05",
+              "net_price": 40.25,
+              "patient_share": 0.0,
+              "payer_share": 40.25
+            },
+            {
+              "code": "PH018000210",
+              "description": "/ Fraxiparine 0.3ML-10AMPO الأصلية",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "2:05",
+              "net_price": 27.6,
+              "patient_share": 0.0,
+              "payer_share": 27.6
+            },
+            {
+              "code": "PH018000210",
+              "description": "/ Fraxiparine 0.3ML-10AMPO الأصلية",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "22:59",
+              "net_price": 27.6,
+              "patient_share": 0.0,
+              "payer_share": 27.6
+            },
+            {
+              "code": "ph006000248",
+              "description": "foster 100mg/ 6mg-120 doses ITALI",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "0:27",
+              "net_price": 230.0,
+              "patient_share": 0.0,
+              "payer_share": 230.0
+            },
+            {
+              "code": "PH018000210",
+              "description": "/ Fraxiparine 0.3ML-10AMPO الأصلية",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "23:29",
+              "net_price": 33.35,
+              "patient_share": 0.0,
+              "payer_share": 33.35
+            },
+            {
+              "code": "ph003000035",
+              "description": "bisolvon 115ml pediatric SYRUP",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "12:04",
+              "net_price": 16.1,
+              "patient_share": 0.0,
+              "payer_share": 16.1
+            }
+          ],
+          "section_total": {
+            "net_price": 400.2,
+            "patient_share": 0.0,
+            "payer_share": 400.2
+          }
+        },
+        {
+          "section_name": "أدوية و مستلزمات طبية",
+          "items": [
+            {
+              "code": "CL024000007",
+              "description": "pulmicort 0.25mcg/ml - IN",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "6:50",
+              "net_price": 16.1,
+              "patient_share": 0.0,
+              "payer_share": 16.1
+            },
+            {
+              "code": "MASK0000007",
+              "description": "Nebulizer mask size L",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "8:18",
+              "net_price": 5.18,
+              "patient_share": 0.0,
+              "payer_share": 5.18
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 2,
+              "date": "18/12/2025",
+              "time": "19:10",
+              "net_price": 23.0,
+              "patient_share": 0.0,
+              "payer_share": 23.0
+            },
+            {
+              "code": "IV000000022",
+              "description": "Disposable Infusion Set I.V ( SET",
+              "quantity": 2,
+              "date": "18/12/2025",
+              "time": "22:40",
+              "net_price": 3.45,
+              "patient_share": 0.0,
+              "payer_share": 3.45
+            },
+            {
+              "code": "SYR00000026",
+              "description": "Syringe 10ml",
+              "quantity": 3,
+              "date": "18/12/2025",
+              "time": "22:40",
+              "net_price": 2.07,
+              "patient_share": 0.0,
+              "payer_share": 2.07
+            },
+            {
+              "code": "CL290000004",
+              "description": "PARACETAMOL 1g/100ml - IN",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "22:40",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "CL005000010",
+              "description": "ROCEPHIN 1G INJ - IN",
+              "quantity": 1,
+              "date": "18/12/2025",
+              "time": "22:40",
+              "net_price": 17.25,
+              "patient_share": 0.0,
+              "payer_share": 17.25
+            },
+            {
+              "code": "CL024000004",
+              "description": "combivent neb 2.5 ml - IN",
+              "quantity": 3,
+              "date": "18/12/2025",
+              "time": "22:40",
+              "net_price": 41.4,
+              "patient_share": 0.0,
+              "payer_share": 41.4
+            },
+            {
+              "code": "CL024000006",
+              "description": "VENTOLIN NEB - IN",
+              "quantity": 3,
+              "date": "18/12/2025",
+              "time": "22:40",
+              "net_price": 34.5,
+              "patient_share": 0.0,
+              "payer_share": 34.5
+            },
+            {
+              "code": "CL024000003",
+              "description": "pulmicort 0.5mcg - IN",
+              "quantity": 3,
+              "date": "18/12/2025",
+              "time": "22:40",
+              "net_price": 27.6,
+              "patient_share": 0.0,
+              "payer_share": 27.6
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 2,
+              "date": "18/12/2025",
+              "time": "22:40",
+              "net_price": 23.0,
+              "patient_share": 0.0,
+              "payer_share": 23.0
+            },
+            {
+              "code": "CL290000004",
+              "description": "PARACETAMOL 1g/100ml - IN",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "1:45",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "CL021000002",
+              "description": "ACUPAN 20MG AMP - IN",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "1:45",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "CL017000003",
+              "description": "FRAXIPARINE 0.3ML INJ - IN",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "11:00",
+              "net_price": 28.75,
+              "patient_share": 0.0,
+              "payer_share": 28.75
+            },
+            {
+              "code": "CL290000004",
+              "description": "PARACETAMOL 1g/100ml - IN",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "12:53",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "CL005000010",
+              "description": "ROCEPHIN 1G INJ - IN",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "12:53",
+              "net_price": 17.25,
+              "patient_share": 0.0,
+              "payer_share": 17.25
+            },
+            {
+              "code": "CL024000006",
+              "description": "VENTOLIN NEB - IN",
+              "quantity": 2,
+              "date": "19/12/2025",
+              "time": "12:53",
+              "net_price": 23.0,
+              "patient_share": 0.0,
+              "payer_share": 23.0
+            },
+            {
+              "code": "CL024000007",
+              "description": "pulmicort 0.25mcg/ml - IN",
+              "quantity": 2,
+              "date": "19/12/2025",
+              "time": "12:53",
+              "net_price": 32.2,
+              "patient_share": 0.0,
+              "payer_share": 32.2
+            },
+            {
+              "code": "CL024000004",
+              "description": "combivent neb 2.5 ml - IN",
+              "quantity": 2,
+              "date": "19/12/2025",
+              "time": "12:53",
+              "net_price": 27.6,
+              "patient_share": 0.0,
+              "payer_share": 27.6
+            },
+            {
+              "code": "CL290000013",
+              "description": "Levofloxacin 5mg INJ - IN",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "12:53",
+              "net_price": 34.5,
+              "patient_share": 0.0,
+              "payer_share": 34.5
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "12:56",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "MASK0000007",
+              "description": "Nebulizer mask size L",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "14:07",
+              "net_price": 5.18,
+              "patient_share": 0.0,
+              "payer_share": 5.18
+            },
+            {
+              "code": "IV000000022",
+              "description": "Disposable Infusion Set I.V ( SET",
+              "quantity": 2,
+              "date": "19/12/2025",
+              "time": "14:11",
+              "net_price": 3.45,
+              "patient_share": 0.0,
+              "payer_share": 3.45
+            },
+            {
+              "code": "IV000000014",
+              "description": "IV flow regulator",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "14:11",
+              "net_price": 8.63,
+              "patient_share": 0.0,
+              "payer_share": 8.63
+            },
+            {
+              "code": "C000000003",
+              "description": "IV cannula with injection port and wings size 20G",
+              "quantity": 2,
+              "date": "19/12/2025",
+              "time": "14:11",
+              "net_price": 2.99,
+              "patient_share": 0.0,
+              "payer_share": 2.99
+            },
+            {
+              "code": "GEN00000063",
+              "description": "SUGAR STRIPS",
+              "quantity": 10,
+              "date": "19/12/2025",
+              "time": "14:11",
+              "net_price": 18.98,
+              "patient_share": 0.0,
+              "payer_share": 18.98
+            },
+            {
+              "code": "GEN00000044",
+              "description": "UNDER BED",
+              "quantity": 2,
+              "date": "19/12/2025",
+              "time": "14:11",
+              "net_price": 4.83,
+              "patient_share": 0.0,
+              "payer_share": 4.83
+            },
+            {
+              "code": "CL024000006",
+              "description": "VENTOLIN NEB - IN",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "18:17",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "18:17",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL024000004",
+              "description": "combivent neb 2.5 ml - IN",
+              "quantity": 1,
+              "date": "19/12/2025",
+              "time": "18:17",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "IV000000022",
+              "description": "Disposable Infusion Set I.V ( SET",
+              "quantity": 3,
+              "date": "20/12/2025",
+              "time": "10:44",
+              "net_price": 5.18,
+              "patient_share": 0.0,
+              "payer_share": 5.18
+            },
+            {
+              "code": "SYR00000016",
+              "description": "Syringe 20ml",
+              "quantity": 3,
+              "date": "20/12/2025",
+              "time": "10:44",
+              "net_price": 3.59,
+              "patient_share": 0.0,
+              "payer_share": 3.59
+            },
+            {
+              "code": "SYR00000026",
+              "description": "Syringe 10ml",
+              "quantity": 3,
+              "date": "20/12/2025",
+              "time": "10:44",
+              "net_price": 2.07,
+              "patient_share": 0.0,
+              "payer_share": 2.07
+            },
+            {
+              "code": "SYR00000003",
+              "description": "Syringe 5ml",
+              "quantity": 3,
+              "date": "20/12/2025",
+              "time": "10:44",
+              "net_price": 1.38,
+              "patient_share": 0.0,
+              "payer_share": 1.38
+            },
+            {
+              "code": "C0000000003",
+              "description": "IV cannula with injection port and wings size 20G",
+              "quantity": 2,
+              "date": "20/12/2025",
+              "time": "10:44",
+              "net_price": 2.99,
+              "patient_share": 0.0,
+              "payer_share": 2.99
+            },
+            {
+              "code": "CL024000004",
+              "description": "combivent neb 2.5 ml - IN",
+              "quantity": 3,
+              "date": "20/12/2025",
+              "time": "10:44",
+              "net_price": 41.4,
+              "patient_share": 0.0,
+              "payer_share": 41.4
+            },
+            {
+              "code": "CL024000006",
+              "description": "VENTOLIN NEB - IN",
+              "quantity": 3,
+              "date": "20/12/2025",
+              "time": "10:44",
+              "net_price": 34.5,
+              "patient_share": 0.0,
+              "payer_share": 34.5
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 2,
+              "date": "20/12/2025",
+              "time": "10:44",
+              "net_price": 23.0,
+              "patient_share": 0.0,
+              "payer_share": 23.0
+            },
+            {
+              "code": "CL024000007",
+              "description": "pulmicort 0.25mcg/ml - IN",
+              "quantity": 3,
+              "date": "20/12/2025",
+              "time": "10:44",
+              "net_price": 48.3,
+              "patient_share": 0.0,
+              "payer_share": 48.3
+            },
+            {
+              "code": "CL290000004",
+              "description": "PARACETAMOL 1g/100ml - IN",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "11:43",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "CL005000010",
+              "description": "ROCEPHIN 1G INJ - IN",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "11:43",
+              "net_price": 17.25,
+              "patient_share": 0.0,
+              "payer_share": 17.25
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "11:43",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL024000006",
+              "description": "VENTOLIN NEB - IN",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "11:43",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL024000003",
+              "description": "pulmicort 0.5mcg - IN",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "11:43",
+              "net_price": 9.2,
+              "patient_share": 0.0,
+              "payer_share": 9.2
+            },
+            {
+              "code": "SYR00000003",
+              "description": "Syringe 5ml",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "11:44",
+              "net_price": 0.46,
+              "patient_share": 0.0,
+              "payer_share": 0.46
+            },
+            {
+              "code": "SYR00000026",
+              "description": "Syringe 10ml",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "11:44",
+              "net_price": 0.69,
+              "patient_share": 0.0,
+              "payer_share": 0.69
+            },
+            {
+              "code": "SYR00000016",
+              "description": "Syringe 20ml",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "11:44",
+              "net_price": 1.2,
+              "patient_share": 0.0,
+              "payer_share": 1.2
+            },
+            {
+              "code": "IV000000022",
+              "description": "Disposable Infusion Set I.V ( SET",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "11:44",
+              "net_price": 1.73,
+              "patient_share": 0.0,
+              "payer_share": 1.73
+            },
+            {
+              "code": "SYR00000029",
+              "description": "Insulin syringe size 1.0cc/ml 27G,28G",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "11:44",
+              "net_price": 0.69,
+              "patient_share": 0.0,
+              "payer_share": 0.69
+            },
+            {
+              "code": "C0000000006",
+              "description": "IV cannula with injection port and wings size 22G",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "11:44",
+              "net_price": 1.5,
+              "patient_share": 0.0,
+              "payer_share": 1.5
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "18:47",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL290000004",
+              "description": "PARACETAMOL 1g/100ml - IN",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "18:47",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "CL024000006",
+              "description": "VENTOLIN NEB - IN",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "18:47",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL024000003",
+              "description": "pulmicort 0.5mcg - IN",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "18:47",
+              "net_price": 9.2,
+              "patient_share": 0.0,
+              "payer_share": 9.2
+            },
+            {
+              "code": "CL024000004",
+              "description": "combivent neb 2.5 ml - IN",
+              "quantity": 1,
+              "date": "20/12/2025",
+              "time": "18:47",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "CL290000004",
+              "description": "PARACETAMOL 1g/100ml - IN",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "1:03",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "CL005000010",
+              "description": "ROCEPHIN 1G INJ - IN",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "1:03",
+              "net_price": 17.25,
+              "patient_share": 0.0,
+              "payer_share": 17.25
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 2,
+              "date": "21/12/2025",
+              "time": "1:03",
+              "net_price": 23.0,
+              "patient_share": 0.0,
+              "payer_share": 23.0
+            },
+            {
+              "code": "CL024000006",
+              "description": "VENTOLIN NEB - IN",
+              "quantity": 3,
+              "date": "21/12/2025",
+              "time": "1:03",
+              "net_price": 34.5,
+              "patient_share": 0.0,
+              "payer_share": 34.5
+            },
+            {
+              "code": "CL024000003",
+              "description": "pulmicort 0.5mcg - IN",
+              "quantity": 3,
+              "date": "21/12/2025",
+              "time": "1:03",
+              "net_price": 27.6,
+              "patient_share": 0.0,
+              "payer_share": 27.6
+            },
+            {
+              "code": "IV000000022",
+              "description": "Disposable Infusion Set I.V ( SET",
+              "quantity": 3,
+              "date": "21/12/2025",
+              "time": "1:03",
+              "net_price": 5.18,
+              "patient_share": 0.0,
+              "payer_share": 5.18
+            },
+            {
+              "code": "CL024000004",
+              "description": "combivent neb 2.5 ml - IN",
+              "quantity": 3,
+              "date": "21/12/2025",
+              "time": "1:04",
+              "net_price": 41.4,
+              "patient_share": 0.0,
+              "payer_share": 41.4
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "11:14",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL024000006",
+              "description": "VENTOLIN NEB - IN",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "11:14",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL024000004",
+              "description": "combivent neb 2.5 ml - IN",
+              "quantity": 2,
+              "date": "21/12/2025",
+              "time": "11:14",
+              "net_price": 27.6,
+              "patient_share": 0.0,
+              "payer_share": 27.6
+            },
+            {
+              "code": "CL024000007",
+              "description": "pulmicort 0.25mcg/ml - IN",
+              "quantity": 2,
+              "date": "21/12/2025",
+              "time": "11:14",
+              "net_price": 32.2,
+              "patient_share": 0.0,
+              "payer_share": 32.2
+            },
+            {
+              "code": "CL290000004",
+              "description": "PARACETAMOL 1g/100ml - IN",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "11:14",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "CL290000013",
+              "description": "Levofloxacin 5mg INJ - IN",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "11:14",
+              "net_price": 34.5,
+              "patient_share": 0.0,
+              "payer_share": 34.5
+            },
+            {
+              "code": "GEN00000044",
+              "description": "UNDER BED",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "11:14",
+              "net_price": 2.42,
+              "patient_share": 0.0,
+              "payer_share": 2.42
+            },
+            {
+              "code": "IV000000014",
+              "description": "IV flow regulator",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "11:14",
+              "net_price": 8.63,
+              "patient_share": 0.0,
+              "payer_share": 8.63
+            },
+            {
+              "code": "SYR00000029",
+              "description": "Insulin syringe size 1.0cc/ml 27G,28G",
+              "quantity": 2,
+              "date": "21/12/2025",
+              "time": "11:14",
+              "net_price": 1.38,
+              "patient_share": 0.0,
+              "payer_share": 1.38
+            },
+            {
+              "code": "IV000000022",
+              "description": "Disposable Infusion Set I.V ( SET",
+              "quantity": 2,
+              "date": "21/12/2025",
+              "time": "11:14",
+              "net_price": 3.45,
+              "patient_share": 0.0,
+              "payer_share": 3.45
+            },
+            {
+              "code": "NEED0000006",
+              "description": "Disposable needle size 26G",
+              "quantity": 4,
+              "date": "21/12/2025",
+              "time": "11:14",
+              "net_price": 0.69,
+              "patient_share": 0.0,
+              "payer_share": 0.69
+            },
+            {
+              "code": "CL024000002",
+              "description": "ATROVENT 500MCG - IN",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "19:53",
+              "net_price": 8.05,
+              "patient_share": 0.0,
+              "payer_share": 8.05
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "19:53",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL024000003",
+              "description": "pulmicort 0.5mcg - IN",
+              "quantity": 1,
+              "date": "21/12/2025",
+              "time": "19:53",
+              "net_price": 9.2,
+              "patient_share": 0.0,
+              "payer_share": 9.2
+            },
+            {
+              "code": "CL290000004",
+              "description": "PARACETAMOL 1g/100ml - IN",
+              "quantity": 2,
+              "date": "22/12/2025",
+              "time": "0:22",
+              "net_price": 27.6,
+              "patient_share": 0.0,
+              "payer_share": 27.6
+            },
+            {
+              "code": "CL024000002",
+              "description": "ATROVENT 500MCG - IN",
+              "quantity": 2,
+              "date": "22/12/2025",
+              "time": "0:22",
+              "net_price": 16.1,
+              "patient_share": 0.0,
+              "payer_share": 16.1
+            },
+            {
+              "code": "CL005000010",
+              "description": "ROCEPHIN 1G INJ - IN",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "0:22",
+              "net_price": 17.25,
+              "patient_share": 0.0,
+              "payer_share": 17.25
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 2,
+              "date": "22/12/2025",
+              "time": "0:22",
+              "net_price": 23.0,
+              "patient_share": 0.0,
+              "payer_share": 23.0
+            },
+            {
+              "code": "CL024000003",
+              "description": "pulmicort 0.5mcg - IN",
+              "quantity": 3,
+              "date": "22/12/2025",
+              "time": "0:22",
+              "net_price": 27.6,
+              "patient_share": 0.0,
+              "payer_share": 27.6
+            },
+            {
+              "code": "SYR00000026",
+              "description": "Syringe 10ml",
+              "quantity": 9,
+              "date": "22/12/2025",
+              "time": "0:22",
+              "net_price": 6.21,
+              "patient_share": 0.0,
+              "payer_share": 6.21
+            },
+            {
+              "code": "IV000000022",
+              "description": "Disposable Infusion Set I.V ( SET",
+              "quantity": 3,
+              "date": "22/12/2025",
+              "time": "0:22",
+              "net_price": 5.18,
+              "patient_share": 0.0,
+              "payer_share": 5.18
+            },
+            {
+              "code": "URINE000008",
+              "description": "Urine bag 2000ml",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "0:22",
+              "net_price": 2.59,
+              "patient_share": 0.0,
+              "payer_share": 2.59
+            },
+            {
+              "code": "DIAP0000003",
+              "description": "diaper adultsize L",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "0:22",
+              "net_price": 3.75,
+              "patient_share": 0.0,
+              "payer_share": 3.75
+            },
+            {
+              "code": "GEN00000044",
+              "description": "UNDER BED",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "0:22",
+              "net_price": 2.42,
+              "patient_share": 0.0,
+              "payer_share": 2.42
+            },
+            {
+              "code": "CL005000010",
+              "description": "ROCEPHIN 1G INJ - IN",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "12:25",
+              "net_price": 17.25,
+              "patient_share": 0.0,
+              "payer_share": 17.25
+            },
+            {
+              "code": "CL024000003",
+              "description": "pulmicort 0.5mcg - IN",
+              "quantity": 2,
+              "date": "22/12/2025",
+              "time": "12:26",
+              "net_price": 18.4,
+              "patient_share": 0.0,
+              "payer_share": 18.4
+            },
+            {
+              "code": "CL024000005",
+              "description": "ATROVENT 250MCG - IN",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "12:26",
+              "net_price": 9.2,
+              "patient_share": 0.0,
+              "payer_share": 9.2
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "12:26",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL290000004",
+              "description": "PARACETAMOL 1g/100ml - IN",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "12:26",
+              "net_price": 13.8,
+              "patient_share": 0.0,
+              "payer_share": 13.8
+            },
+            {
+              "code": "CL017000002",
+              "description": "TRANEX 500MG - IN",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "12:26",
+              "net_price": 17.25,
+              "patient_share": 0.0,
+              "payer_share": 17.25
+            },
+            {
+              "code": "CL290000013",
+              "description": "Levofloxacin 5mg INJ - IN",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "14:10",
+              "net_price": 34.5,
+              "patient_share": 0.0,
+              "payer_share": 34.5
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "17:46",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL024000003",
+              "description": "pulmicort 0.5mcg - IN",
+              "quantity": 1,
+              "date": "22/12/2025",
+              "time": "17:46",
+              "net_price": 9.2,
+              "patient_share": 0.0,
+              "payer_share": 9.2
+            },
+            {
+              "code": "CL290000004",
+              "description": "PARACETAMOL 1g/100ml - IN",
+              "quantity": 2,
+              "date": "23/12/2025",
+              "time": "0:45",
+              "net_price": 27.6,
+              "patient_share": 0.0,
+              "payer_share": 27.6
+            },
+            {
+              "code": "CL024000005",
+              "description": "ATROVENT 250MCG - IN",
+              "quantity": 4,
+              "date": "23/12/2025",
+              "time": "0:45",
+              "net_price": 36.8,
+              "patient_share": 0.0,
+              "payer_share": 36.8
+            },
+            {
+              "code": "CL005000010",
+              "description": "ROCEPHIN 1G INJ - IN",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "0:45",
+              "net_price": 17.25,
+              "patient_share": 0.0,
+              "payer_share": 17.25
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 2,
+              "date": "23/12/2025",
+              "time": "0:45",
+              "net_price": 23.0,
+              "patient_share": 0.0,
+              "payer_share": 23.0
+            },
+            {
+              "code": "CL024000003",
+              "description": "pulmicort 0.5mcg - IN",
+              "quantity": 3,
+              "date": "23/12/2025",
+              "time": "0:45",
+              "net_price": 27.6,
+              "patient_share": 0.0,
+              "payer_share": 27.6
+            },
+            {
+              "code": "SYR00000026",
+              "description": "Syringe 10ml",
+              "quantity": 9,
+              "date": "23/12/2025",
+              "time": "0:45",
+              "net_price": 6.21,
+              "patient_share": 0.0,
+              "payer_share": 6.21
+            },
+            {
+              "code": "IV000000022",
+              "description": "Disposable Infusion Set I.V ( SET",
+              "quantity": 3,
+              "date": "23/12/2025",
+              "time": "0:45",
+              "net_price": 5.18,
+              "patient_share": 0.0,
+              "payer_share": 5.18
+            },
+            {
+              "code": "URINE000008",
+              "description": "Urine bag 2000ml",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "0:45",
+              "net_price": 2.59,
+              "patient_share": 0.0,
+              "payer_share": 2.59
+            },
+            {
+              "code": "DIAP0000003",
+              "description": "diaper adultsize L",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "0:45",
+              "net_price": 3.75,
+              "patient_share": 0.0,
+              "payer_share": 3.75
+            },
+            {
+              "code": "CL005000010",
+              "description": "ROCEPHIN 1G INJ - IN",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "12:24",
+              "net_price": 17.25,
+              "patient_share": 0.0,
+              "payer_share": 17.25
+            },
+            {
+              "code": "CL024000003",
+              "description": "pulmicort 0.5mcg - IN",
+              "quantity": 2,
+              "date": "23/12/2025",
+              "time": "12:24",
+              "net_price": 18.4,
+              "patient_share": 0.0,
+              "payer_share": 18.4
+            },
+            {
+              "code": "CL024000005",
+              "description": "ATROVENT 250MCG - IN",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "12:24",
+              "net_price": 9.2,
+              "patient_share": 0.0,
+              "payer_share": 9.2
+            },
+            {
+              "code": "CL008000002",
+              "description": "HYDROCORTISONE 100 MG IM - IN",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "12:24",
+              "net_price": 11.5,
+              "patient_share": 0.0,
+              "payer_share": 11.5
+            },
+            {
+              "code": "CL290000013",
+              "description": "Levofloxacin 5mg INJ - IN",
+              "quantity": 1,
+              "date": "23/12/2025",
+              "time": "12:24",
+              "net_price": 34.5,
+              "patient_share": 0.0,
+              "payer_share": 34.5
+            }
+          ],
+          "section_total": {
+            "net_price": 1650.42,
+            "patient_share": 0.0,
+            "payer_share": 1650.42
+          }
+        }
+      ],
+      "summary": {
+        "total": {
+          "value": 7810.07,
+          "payer_share": 7810.07,
+          "patient_share": 0.0
+        },
+        "medical_service": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "discount": {
+          "value": 330.0,
+          "payer_share": 330.0,
+          "patient_share": 0.0
+        },
+        "vat": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "stamp_duty": {
+          "value": 0.0,
+          "payer_share": 0.0,
+          "patient_share": 0.0
+        },
+        "net": {
+          "value": 7480.07,
+          "payer_share": 7480.07,
+          "patient_share": 0.0
+        }
+      }
+    }
+  ],
+  "id_cards": [
+    {
+      "page": 12,
+      "source": "detector",
+      "data": {
+        "card_number": "ACA-2501-05491-P03",
+        "employee_name": "محمد نورى محمد الزرقالي",
+        "beneficiary_name": "نورة محمد محمد سليمان",
+        "date_of_birth": "1967-02-04",
+        "validity_period": {
+          "start_date": "2025-02-17",
+          "end_date": "2026-02-16"
+        }
+      }
+    }
+  ],
+  "other_pages": [
+    {
+      "page": 1,
+      "document_type": "other_document"
+    },
+    {
+      "page": 2,
+      "document_type": "discharge_sheet"
+    },
+    {
+      "page": 3,
+      "document_type": "discharge_sheet"
+    }
+  ],
+  "errors": []
+}

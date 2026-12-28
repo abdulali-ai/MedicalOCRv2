@@ -1,0 +1,61 @@
+{
+  "pymupdf_render_300dpi": [
+    {
+      "template": "janzour",
+      "file": "Claim 2.pdf",
+      "pages": 3,
+      "render_s": 0.617,
+      "ms_per_page": 205.58
+    },
+    {
+      "template": "janzour",
+      "file": "Claim 1.pdf",
+      "pages": 5,
+      "render_s": 0.884,
+      "ms_per_page": 176.7
+    },
+    {
+      "template": "safwa",
+      "file": "3.pdf",
+      "pages": 3,
+      "render_s": 0.945,
+      "ms_per_page": 314.86
+    },
+    {
+      "template": "musafat",
+      "file": "6.pdf",
+      "pages": 3,
+      "render_s": 0.905,
+      "ms_per_page": 301.78
+    },
+    {
+      "template": "massara",
+      "file": "img11242025_0015.pdf",
+      "pages": 3,
+      "render_s": 1.215,
+      "ms_per_page": 404.89
+    }
+  ],
+  "pymupdf_total_pages": 17,
+  "pymupdf_total_s": 4.566,
+  "pymupdf_mean_ms_per_page": 268.59,
+  "epdf_pdfplumber_bidi": [
+    {
+      "file": "document - 2026-10-28T121905.859.pdf",
+      "pages": 8,
+      "parse_s": 0.279,
+      "ms_per_page": 34.91,
+      "total_chars": 21794
+    },
+    {
+      "file": "document - 2026-10-28T121733.990.pdf",
+      "pages": 12,
+      "parse_s": 0.501,
+      "ms_per_page": 41.72,
+      "total_chars": 38996
+    }
+  ],
+  "epdf_mean_ms_per_page": 39.0,
+  "client_encode_classify_mean_ms": 60.74,
+  "client_encode_invoice_mean_ms": 60.05
+}

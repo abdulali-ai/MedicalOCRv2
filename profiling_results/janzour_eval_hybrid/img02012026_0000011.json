@@ -1,0 +1,17 @@
+{
+  "task_id": "787307b5-80b5-4d39-8e54-71c4090b136c",
+  "filename": "img02012026_0000011.pdf",
+  "batch_id": null,
+  "template": "janzour",
+  "processed_at": 1796894562.2707722,
+  "raw_pages_path": "/data/results/787307b5-80b5-4d39-8e54-71c4090b136c.pages.json",
+  "invoices": [],
+  "id_cards": [],
+  "other_pages": [
+    {
+      "page": 1,
+      "document_type": "other_document"
+    }
+  ],
+  "errors": []
+}
